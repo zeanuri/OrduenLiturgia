@@ -58,6 +58,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .horas a::after { content: "\2192"; color: var(--tenue); }
 .pasos { display: flex; justify-content: center; margin-top: 22px; font-family: system-ui, sans-serif; }
 .pasos a { color: var(--rojo); text-decoration: none; padding: 10px 4px; min-height: 44px; }
+.pie { text-align: center; margin: 28px 0 8px; font-family: system-ui, sans-serif; font-size: 13px; }
+.pie a { color: var(--tenue); padding: 10px 4px; }
 
 /* Lector */
 .herramientas { display: flex; gap: 6px; justify-content: flex-end; font-family: system-ui, sans-serif; }

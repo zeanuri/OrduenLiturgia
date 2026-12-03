@@ -14,7 +14,7 @@ const R = {
   primeras: "Lehenengo Bezperak", misa: "Mezako irakurgaiak", calendario: "Egutegia", hoy: "Gaur",
   prueba: "PROBAKO TESTUAK — ez dira liturgia-testuak", sinDatos: "Ezin izan da eguna kargatu.",
   sinConexion: "Konexino barik: gordetako azkena erakusten da.", falta: "Bizkaierazko bertsioaren zain", pendiente: "Oraindik osatu gabe", ant: "Ant.",
-  salterio: "Salmutegiko astea", delDia: "Eguneko ofizioa", andraMari: "Andra Maria larunbatean", salmoa: "Salmoa", salmos: "95., 100., 67., 24.",
+  salterio: "Salmutegiko astea", privacidad: "Pribatutasun-politikea", delDia: "Eguneko ofizioa", andraMari: "Andra Maria larunbatean", salmoa: "Salmoa", salmos: "95., 100., 67., 24.",
   // Días y meses en batua, como el resto de rótulos de lecturasdeldia.org/eu.
   dias: ["Astelehena", "Asteartea", "Asteazkena", "Osteguna", "Ostirala", "Larunbata", "Igandea"],
   diasCortos: ["al", "ar", "az", "og", "or", "lr", "ig"],
@@ -143,7 +143,8 @@ async function vistaDia(fecha, c, id) {
      </div>${fichas}
      <ul class="horas">${orden.map(fila).join("")}
        ${fecha >= mas(hoyIso(), -30) ? `<li><a href="${esc(dia.misa)}" target="_blank" rel="noopener"><span>${R.misa}<small>lecturasdeldia.org</small></span></a></li>` : ""}</ul>
-     ${fecha !== hoyIso() ? `<nav class="pasos"><a href="#/">${R.hoy}</a></nav>` : ""}`;
+     ${fecha !== hoyIso() ? `<nav class="pasos"><a href="#/">${R.hoy}</a></nav>` : ""}
+     <p class="pie"><a href="privacidad.html">${R.privacidad}</a></p>`;
 }
 
 const enVentana = f => !indice || (f >= indice.desde && f <= indice.hasta);
