@@ -2779,50 +2779,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0501"
 },
-"propio/domingo-de-resurreccion/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5511"
-},
-"propio/domingo-de-resurreccion/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/domingo-de-resurreccion/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/domingo-de-resurreccion/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
 "propio/domingo-de-resurreccion/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -3092,113 +3048,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
-},
-"propio/domingo-de-resurreccion/visperas/lectura": {
-"ref": "propio/la-ascension-del-senor/laudes/lectura"
-},
-"propio/domingo-de-resurreccion/visperas/oracion": {
-"ref": "propio/domingo-de-resurreccion/laudes/oracion"
-},
-"propio/domingo-de-resurreccion/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin diezaiogun otoitz hil eta piztu zen Kristo gure Jaunari, eta orain gure bitarteko denari, eta esan diezaiogun:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Kristo, Errege garaile, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Kristo, herri guztien argi eta salbamen,"
-},
-{
-"t": "texto",
-"x": "—isur ezazu Espiritu Santuaren sua, munduaren erdian zure piztueraren testigu izatea nahi izan duzunei."
-},
-{
-"t": "texto",
-"x": "Israel herriak ezagut zaitzala itxaroten duen Mesias bezala,"
-},
-{
-"t": "texto",
-"x": "—eta lur guztia bete dadila zure aintzaren ezagueraz."
-},
-{
-"t": "texto",
-"x": "Gorde gaitzazu zure Elizaren batasunean,"
-},
-{
-"t": "texto",
-"x": "—eta egizu Eliza honek aurrera egin dezala egunero Zuk prestatzen diozun betetasunerantz."
-},
-{
-"t": "texto",
-"x": "Gure etsai den heriotza garaitu duzun Horrek, suntsitu gugan zure etsai den gaitza,"
-},
-{
-"t": "texto",
-"x": "—Zuretzat, garaile hilezkor Horrentzat bizi gaitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Kristo Salbatzaile, heriotzaraino esaneko eginik Aitaren eskuinaldera jasoa izan zaren Horrek,"
-},
-{
-"t": "texto",
-"x": "—har itzazu hildako gure senideak zure aintzazko erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Esan dezagun orain Kristo berak otoitzerako eredu utzi zigun otoitza:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7511"
-},
-"propio/domingo-de-resurreccion/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5511"
-},
-"propio/domingo-de-resurreccion/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"propio/domingo-de-resurreccion/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"propio/domingo-de-resurreccion/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
 },
 "propio/el-bautismo-del-senor/laudes/ant_ev-A": {
 "lineas": [
@@ -3666,60 +3515,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"propio/jueves-de-la-octava-de-pascua/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5515"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Ikusi nire esku-oinak: Neu naiz. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6515"
-},
 "propio/jueves-de-la-octava-de-pascua/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -3960,124 +3755,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
-"propio/jueves-de-la-octava-de-pascua/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 21b-22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5515"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/oracion": {
-"ref": "propio/jueves-de-la-octava-de-pascua/laudes/oracion"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gorets dezagun pozik hilen artetik eta lehenengo piztu zen Kristo eta otoitz egin diezaiogun esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hilen artetik piztu zaren Horrek, entzun gaitzazu, Jauna."
-},
-{
-"t": "texto",
-"x": "Izan gogoan, Jauna, apostoluen oinarri gainean eraikia eta munduko azken mugaraino zabaldua den zure Eliza santua:"
-},
-{
-"t": "texto",
-"x": "—betor zure bedeinkapen ugaria Zuregan sinesten duten guztien gainera."
-},
-{
-"t": "texto",
-"x": "Gure gorputz-arimen sendagile zaren Jauna,"
-},
-{
-"t": "texto",
-"x": "—zatoz gugana maitasunez eta salba gaitzazu."
-},
-{
-"t": "texto",
-"x": "Gurutzeko oinazeak eraman ondoren orain aintzaz beterik zauden Horrek,"
-},
-{
-"t": "texto",
-"x": "—suspertu eta indar itzazu gaixoak eta atera oinaze guztietatik."
-},
-{
-"t": "texto",
-"x": "Leizeko ilunpean zeudenei piztuera iragarri zenien Horrek,"
-},
-{
-"t": "texto",
-"x": "—askatu lotuak eta zapalduak eta eman ogia gose direnei."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Gurutzean gure heriotza ezereztu eta guztioi bizirako bidea zabaldu zenigun Jauna,"
-},
-{
-"t": "texto",
-"x": "—emaiezu hildako gure senideei zure erreinuko atsedena."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Buka ditzagun gure eskariak Jaunaren otoitza esanez:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7515"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5515"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"propio/jueves-de-la-octava-de-pascua/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
-},
 "batua/propio/jueves-santo-la-cena-del-senor/laudes/himno": {
 "lineas": [
 {
@@ -4105,20 +3782,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0375"
-},
-"propio/jueves-santo-la-cena-del-senor/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez antifona laburra esango da:"
-},
-{
-"t": "texto",
-"x": "Kristo, gugatik, menpeko egin zen heriotzaraino."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5375"
 },
 "propio/la-anunciacion-del-senor/laudes/fijo/conclusion": {
 "lineas": [
@@ -5318,18 +4981,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0503"
 },
 "propio/la-ascension-del-senor/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5571"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/lectura"
 },
 "propio/la-ascension-del-senor/visperas/oracion": {
 "ref": "propio/la-ascension-del-senor/laudes/oracion"
@@ -6709,36 +6361,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0874"
 },
-"propio/la-inmaculada-concepcion/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Guztiz ederra zara Maria; ez duzu jatorrizko errurik ere."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1874"
-},
-"propio/la-inmaculada-concepcion/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zugan du Jerusalemek bere aintza; zugan Israelek bere poza; zugan gure herriak bere edertasuna."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1874"
-},
-"propio/la-inmaculada-concepcion/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Elurra bezain zuriak zure jantziak; eguzkia bezain argia zure aurpegia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1874"
-},
 "propio/la-inmaculada-concepcion/visperas/ant_ev": {
 "lineas": [
 {
@@ -6776,89 +6398,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0874"
-},
-"propio/la-inmaculada-concepcion/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Erm 5, 20b-21"
-},
-{
-"t": "texto",
-"x": "Bekatua, heriotza ekarriz, nagusi izan zen bezala, Jainkoaren onginahia ere, gizakia zuzentzat hartuz, nagusi izango da betiko bizia emanez, Jesu Kristo gure Jaunaren bitartez."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5874"
-},
-"propio/la-inmaculada-concepcion/visperas/oracion": {
-"ref": "propio/la-inmaculada-concepcion/laudes/oracion"
-},
-"propio/la-inmaculada-concepcion/visperas/preces": {
-"ref": "propio/la-inmaculada-concepcion/visperas1/preces"
-},
-"propio/la-inmaculada-concepcion/visperas/responsorio": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Hortatik dakit gogoko nauzula."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hortatik dakit gogoko nauzula."
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Etsaiak ez duelako garaipen oihurik egiten nire kontura."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Gogoko nauzula."
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Aintza Aitari, eta Semeari, eta Espiritu Santuari."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hortatik dakit gogoko nauzula."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5874"
-},
-"propio/la-inmaculada-concepcion/visperas/salmo1": {
-"ref": "salterio/s4/dom/visperas1/salmo1"
-},
-"propio/la-inmaculada-concepcion/visperas/salmo2": {
-"ref": "salterio/s3/mie/visperas/salmo2"
-},
-"propio/la-inmaculada-concepcion/visperas/salmo3": {
-"ref": "salterio/s1/lun/visperas/salmo3"
 },
 "propio/la-inmaculada-concepcion/visperas1/ant_ev-C": {
 "lineas": [
@@ -7865,60 +7404,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"propio/lunes-de-la-octava-de-pascua/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5512"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Bidera atera zitzaien Jesus emakumeei eta esan zien: «Poztu zaitezte». Haiek, hurbildurik, oinak besarkatu zizkioten. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6512"
-},
 "propio/lunes-de-la-octava-de-pascua/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -8158,116 +7643,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 8, 1b-3a"
-},
-{
-"t": "texto",
-"x": "Hain handia da gure apaiz nagusia, ezen Jainko handiaren eskuinaldean eseria baitago zeruetan, eta bere apaiz-zerbitzua Jainkoak egindako santutegian betetzen du, eta ez gizakiek egindako itun-etxolan. Edozein apaiz nagusi emaitzak eta opariak eskaintzeko jarria dago."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5512"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/oracion": {
-"ref": "propio/lunes-de-la-octava-de-pascua/laudes/oracion"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Bihotza pozez beterik, dei egin diezaiogun Kristori, Haren gizatasuna Espiritu Santuak bizidun eta bizi-emaile egin duenari, eta esan diezaiogun:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Berri itzazu, Jauna, eta biziarazi gauza guztiak."
-},
-{
-"t": "texto",
-"x": "Kristo, munduaren Salbatzaile eta izadi berriaren Errege, zuzen itzazu gure ahalmen guztiak, zure erreinurantz,"
-},
-{
-"t": "texto",
-"x": "—han baitzaude Zu, Aitaren eskuinaldean."
-},
-{
-"t": "texto",
-"x": "Zure Elizan bizi zaren Jaun Horrek,"
-},
-{
-"t": "texto",
-"x": "—Espiritu Santuaren bitartez, eramazu beti egiaren aldera."
-},
-{
-"t": "texto",
-"x": "Ager iezaiezu zure errukia gaixoei, lanpetuei eta hilzorian daudenei,"
-},
-{
-"t": "texto",
-"x": "—guztiak zure onginahian sendo daitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Kristo, argi iraunkor, egunaren bukatze honetan gure maitasuna eskaintzen dizugu,"
-},
-{
-"t": "texto",
-"x": "—eta eskatzen, argi ditzazula hildako gure senideak zure piztuerako aintzaz."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Oroit zaitez gutaz, Jauna, zure erreinura etorriko zarenean, eta erakuts iezaguzu otoitz egiten:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7512"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5512"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"propio/lunes-de-la-octava-de-pascua/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
 },
 "propio/martes-de-la-octava-de-pascua/laudes/fijo/conclusion": {
 "lineas": [
@@ -8509,60 +7884,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"propio/martes-de-la-octava-de-pascua/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5513"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Hilobi ondoan negarrez nengoela, nire Jauna ikusi nuen. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6513"
-},
 "propio/martes-de-la-octava-de-pascua/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -8802,124 +8123,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 2, 4-5"
-},
-{
-"t": "texto",
-"x": "Hurbil zaitezte Jaunagana. Harri bizia da Jauna, gizakiek baztertua, baina Jainkoaren begietarako aukeratua eta bikaina; harengana hurbiltzen zaretelarik, zuek ere, harri bizi zaretenez, espirituzko tenpluaren eraikuntzan parte hartzen duzue eta apaiz sagaratuak zarete, Jainkoari atsegin zaizkion espirituzko opariak Jesu Kristoren bitartez eskaintzeko."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5513"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/oracion": {
-"ref": "propio/martes-de-la-octava-de-pascua/laudes/oracion"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gorets dezagun pozik Kristo, lurraren barrenean hilobiratua izan ondoren bizi berrira aintzaz piztu zena, eta esan diezaiogun uste onez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Aintzaren Errege, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Gotzain, presbitero eta diakonoen alde eskatzen dizugu, Jauna, zure herria gogotsu zerbitza dezaten,"
-},
-{
-"t": "texto",
-"x": "—eta onbidean gida dezaten."
-},
-{
-"t": "texto",
-"x": "Zure hitzaren jakintzaz Eliza zerbitzatzen dutenen alde eskatzen dizugu, Jauna,"
-},
-{
-"t": "texto",
-"x": "—zure irakaspenak bihotz garbiz eta zure herria hezteko gogoz ikertu ditzaten."
-},
-{
-"t": "texto",
-"x": "Elizako fededun guztien alde eskatzen dizugu, Jauna, guztiek sinesmenean borroka ona egin dezaten,"
-},
-{
-"t": "texto",
-"x": "—eta helmugarainoko lasterraldia egin ondoren, merezitako koroa irits dezaten."
-},
-{
-"t": "texto",
-"x": "Gure hondamenaren agiria gurutzean hondatu zenuen Horrek,"
-},
-{
-"t": "texto",
-"x": "—aska itzazu gure lokarriak eta atera gaitzazu ilunpetatik."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Hilen lekura jaitsirik, leizeko ateak zabaldu zenituen Horrek,"
-},
-{
-"t": "texto",
-"x": "—har itzazu hildako gure senideak zure erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin dezagun otoitz orain, Kristo gure Jaunak irakatsi bezala:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7513"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5513"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"propio/martes-de-la-octava-de-pascua/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
 },
 "propio/martirio-de-san-juan-bautista/laudes/ant1": {
 "lineas": [
@@ -9287,60 +8490,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"propio/miercoles-de-la-octava-de-pascua/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5514"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek herrian sartu zen haiekin gelditzeko. Eta mahaian zegoela, ogia harturik, bedeinkapen-otoitza esan, zatitu eta eman zien. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6514"
-},
 "propio/miercoles-de-la-octava-de-pascua/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -9580,116 +8729,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 7, 24-27"
-},
-{
-"t": "texto",
-"x": "Jesusek, beti irauten duenez, inoiz amaituko ez den apaizgoa du. Jesusek betiko salba ditzake beraren bidez Jainkoagana hurbiltzen direnak, bizirik baitago haien alde beti erregutzeko. Benetan, Jesus bezalako apaiz nagusia behar genuen guk: santua, errugabea eta kutsugabea, bekatariengandik bereizia eta zeruak baino gorago jasoa. Honek ez du, beste apaizek bezala, lehenengo bere bekatuengatik eta gero herriarenengatik egunero opariak eskaini beharrik, behin betiko egin baitzuen hori, bere burua opari eskaini zuenean."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5514"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/oracion": {
-"ref": "propio/miercoles-de-la-octava-de-pascua/laudes/oracion"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Kristori, hilen artetik piztu eta Aitaren eskuinaldean dagoenari, eska diezaiogun esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Beti bizi zaren Kristo, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Izan gogoan, Jauna, beren bizia zure zerbitzurako eskaini duten guztiak,"
-},
-{
-"t": "texto",
-"x": "—biziera santu baten etsenplu izan daitezen zure herriarentzat."
-},
-{
-"t": "texto",
-"x": "Eman, Jauna, zuzentasun- eta bake-espiritua herrietako agintariei,"
-},
-{
-"t": "texto",
-"x": "—guztiok zure legearen arabera bizi ahal gaitezen lan egin dezaten."
-},
-{
-"t": "texto",
-"x": "Emaguzu bakea gure egunotan,"
-},
-{
-"t": "texto",
-"x": "—eta ugaritu lurreko ondasunak, behartsuek zure ontasunaren aberastasunak goza ditzaten."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Oi Kristo, zure garaipenaz mundu osoa argitu duzu eta frustrazioaren menpe zegoen kreazioa bizira deitu duzu,"
-},
-{
-"t": "texto",
-"x": "—eman gure senide hildakoei betiko argia."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gure gorespen eta eskariak bil ditzagun Kristo berak esandako hitzekin:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7514"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5514"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"propio/miercoles-de-la-octava-de-pascua/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
 },
 "propio/natividad-de-la-virgen-maria/laudes/fijo/conclusion": {
 "lineas": [
@@ -12396,46 +11435,6 @@
 "propio/nuestro-senor-jesucristo-rey-del-universo/visperas1/salmo3": {
 "ref": "salterio/s1/mar/visperas/salmo3"
 },
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Kristoren gurutzeko odolaz bakeak egin ditu Aitak zeru-lurretan diren guztiekin."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L1642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Sortua izan den guztiak Kristo du eredu eta helburu."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L1642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Gauza guztiak menpean jarri dizkio Jainkoak eta buru eman dio haren gorputza den Elizari."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L1642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Egizu, Aita, guztiak bat izan daitezela, munduak sinets dezan Zuk bidali nauzula."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6642"
-},
 "batua/propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/himno": {
 "lineas": [
 {
@@ -12445,191 +11444,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 10, 5-10"
-},
-{
-"t": "texto",
-"x": "Kristok, munduan sartzean, dio: «Ez zenuen oparirik eta eskaintzarik nahi izan; baina gorputza eratu zenidan. Erre-oparirik eta bekatuen barkamen-oparirik ez zenuen atsegin izan. Orduan, esan nuen: Hemen nauzu, Jainko, zure nahia betetzeko; hau dago Liburuan Nitaz idatzia». Lehendabizi dio: «Ez zenuen nahi izan, ez atsegin izan, oparirik eta eskaintzarik, ez erre-oparirik, ez bekatuen barkamen-oparirik», nahiz eta gauza guztiok legeak agindutakoak izan. Ondoren beste hau dio: «Hemen nauzu, zure nahia betetzeko». Lehenengo kultua kentzen du, bigarrena jartzeko. Eta Jesu Kristok, behin betiko egin zuen bere gorputzaren opariaren bidez, Jainkoaren nahia bete duelako izan gara gu sagaratuak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/oracion": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Oi Jainko, zure handitasunaren aintzarako eta gizadi osoa salbatzeko, betiereko apaiz nagusi egin duzu zeure Seme bakarra; egizu, Kristok zure misterioen zerbitzari eta emaile aukeratu dituenek, Espiritu Santuaren graziaz leial bete dezatela hartu duten zerbitzu hori. Zure Seme Jesu Kristo gure Jaunaren bitartez, Zurekin eta Espiritu Santuarekin batean Jainko eta errege bizi baita, gizaldi eta gizaldietan."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Amen."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6421"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egun honen hasieran, gorets dezagun Jesu Kristo, gizakientzat betiereko salbamena dena eta eska diezaiogun apalki:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Jauna, entzun iezaguzu."
-},
-{
-"t": "texto",
-"x": "Jesus, Jainko biziaren Seme,"
-},
-{
-"t": "texto",
-"x": "—eraman gaitzazu zure egiaren argirantz."
-},
-{
-"t": "texto",
-"x": "Kristo, betidanik eta betidaino Aitaren ondoan zauden Jainkoaren Hitza,"
-},
-{
-"t": "texto",
-"x": "—sagara ezazu zure Eliza batasunean."
-},
-{
-"t": "texto",
-"x": "Jesus, Espiritu Santuaren indarrez Aitak gantzutua,"
-},
-{
-"t": "texto",
-"x": "—sagara ezazu zure Eliza santutasunean."
-},
-{
-"t": "texto",
-"x": "Kristo, Itun berriaren apaiz nagusi,"
-},
-{
-"t": "texto",
-"x": "—eman apaizei zure santutasuna Aitaren aintzarako."
-},
-{
-"t": "texto",
-"x": "Kristo, Jainkoaren jakinduria, gure bake eta adiskidetzea,"
-},
-{
-"t": "texto",
-"x": "—egizu, aho batezko izan gaitezela elkarrekin bat etorriz zure Elizan."
-},
-{
-"t": "texto",
-"x": "Kristo, Aitaren aintzarako betiereko apaiz,"
-},
-{
-"t": "texto",
-"x": "—egizu, zurekin batera geure burua eskain dezagula betiko aintzaren gorespenerako."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Orain, gure gorespen eta eskariak berretsiz esan dezagun Jaunaren otoitza:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L7642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/responsorio": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Hemen nauzu, Jauna, zure nahia egin dezadan."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hemen nauzu, Jauna, zure nahia egin dezadan."
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Barne muinetan daukat zure legea."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Zure nahia egin dezadan."
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Aintza Aitari, eta Semeari, eta Espiritu Santuari."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hemen nauzu, Jauna, zure nahia egin dezadan."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5642"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/salmo1": {
-"ref": "salterio/s1/dom/laudes/salmo1"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/salmo2": {
-"ref": "salterio/s1/dom/laudes/salmo2"
-},
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/salmo3": {
-"ref": "salterio/s1/dom/laudes/salmo3"
 },
 "propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/visperas/ant1": {
 "lineas": [
@@ -12696,26 +11510,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5642"
 },
 "propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/visperas/oracion": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Oi Jainko, zure handitasunaren aintzarako eta gizadi osoa salbatzeko, betiereko apaiz nagusi egin duzu zeure Seme bakarra; egizu, Kristok zure misterioen zerbitzari eta emaile aukeratu dituenek, Espiritu Santuaren graziaz leial bete dezatela hartu duten zerbitzu hori. Zure Seme Jesu Kristo gure Jaunaren bitartez, Zurekin eta Espiritu Santuarekin batean Jainko eta errege bizi baita, gizaldi eta gizaldietan."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Amen."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6421"
+"ref": "propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/oracion"
 },
 "propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/visperas/preces": {
 "lineas": [
@@ -13182,20 +11977,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"propio/sabado-de-la-octava-de-pascua/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5517"
-},
 "batua/propio/sabado-santo-vigilia-pascual/laudes/himno": {
 "lineas": [
 {
@@ -13214,20 +11995,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0304"
 },
-"propio/sabado-santo-vigilia-pascual/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez antifona laburra esango da:"
-},
-{
-"t": "texto",
-"x": "Kristo, gugatik, menpeko egin zen heriotzaraino, gurutzeko heriotzaraino. Horregatik Jainkoak goratu egin zuen, eta izen guztien gaineko izena eman zion."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5377"
-},
 "batua/propio/sabado-santo-vigilia-pascual/visperas/himno": {
 "lineas": [
 {
@@ -13237,20 +12004,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0303"
-},
-"propio/sabado-santo-vigilia-pascual/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez antifona laburra esango da:"
-},
-{
-"t": "texto",
-"x": "Kristo, gugatik, menpeko egin zen heriotzaraino, gurutzeko heriotzaraino. Horregatik Jainkoak goratu egin zuen eta izen guztien gaineko izena eman zion."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5377"
 },
 "batua/propio/sagrado-corazon-de-jesus/laudes/himno": {
 "lineas": [
@@ -18902,46 +17655,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8481"
 },
-"propio/san-martin-de-tours-obispo/laudes/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Martin, Jainkoaren apaiz, zabalik dituzu zerua eta nire Aitaren erreinua."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L1854"
-},
-"propio/san-martin-de-tours-obispo/laudes/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Begiak eta eskuak beti zerura jasorik haren gogo biziak ez zion otoitz egiteari uzten. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L1854"
-},
-"propio/san-martin-de-tours-obispo/laudes/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Martin pozik hartu zuten Abrahamen altzoan; Martin, behartsu eta apala, aberats sartu zen zeruan. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L1854"
-},
-"propio/san-martin-de-tours-obispo/laudes/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zorionekoa zeruaren jabe egin den gizon hau! Horregatik poz-pozik daude aingeruak, alai goiaingeruak; oihuka ari dira santu guztiak eta birjinak, esanez: «Zaude gurekin betiko»."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6854"
-},
 "batua/propio/san-martin-de-tours-obispo/laudes/himno": {
 "lineas": [
 {
@@ -18951,86 +17664,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0854"
-},
-"propio/san-martin-de-tours-obispo/laudes/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 13, 7-8"
-},
-{
-"t": "texto",
-"x": "Gogora itzazue Jainkoaren hitza agertu zizueten zeuen gidariak, eta jarraitu haien fedeari, nola bizi eta nola hil diren kontuan hartuz. Jesu Kristo bat bera da atzo, gaur eta beti."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5854"
-},
-"propio/san-martin-de-tours-obispo/laudes/oracion": {
-"ref": "propio/san-martin-de-tours-obispo/visperas/oracion"
-},
-"propio/san-martin-de-tours-obispo/laudes/responsorio": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Zure harresi-gainetan, Jerusalem, hirizainak jarri ditut."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Zure harresi-gainetan, Jerusalem, hirizainak jarri ditut."
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gau eta egun isildu gabe hots egingo dute Jaunaren izena."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hirizainak jarri ditut."
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Aintza Aitari, eta Semeari, eta Espiritu Santuari."
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Zure harresi-gainetan, Jerusalem, hirizainak jarri ditut."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5854"
-},
-"propio/san-martin-de-tours-obispo/laudes/salmo1": {
-"ref": "salterio/s1/dom/laudes/salmo1"
-},
-"propio/san-martin-de-tours-obispo/laudes/salmo2": {
-"ref": "salterio/s1/dom/laudes/salmo2"
-},
-"propio/san-martin-de-tours-obispo/laudes/salmo3": {
-"ref": "salterio/s1/dom/laudes/salmo3"
 },
 "batua/propio/san-martin-de-tours-obispo/visperas/himno": {
 "lineas": [
@@ -30110,60 +28743,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"propio/viernes-de-la-octava-de-pascua/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5516"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek maite zuen ikasle hark esan zion Pedrori: «Jauna da». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6516"
-},
 "propio/viernes-de-la-octava-de-pascua/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -30404,116 +28983,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
-"propio/viernes-de-la-octava-de-pascua/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 5, 8-10"
-},
-{
-"t": "texto",
-"x": "Kristok, Semea izanik ere, oinazearen oinazez ikasi zuen obeditzen; horrela, bere betera iritsirik, betiko salbamenaren iturri bilakatu zen obeditzen dioten guztientzat, apaiz nagusi izendatu baitzuen Jainkoak, Melkisedek bezala."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5516"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/oracion": {
-"ref": "propio/viernes-de-la-octava-de-pascua/laudes/oracion"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Dei egin diezaiogun bidea, egia eta bizia den Kristori, hots eginez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Jainko biziaren Seme, bedeinka zure herria."
-},
-{
-"t": "texto",
-"x": "Elizaren zerbitzari guztien alde eskatzen dizugu, Jauna:"
-},
-{
-"t": "texto",
-"x": "—biziaren ogia senideei zatitzean, beraiek ere ogi horretaz hazi eta sendo daitezela."
-},
-{
-"t": "texto",
-"x": "Kristau herri guztiaren alde eskatzen dizugu, Jauna: egin zaion deiaren arabera ibil dadila,"
-},
-{
-"t": "texto",
-"x": "—eta eutsi diezaiola Espirituaren batasunari bakearen lokarriz."
-},
-{
-"t": "texto",
-"x": "Herrietako agintarien alde eskatzen dizugu: beraien egitekoa zuzentasun- eta maitasun-espirituz bete dezaten,"
-},
-{
-"t": "texto",
-"x": "—herri guztietan bakea eta elkartasuna nagusitu daitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Ospa ahal dezagula zure piztuera, Jauna, aingeru eta santuekin batean,"
-},
-{
-"t": "texto",
-"x": "—eta zure onginahiaren esku uzten ditugu senide hildakoak alai daitezela zure erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Buka ditzagun gure eskariak Jaunaren otoitza esanez:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7516"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5516"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"propio/viernes-de-la-octava-de-pascua/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
-},
 "batua/propio/viernes-santo-la-pasion-del-senor/laudes/himno": {
 "lineas": [
 {
@@ -30524,20 +28993,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0376"
 },
-"propio/viernes-santo-la-pasion-del-senor/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez antifona laburra esango da:"
-},
-{
-"t": "texto",
-"x": "Kristo, gugatik, menpeko egin zen heriotzaraino, gurutzeko heriotzaraino."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5376"
-},
 "batua/propio/viernes-santo-la-pasion-del-senor/visperas/himno": {
 "lineas": [
 {
@@ -30547,20 +29002,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0303"
-},
-"propio/viernes-santo-la-pasion-del-senor/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez antifona laburra esango da:"
-},
-{
-"t": "texto",
-"x": "Kristo, gugatik, menpeko egin zen heriotzaraino, gurutzeko heriotzaraino."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5376"
 },
 "batua/salterio/s1/dom/laudes/himno": {
 "lineas": [
@@ -38317,20 +36758,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0502"
 },
-"tiempo/pascua/s2/dom/laudes/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5511"
-},
 "tiempo/pascua/s2/dom/oracion": {
 "lineas": [
 {
@@ -38352,46 +36779,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O5211"
-},
-"tiempo/pascua/s2/dom/visperas/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"tiempo/pascua/s2/dom/visperas/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"tiempo/pascua/s2/dom/visperas/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
-},
-"tiempo/pascua/s2/dom/visperas/ant_ev": {
-"lineas": [
-{
-"t": "texto",
-"x": "Ikusi nauzulako sinetsi al duzu? Zorionekoak ikusi gabe sinesten dutenak. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6521"
 },
 "batua/tiempo/pascua/s2/dom/visperas/himno": {
 "lineas": [
@@ -38427,139 +36814,14 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
-"tiempo/pascua/s2/dom/visperas/lectura": {
-"ref": "propio/la-ascension-del-senor/laudes/lectura"
-},
-"tiempo/pascua/s2/dom/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin diezaiogun otoitz, Kristo piztu eta bere eskuinaldera jaso duen Jainko Aitari, esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Kristoren aintzaz zaindu ezazu, Jauna, zure herria."
-},
-{
-"t": "texto",
-"x": "Gurutzeko garaipenaz Jesus lurretik goratu zenuen Aita on Horrek,"
-},
-{
-"t": "texto",
-"x": "—erakarri berarengana gizaki guztiak."
-},
-{
-"t": "texto",
-"x": "Goratu zenuen Semearen bitartez, bidal iezaiozu Espiritu Santua zure Elizari,"
-},
-{
-"t": "texto",
-"x": "—gizadi guztiaren batasun-sakramentu izan dadin."
-},
-{
-"t": "texto",
-"x": "Urez eta Espiritu Santuaz sortu dituzun seme-alaba berriak,"
-},
-{
-"t": "texto",
-"x": "—iraun dezatela zintzo beren Bataioko fedean, betiko bizia iritsi arte."
-},
-{
-"t": "texto",
-"x": "Goratu zenuen Semearen bitartez, lagundu, Jauna, sufritzen dutenei, eman askatasuna presoei, osasuna gaixoei,"
-},
-{
-"t": "texto",
-"x": "—eta zure ondasunak ugari gizaki guztiei."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Munduan bizi zirela Kristo aintzatsuaren gorputza eta odola eman zenien gure senide hildakoei,"
-},
-{
-"t": "texto",
-"x": "—emaiezu piztueraren aintza azken egunean."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Kristo Jaunak irakatsitako otoitz berarekin esan dezagun elkarrekin:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7521"
-},
-"tiempo/pascua/s2/dom/visperas/responsorio": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Galde-erantzunaren ordez, hau esango da:"
-},
-{
-"t": "texto",
-"x": "Hau da Jaunak egin duen eguna, gu pozteko eta alaitzeko eguna. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5511"
-},
-"tiempo/pascua/s2/dom/visperas/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
-},
-"tiempo/pascua/s2/dom/visperas/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
-},
-"tiempo/pascua/s2/dom/visperas/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
-},
 "tiempo/pascua/s2/dom/visperas1/ant1": {
-"lineas": [
-{
-"t": "texto",
-"x": "Maria Magdalena eta beste Maria hilobia ikustera joan ziren. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
+"ref": "propio/domingo-de-resurreccion/visperas/ant1"
 },
 "tiempo/pascua/s2/dom/visperas1/ant2": {
-"lineas": [
-{
-"t": "texto",
-"x": "Zatozte eta ikus, Jauna ehortzirik zegoen lekua. Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
+"ref": "propio/domingo-de-resurreccion/visperas/ant2"
 },
 "tiempo/pascua/s2/dom/visperas1/ant3": {
-"lineas": [
-{
-"t": "texto",
-"x": "Jesusek esan zien «Ez beldur izan; zoazte eta esan nire senideei, Galileara joateko; han ikusiko naute». Aleluia."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1511"
+"ref": "propio/domingo-de-resurreccion/visperas/ant3"
 },
 "tiempo/pascua/s2/dom/visperas1/ant_ev": {
 "lineas": [
@@ -38600,13 +36862,13 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P5521"
 },
 "tiempo/pascua/s2/dom/visperas1/salmo1": {
-"ref": "salterio/s1/dom/visperas/salmo1"
+"ref": "propio/domingo-de-resurreccion/visperas/salmo1"
 },
 "tiempo/pascua/s2/dom/visperas1/salmo2": {
-"ref": "salterio/s1/dom/visperas/salmo2"
+"ref": "propio/domingo-de-resurreccion/visperas/salmo2"
 },
 "tiempo/pascua/s2/dom/visperas1/salmo3": {
-"ref": "salterio/s1/dom/visperas/salmo3"
+"ref": "propio/domingo-de-resurreccion/visperas/salmo3"
 },
 "batua/tiempo/pascua/s2/jue/laudes/himno": {
 "lineas": [
@@ -38739,18 +37001,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s2/jue/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 21b-22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5525"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s2/jue/visperas/preces": {
 "lineas": [
@@ -39241,18 +37492,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s2/mar/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 2, 4-5"
-},
-{
-"t": "texto",
-"x": "Hurbil zaitezte Jaunagana. Harri bizia da Jauna, gizakiek baztertua, baina Jainkoaren begietarako aukeratua eta bikaina; harengana hurbiltzen zaretelarik, zuek ere, harri bizi zaretenez, espirituzko tenpluaren eraikuntzan parte hartzen duzue eta apaiz sagaratuak zarete, Jainkoari atsegin zaizkion espirituzko opariak Jesu Kristoren bitartez eskaintzeko."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5523"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s2/mar/visperas/preces": {
 "lineas": [
@@ -39462,18 +37702,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6524"
 },
 "tiempo/pascua/s2/mie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 7, 24-27"
-},
-{
-"t": "texto",
-"x": "Jesusek, beti irauten duenez, inoiz amaituko ez den apaizgoa du. Jesusek betiko salba ditzake beraren bidez Jainkoagana hurbiltzen direnak, bizirik baitago haien alde beti erregutzeko. Benetan, Jesus bezalako apaiz nagusia behar genuen guk: santua, errugabea eta kutsugabea, bekatariengandik bereizia eta zeruak baino gorago jasoa. Honek ez du, beste apaizek bezala, lehenengo bere bekatuengatik eta gero herriarenengatik egunero opariak eskaini beharrik, behin betiko egin baitzuen hori, bere burua opari eskaini zuenean."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5524"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s2/mie/visperas/preces": {
 "lineas": [
@@ -39803,18 +38032,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s2/vie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 5, 8-10"
-},
-{
-"t": "texto",
-"x": "Kristok, Semea izanik ere, oinazearen oinazez ikasi zuen obeditzen; horrela, bere betera iritsirik, betiko salbamenaren iturri bilakatu zen obeditzen dioten guztientzat, apaiz nagusi izendatu baitzuen Jainkoak, Melkisedek bezala."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5526"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s2/vie/visperas/preces": {
 "lineas": [
@@ -40132,85 +38350,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s3/dom/visperas/lectura": {
-"ref": "propio/la-ascension-del-senor/laudes/lectura"
+"ref": "tiempo/pascua/s2/dom/visperas/lectura"
 },
 "tiempo/pascua/s3/dom/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin diezaiogun otoitz hil eta piztu zen Kristo gure Jaunari, eta orain gure bitarteko denari, eta esan diezaiogun:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Kristo, Errege garaile, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Kristo, herri guztien argi eta salbamen,"
-},
-{
-"t": "texto",
-"x": "—isur ezazu Espiritu Santuaren sua, munduaren erdian zure piztueraren testigu izatea nahi izan duzunei."
-},
-{
-"t": "texto",
-"x": "Israel herriak ezagut zaitzala itxaroten duen Mesias bezala,"
-},
-{
-"t": "texto",
-"x": "—eta lur guztia bete dadila zure aintzaren ezagueraz."
-},
-{
-"t": "texto",
-"x": "Gorde gaitzazu zure Elizaren batasunean,"
-},
-{
-"t": "texto",
-"x": "—eta egizu Eliza honek aurrera egin dezala egunero Zuk prestatzen diozun betetasunerantz."
-},
-{
-"t": "texto",
-"x": "Gure etsai den heriotza garaitu duzun Horrek, suntsitu gugan zure etsai den gaitza,"
-},
-{
-"t": "texto",
-"x": "—Zuretzat, garaile hilezkor Horrentzat bizi gaitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Kristo Salbatzaile, heriotzaraino esaneko eginik Aitaren eskuinaldera jasoa izan zaren Horrek,"
-},
-{
-"t": "texto",
-"x": "—har itzazu hildako gure senideak zure aintzazko erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Esan dezagun orain Kristo berak otoitzerako eredu utzi zigun otoitza:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7511"
+"ref": "propio/domingo-de-resurreccion/visperas/preces"
 },
 "tiempo/pascua/s3/dom/visperas/responsorio": {
 "lineas": [
@@ -40569,96 +38712,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s3/jue/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 21b-22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5525"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s3/jue/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gorets dezagun pozik hilen artetik eta lehenengo piztu zen Kristo eta otoitz egin diezaiogun esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hilen artetik piztu zaren Horrek, entzun gaitzazu, Jauna."
-},
-{
-"t": "texto",
-"x": "Izan gogoan, Jauna, apostoluen oinarri gainean eraikia eta munduko azken mugaraino zabaldua den zure Eliza santua:"
-},
-{
-"t": "texto",
-"x": "—betor zure bedeinkapen ugaria Zuregan sinesten duten guztien gainera."
-},
-{
-"t": "texto",
-"x": "Gure gorputz-arimen sendagile zaren Jauna,"
-},
-{
-"t": "texto",
-"x": "—zatoz gugana maitasunez eta salba gaitzazu."
-},
-{
-"t": "texto",
-"x": "Gurutzeko oinazeak eraman ondoren orain aintzaz beterik zauden Horrek,"
-},
-{
-"t": "texto",
-"x": "—suspertu eta indar itzazu gaixoak eta atera oinaze guztietatik."
-},
-{
-"t": "texto",
-"x": "Leizeko ilunpean zeudenei piztuera iragarri zenien Horrek,"
-},
-{
-"t": "texto",
-"x": "—askatu lotuak eta zapalduak eta eman ogia gose direnei."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Gurutzean gure heriotza ezereztu eta guztioi bizirako bidea zabaldu zenigun Jauna,"
-},
-{
-"t": "texto",
-"x": "—emaiezu hildako gure senideei zure erreinuko atsedena."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Buka ditzagun gure eskariak Jaunaren otoitza esanez:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7515"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s3/jue/visperas/responsorio": {
 "lineas": [
@@ -40868,74 +38925,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5522"
 },
 "tiempo/pascua/s3/lun/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Bihotza pozez beterik, dei egin diezaiogun Kristori, Haren gizatasuna Espiritu Santuak bizidun eta bizi-emaile egin duenari, eta esan diezaiogun:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Berri itzazu, Jauna, eta biziarazi gauza guztiak."
-},
-{
-"t": "texto",
-"x": "Kristo, munduaren Salbatzaile eta izadi berriaren Errege, zuzen itzazu gure ahalmen guztiak, zure erreinurantz,"
-},
-{
-"t": "texto",
-"x": "—han baitzaude Zu, Aitaren eskuinaldean."
-},
-{
-"t": "texto",
-"x": "Zure Elizan bizi zaren Jaun Horrek,"
-},
-{
-"t": "texto",
-"x": "—Espiritu Santuaren bitartez, eramazu beti egiaren aldera."
-},
-{
-"t": "texto",
-"x": "Ager iezaiezu zure errukia gaixoei, lanpetuei eta hilzorian daudenei,"
-},
-{
-"t": "texto",
-"x": "—guztiak zure onginahian sendo daitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Kristo, argi iraunkor, egunaren bukatze honetan gure maitasuna eskaintzen dizugu,"
-},
-{
-"t": "texto",
-"x": "—eta eskatzen, argi ditzazula hildako gure senideak zure piztuerako aintzaz."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Oroit zaitez gutaz, Jauna, zure erreinura etorriko zarenean, eta erakuts iezaguzu otoitz egiten:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7512"
+"ref": "propio/lunes-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s3/lun/visperas/responsorio": {
 "lineas": [
@@ -41131,96 +39121,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s3/mar/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 2, 4-5"
-},
-{
-"t": "texto",
-"x": "Hurbil zaitezte Jaunagana. Harri bizia da Jauna, gizakiek baztertua, baina Jainkoaren begietarako aukeratua eta bikaina; harengana hurbiltzen zaretelarik, zuek ere, harri bizi zaretenez, espirituzko tenpluaren eraikuntzan parte hartzen duzue eta apaiz sagaratuak zarete, Jainkoari atsegin zaizkion espirituzko opariak Jesu Kristoren bitartez eskaintzeko."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5523"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s3/mar/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gorets dezagun pozik Kristo, lurraren barrenean hilobiratua izan ondoren bizi berrira aintzaz piztu zena, eta esan diezaiogun uste onez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Aintzaren Errege, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Gotzain, presbitero eta diakonoen alde eskatzen dizugu, Jauna, zure herria gogotsu zerbitza dezaten,"
-},
-{
-"t": "texto",
-"x": "—eta onbidean gida dezaten."
-},
-{
-"t": "texto",
-"x": "Zure hitzaren jakintzaz Eliza zerbitzatzen dutenen alde eskatzen dizugu, Jauna,"
-},
-{
-"t": "texto",
-"x": "—zure irakaspenak bihotz garbiz eta zure herria hezteko gogoz ikertu ditzaten."
-},
-{
-"t": "texto",
-"x": "Elizako fededun guztien alde eskatzen dizugu, Jauna, guztiek sinesmenean borroka ona egin dezaten,"
-},
-{
-"t": "texto",
-"x": "—eta helmugarainoko lasterraldia egin ondoren, merezitako koroa irits dezaten."
-},
-{
-"t": "texto",
-"x": "Gure hondamenaren agiria gurutzean hondatu zenuen Horrek,"
-},
-{
-"t": "texto",
-"x": "—aska itzazu gure lokarriak eta atera gaitzazu ilunpetatik."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Hilen lekura jaitsirik, leizeko ateak zabaldu zenituen Horrek,"
-},
-{
-"t": "texto",
-"x": "—har itzazu hildako gure senideak zure erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin dezagun otoitz orain, Kristo gure Jaunak irakatsi bezala:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7513"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s3/mar/visperas/responsorio": {
 "lineas": [
@@ -41416,88 +39320,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s3/mie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 7, 24-27"
-},
-{
-"t": "texto",
-"x": "Jesusek, beti irauten duenez, inoiz amaituko ez den apaizgoa du. Jesusek betiko salba ditzake beraren bidez Jainkoagana hurbiltzen direnak, bizirik baitago haien alde beti erregutzeko. Benetan, Jesus bezalako apaiz nagusia behar genuen guk: santua, errugabea eta kutsugabea, bekatariengandik bereizia eta zeruak baino gorago jasoa. Honek ez du, beste apaizek bezala, lehenengo bere bekatuengatik eta gero herriarenengatik egunero opariak eskaini beharrik, behin betiko egin baitzuen hori, bere burua opari eskaini zuenean."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5524"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s3/mie/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Kristori, hilen artetik piztu eta Aitaren eskuinaldean dagoenari, eska diezaiogun esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Beti bizi zaren Kristo, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Izan gogoan, Jauna, beren bizia zure zerbitzurako eskaini duten guztiak,"
-},
-{
-"t": "texto",
-"x": "—biziera santu baten etsenplu izan daitezen zure herriarentzat."
-},
-{
-"t": "texto",
-"x": "Eman, Jauna, zuzentasun- eta bake-espiritua herrietako agintariei,"
-},
-{
-"t": "texto",
-"x": "—guztiok zure legearen arabera bizi ahal gaitezen lan egin dezaten."
-},
-{
-"t": "texto",
-"x": "Emaguzu bakea gure egunotan,"
-},
-{
-"t": "texto",
-"x": "—eta ugaritu lurreko ondasunak, behartsuek zure ontasunaren aberastasunak goza ditzaten."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Oi Kristo, zure garaipenaz mundu osoa argitu duzu eta frustrazioaren menpe zegoen kreazioa bizira deitu duzu,"
-},
-{
-"t": "texto",
-"x": "—eman gure senide hildakoei betiko argia."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gure gorespen eta eskariak bil ditzagun Kristo berak esandako hitzekin:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7514"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s3/mie/visperas/responsorio": {
 "lineas": [
@@ -41749,88 +39575,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s3/vie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 5, 8-10"
-},
-{
-"t": "texto",
-"x": "Kristok, Semea izanik ere, oinazearen oinazez ikasi zuen obeditzen; horrela, bere betera iritsirik, betiko salbamenaren iturri bilakatu zen obeditzen dioten guztientzat, apaiz nagusi izendatu baitzuen Jainkoak, Melkisedek bezala."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5526"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s3/vie/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Dei egin diezaiogun bidea, egia eta bizia den Kristori, hots eginez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Jainko biziaren Seme, bedeinka zure herria."
-},
-{
-"t": "texto",
-"x": "Elizaren zerbitzari guztien alde eskatzen dizugu, Jauna:"
-},
-{
-"t": "texto",
-"x": "—biziaren ogia senideei zatitzean, beraiek ere ogi horretaz hazi eta sendo daitezela."
-},
-{
-"t": "texto",
-"x": "Kristau herri guztiaren alde eskatzen dizugu, Jauna: egin zaion deiaren arabera ibil dadila,"
-},
-{
-"t": "texto",
-"x": "—eta eutsi diezaiola Espirituaren batasunari bakearen lokarriz."
-},
-{
-"t": "texto",
-"x": "Herrietako agintarien alde eskatzen dizugu: beraien egitekoa zuzentasun- eta maitasun-espirituz bete dezaten,"
-},
-{
-"t": "texto",
-"x": "—herri guztietan bakea eta elkartasuna nagusitu daitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Ospa ahal dezagula zure piztuera, Jauna, aingeru eta santuekin batean,"
-},
-{
-"t": "texto",
-"x": "—eta zure onginahiaren esku uzten ditugu senide hildakoak alai daitezela zure erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Buka ditzagun gure eskariak Jaunaren otoitza esanez:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7516"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s3/vie/visperas/responsorio": {
 "lineas": [
@@ -42116,85 +39864,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s4/dom/visperas/lectura": {
-"ref": "propio/la-ascension-del-senor/laudes/lectura"
+"ref": "tiempo/pascua/s2/dom/visperas/lectura"
 },
 "tiempo/pascua/s4/dom/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin diezaiogun otoitz, Kristo piztu eta bere eskuinaldera jaso duen Jainko Aitari, esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Kristoren aintzaz zaindu ezazu, Jauna, zure herria."
-},
-{
-"t": "texto",
-"x": "Gurutzeko garaipenaz Jesus lurretik goratu zenuen Aita on Horrek,"
-},
-{
-"t": "texto",
-"x": "—erakarri berarengana gizaki guztiak."
-},
-{
-"t": "texto",
-"x": "Goratu zenuen Semearen bitartez, bidal iezaiozu Espiritu Santua zure Elizari,"
-},
-{
-"t": "texto",
-"x": "—gizadi guztiaren batasun-sakramentu izan dadin."
-},
-{
-"t": "texto",
-"x": "Urez eta Espiritu Santuaz sortu dituzun seme-alaba berriak,"
-},
-{
-"t": "texto",
-"x": "—iraun dezatela zintzo beren Bataioko fedean, betiko bizia iritsi arte."
-},
-{
-"t": "texto",
-"x": "Goratu zenuen Semearen bitartez, lagundu, Jauna, sufritzen dutenei, eman askatasuna presoei, osasuna gaixoei,"
-},
-{
-"t": "texto",
-"x": "—eta zure ondasunak ugari gizaki guztiei."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Munduan bizi zirela Kristo aintzatsuaren gorputza eta odola eman zenien gure senide hildakoei,"
-},
-{
-"t": "texto",
-"x": "—emaiezu piztueraren aintza azken egunean."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Kristo Jaunak irakatsitako otoitz berarekin esan dezagun elkarrekin:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7521"
+"ref": "tiempo/pascua/s2/dom/visperas/preces"
 },
 "tiempo/pascua/s4/dom/visperas/responsorio": {
 "lineas": [
@@ -42483,18 +40156,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s4/jue/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 21b-22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5525"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s4/jue/visperas/preces": {
 "lineas": [
@@ -43053,18 +40715,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s4/mar/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 2, 4-5"
-},
-{
-"t": "texto",
-"x": "Hurbil zaitezte Jaunagana. Harri bizia da Jauna, gizakiek baztertua, baina Jainkoaren begietarako aukeratua eta bikaina; harengana hurbiltzen zaretelarik, zuek ere, harri bizi zaretenez, espirituzko tenpluaren eraikuntzan parte hartzen duzue eta apaiz sagaratuak zarete, Jainkoari atsegin zaizkion espirituzko opariak Jesu Kristoren bitartez eskaintzeko."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5523"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s4/mar/visperas/preces": {
 "lineas": [
@@ -43342,18 +40993,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s4/mie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 7, 24-27"
-},
-{
-"t": "texto",
-"x": "Jesusek, beti irauten duenez, inoiz amaituko ez den apaizgoa du. Jesusek betiko salba ditzake beraren bidez Jainkoagana hurbiltzen direnak, bizirik baitago haien alde beti erregutzeko. Benetan, Jesus bezalako apaiz nagusia behar genuen guk: santua, errugabea eta kutsugabea, bekatariengandik bereizia eta zeruak baino gorago jasoa. Honek ez du, beste apaizek bezala, lehenengo bere bekatuengatik eta gero herriarenengatik egunero opariak eskaini beharrik, behin betiko egin baitzuen hori, bere burua opari eskaini zuenean."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5524"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s4/mie/visperas/preces": {
 "lineas": [
@@ -43683,18 +41323,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s4/vie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 5, 8-10"
-},
-{
-"t": "texto",
-"x": "Kristok, Semea izanik ere, oinazearen oinazez ikasi zuen obeditzen; horrela, bere betera iritsirik, betiko salbamenaren iturri bilakatu zen obeditzen dioten guztientzat, apaiz nagusi izendatu baitzuen Jainkoak, Melkisedek bezala."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5526"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s4/vie/visperas/preces": {
 "lineas": [
@@ -44012,85 +41641,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s5/dom/visperas/lectura": {
-"ref": "propio/la-ascension-del-senor/laudes/lectura"
+"ref": "tiempo/pascua/s2/dom/visperas/lectura"
 },
 "tiempo/pascua/s5/dom/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin diezaiogun otoitz hil eta piztu zen Kristo gure Jaunari, eta orain gure bitarteko denari, eta esan diezaiogun:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Kristo, Errege garaile, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Kristo, herri guztien argi eta salbamen,"
-},
-{
-"t": "texto",
-"x": "—isur ezazu Espiritu Santuaren sua, munduaren erdian zure piztueraren testigu izatea nahi izan duzunei."
-},
-{
-"t": "texto",
-"x": "Israel herriak ezagut zaitzala itxaroten duen Mesias bezala,"
-},
-{
-"t": "texto",
-"x": "—eta lur guztia bete dadila zure aintzaren ezagueraz."
-},
-{
-"t": "texto",
-"x": "Gorde gaitzazu zure Elizaren batasunean,"
-},
-{
-"t": "texto",
-"x": "—eta egizu Eliza honek aurrera egin dezala egunero Zuk prestatzen diozun betetasunerantz."
-},
-{
-"t": "texto",
-"x": "Gure etsai den heriotza garaitu duzun Horrek, suntsitu gugan zure etsai den gaitza,"
-},
-{
-"t": "texto",
-"x": "—Zuretzat, garaile hilezkor Horrentzat bizi gaitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Kristo Salbatzaile, heriotzaraino esaneko eginik Aitaren eskuinaldera jasoa izan zaren Horrek,"
-},
-{
-"t": "texto",
-"x": "—har itzazu hildako gure senideak zure aintzazko erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Esan dezagun orain Kristo berak otoitzerako eredu utzi zigun otoitza:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7511"
+"ref": "propio/domingo-de-resurreccion/visperas/preces"
 },
 "tiempo/pascua/s5/dom/visperas/responsorio": {
 "lineas": [
@@ -44381,96 +41935,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6555"
 },
 "tiempo/pascua/s5/jue/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 21b-22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5525"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s5/jue/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gorets dezagun pozik hilen artetik eta lehenengo piztu zen Kristo eta otoitz egin diezaiogun esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Hilen artetik piztu zaren Horrek, entzun gaitzazu, Jauna."
-},
-{
-"t": "texto",
-"x": "Izan gogoan, Jauna, apostoluen oinarri gainean eraikia eta munduko azken mugaraino zabaldua den zure Eliza santua:"
-},
-{
-"t": "texto",
-"x": "—betor zure bedeinkapen ugaria Zuregan sinesten duten guztien gainera."
-},
-{
-"t": "texto",
-"x": "Gure gorputz-arimen sendagile zaren Jauna,"
-},
-{
-"t": "texto",
-"x": "—zatoz gugana maitasunez eta salba gaitzazu."
-},
-{
-"t": "texto",
-"x": "Gurutzeko oinazeak eraman ondoren orain aintzaz beterik zauden Horrek,"
-},
-{
-"t": "texto",
-"x": "—suspertu eta indar itzazu gaixoak eta atera oinaze guztietatik."
-},
-{
-"t": "texto",
-"x": "Leizeko ilunpean zeudenei piztuera iragarri zenien Horrek,"
-},
-{
-"t": "texto",
-"x": "—askatu lotuak eta zapalduak eta eman ogia gose direnei."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Gurutzean gure heriotza ezereztu eta guztioi bizirako bidea zabaldu zenigun Jauna,"
-},
-{
-"t": "texto",
-"x": "—emaiezu hildako gure senideei zure erreinuko atsedena."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Buka ditzagun gure eskariak Jaunaren otoitza esanez:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7515"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s5/jue/visperas/responsorio": {
 "lineas": [
@@ -44612,74 +42080,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5522"
 },
 "tiempo/pascua/s5/lun/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Bihotza pozez beterik, dei egin diezaiogun Kristori, Haren gizatasuna Espiritu Santuak bizidun eta bizi-emaile egin duenari, eta esan diezaiogun:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Berri itzazu, Jauna, eta biziarazi gauza guztiak."
-},
-{
-"t": "texto",
-"x": "Kristo, munduaren Salbatzaile eta izadi berriaren Errege, zuzen itzazu gure ahalmen guztiak, zure erreinurantz,"
-},
-{
-"t": "texto",
-"x": "—han baitzaude Zu, Aitaren eskuinaldean."
-},
-{
-"t": "texto",
-"x": "Zure Elizan bizi zaren Jaun Horrek,"
-},
-{
-"t": "texto",
-"x": "—Espiritu Santuaren bitartez, eramazu beti egiaren aldera."
-},
-{
-"t": "texto",
-"x": "Ager iezaiezu zure errukia gaixoei, lanpetuei eta hilzorian daudenei,"
-},
-{
-"t": "texto",
-"x": "—guztiak zure onginahian sendo daitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Kristo, argi iraunkor, egunaren bukatze honetan gure maitasuna eskaintzen dizugu,"
-},
-{
-"t": "texto",
-"x": "—eta eskatzen, argi ditzazula hildako gure senideak zure piztuerako aintzaz."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Oroit zaitez gutaz, Jauna, zure erreinura etorriko zarenean, eta erakuts iezaguzu otoitz egiten:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7512"
+"ref": "propio/lunes-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s5/lun/visperas/responsorio": {
 "lineas": [
@@ -44875,96 +42276,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s5/mar/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 2, 4-5"
-},
-{
-"t": "texto",
-"x": "Hurbil zaitezte Jaunagana. Harri bizia da Jauna, gizakiek baztertua, baina Jainkoaren begietarako aukeratua eta bikaina; harengana hurbiltzen zaretelarik, zuek ere, harri bizi zaretenez, espirituzko tenpluaren eraikuntzan parte hartzen duzue eta apaiz sagaratuak zarete, Jainkoari atsegin zaizkion espirituzko opariak Jesu Kristoren bitartez eskaintzeko."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5523"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s5/mar/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gorets dezagun pozik Kristo, lurraren barrenean hilobiratua izan ondoren bizi berrira aintzaz piztu zena, eta esan diezaiogun uste onez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Aintzaren Errege, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Gotzain, presbitero eta diakonoen alde eskatzen dizugu, Jauna, zure herria gogotsu zerbitza dezaten,"
-},
-{
-"t": "texto",
-"x": "—eta onbidean gida dezaten."
-},
-{
-"t": "texto",
-"x": "Zure hitzaren jakintzaz Eliza zerbitzatzen dutenen alde eskatzen dizugu, Jauna,"
-},
-{
-"t": "texto",
-"x": "—zure irakaspenak bihotz garbiz eta zure herria hezteko gogoz ikertu ditzaten."
-},
-{
-"t": "texto",
-"x": "Elizako fededun guztien alde eskatzen dizugu, Jauna, guztiek sinesmenean borroka ona egin dezaten,"
-},
-{
-"t": "texto",
-"x": "—eta helmugarainoko lasterraldia egin ondoren, merezitako koroa irits dezaten."
-},
-{
-"t": "texto",
-"x": "Gure hondamenaren agiria gurutzean hondatu zenuen Horrek,"
-},
-{
-"t": "texto",
-"x": "—aska itzazu gure lokarriak eta atera gaitzazu ilunpetatik."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Hilen lekura jaitsirik, leizeko ateak zabaldu zenituen Horrek,"
-},
-{
-"t": "texto",
-"x": "—har itzazu hildako gure senideak zure erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin dezagun otoitz orain, Kristo gure Jaunak irakatsi bezala:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7513"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s5/mar/visperas/responsorio": {
 "lineas": [
@@ -45153,88 +42468,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s5/mie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 7, 24-27"
-},
-{
-"t": "texto",
-"x": "Jesusek, beti irauten duenez, inoiz amaituko ez den apaizgoa du. Jesusek betiko salba ditzake beraren bidez Jainkoagana hurbiltzen direnak, bizirik baitago haien alde beti erregutzeko. Benetan, Jesus bezalako apaiz nagusia behar genuen guk: santua, errugabea eta kutsugabea, bekatariengandik bereizia eta zeruak baino gorago jasoa. Honek ez du, beste apaizek bezala, lehenengo bere bekatuengatik eta gero herriarenengatik egunero opariak eskaini beharrik, behin betiko egin baitzuen hori, bere burua opari eskaini zuenean."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5524"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s5/mie/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Kristori, hilen artetik piztu eta Aitaren eskuinaldean dagoenari, eska diezaiogun esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Beti bizi zaren Kristo, entzun gaitzazu."
-},
-{
-"t": "texto",
-"x": "Izan gogoan, Jauna, beren bizia zure zerbitzurako eskaini duten guztiak,"
-},
-{
-"t": "texto",
-"x": "—biziera santu baten etsenplu izan daitezen zure herriarentzat."
-},
-{
-"t": "texto",
-"x": "Eman, Jauna, zuzentasun- eta bake-espiritua herrietako agintariei,"
-},
-{
-"t": "texto",
-"x": "—guztiok zure legearen arabera bizi ahal gaitezen lan egin dezaten."
-},
-{
-"t": "texto",
-"x": "Emaguzu bakea gure egunotan,"
-},
-{
-"t": "texto",
-"x": "—eta ugaritu lurreko ondasunak, behartsuek zure ontasunaren aberastasunak goza ditzaten."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Oi Kristo, zure garaipenaz mundu osoa argitu duzu eta frustrazioaren menpe zegoen kreazioa bizira deitu duzu,"
-},
-{
-"t": "texto",
-"x": "—eman gure senide hildakoei betiko argia."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Gure gorespen eta eskariak bil ditzagun Kristo berak esandako hitzekin:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7514"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s5/mie/visperas/responsorio": {
 "lineas": [
@@ -45505,88 +42742,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s5/vie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 5, 8-10"
-},
-{
-"t": "texto",
-"x": "Kristok, Semea izanik ere, oinazearen oinazez ikasi zuen obeditzen; horrela, bere betera iritsirik, betiko salbamenaren iturri bilakatu zen obeditzen dioten guztientzat, apaiz nagusi izendatu baitzuen Jainkoak, Melkisedek bezala."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5526"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s5/vie/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Dei egin diezaiogun bidea, egia eta bizia den Kristori, hots eginez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Jainko biziaren Seme, bedeinka zure herria."
-},
-{
-"t": "texto",
-"x": "Elizaren zerbitzari guztien alde eskatzen dizugu, Jauna:"
-},
-{
-"t": "texto",
-"x": "—biziaren ogia senideei zatitzean, beraiek ere ogi horretaz hazi eta sendo daitezela."
-},
-{
-"t": "texto",
-"x": "Kristau herri guztiaren alde eskatzen dizugu, Jauna: egin zaion deiaren arabera ibil dadila,"
-},
-{
-"t": "texto",
-"x": "—eta eutsi diezaiola Espirituaren batasunari bakearen lokarriz."
-},
-{
-"t": "texto",
-"x": "Herrietako agintarien alde eskatzen dizugu: beraien egitekoa zuzentasun- eta maitasun-espirituz bete dezaten,"
-},
-{
-"t": "texto",
-"x": "—herri guztietan bakea eta elkartasuna nagusitu daitezen."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Ospa ahal dezagula zure piztuera, Jauna, aingeru eta santuekin batean,"
-},
-{
-"t": "texto",
-"x": "—eta zure onginahiaren esku uzten ditugu senide hildakoak alai daitezela zure erreinuan."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Buka ditzagun gure eskariak Jaunaren otoitza esanez:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7516"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/preces"
 },
 "tiempo/pascua/s5/vie/visperas/responsorio": {
 "lineas": [
@@ -45826,85 +42985,10 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s6/dom/visperas/lectura": {
-"ref": "propio/la-ascension-del-senor/laudes/lectura"
+"ref": "tiempo/pascua/s2/dom/visperas/lectura"
 },
 "tiempo/pascua/s6/dom/visperas/preces": {
-"lineas": [
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Egin diezaiogun otoitz, Kristo piztu eta bere eskuinaldera jaso duen Jainko Aitari, esanez:"
-},
-{
-"t": "r",
-"x": "R."
-},
-{
-"t": "texto",
-"x": "Kristoren aintzaz zaindu ezazu, Jauna, zure herria."
-},
-{
-"t": "texto",
-"x": "Gurutzeko garaipenaz Jesus lurretik goratu zenuen Aita on Horrek,"
-},
-{
-"t": "texto",
-"x": "—erakarri berarengana gizaki guztiak."
-},
-{
-"t": "texto",
-"x": "Goratu zenuen Semearen bitartez, bidal iezaiozu Espiritu Santua zure Elizari,"
-},
-{
-"t": "texto",
-"x": "—gizadi guztiaren batasun-sakramentu izan dadin."
-},
-{
-"t": "texto",
-"x": "Urez eta Espiritu Santuaz sortu dituzun seme-alaba berriak,"
-},
-{
-"t": "texto",
-"x": "—iraun dezatela zintzo beren Bataioko fedean, betiko bizia iritsi arte."
-},
-{
-"t": "texto",
-"x": "Goratu zenuen Semearen bitartez, lagundu, Jauna, sufritzen dutenei, eman askatasuna presoei, osasuna gaixoei,"
-},
-{
-"t": "texto",
-"x": "—eta zure ondasunak ugari gizaki guztiei."
-},
-{
-"t": "rubrica",
-"x": "Nork bere eskariak ere egin ditzake."
-},
-{
-"t": "texto",
-"x": "Munduan bizi zirela Kristo aintzatsuaren gorputza eta odola eman zenien gure senide hildakoei,"
-},
-{
-"t": "texto",
-"x": "—emaiezu piztueraren aintza azken egunean."
-},
-{
-"t": "titulo",
-"x": "Jaunaren otoitza"
-},
-{
-"t": "v",
-"x": "V."
-},
-{
-"t": "texto",
-"x": "Kristo Jaunak irakatsitako otoitz berarekin esan dezagun elkarrekin:"
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V7521"
+"ref": "tiempo/pascua/s2/dom/visperas/preces"
 },
 "tiempo/pascua/s6/dom/visperas/responsorio": {
 "lineas": [
@@ -46185,18 +43269,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s6/jue/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 3, 18. 21b-22"
-},
-{
-"t": "texto",
-"x": "Kristok heriotza jasan zuen bekatuengatik behin betiko, errugabeak errudunengatik, zuek Jainkoagana eramateko. Gizakia zenez, heriotza jasan zuen, baina bizia hartu zuen berriro Espirituagandik. Jesu Kristo, zerura igo ondoren, Jainkoaren eskuinaldean dago eta menpean ditu aingeruak, aginteak eta indarrak."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5525"
+"ref": "propio/jueves-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s6/jue/visperas/preces": {
 "lineas": [
@@ -46687,18 +43760,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s6/mar/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "1 P 2, 4-5"
-},
-{
-"t": "texto",
-"x": "Hurbil zaitezte Jaunagana. Harri bizia da Jauna, gizakiek baztertua, baina Jainkoaren begietarako aukeratua eta bikaina; harengana hurbiltzen zaretelarik, zuek ere, harri bizi zaretenez, espirituzko tenpluaren eraikuntzan parte hartzen duzue eta apaiz sagaratuak zarete, Jainkoari atsegin zaizkion espirituzko opariak Jesu Kristoren bitartez eskaintzeko."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5523"
+"ref": "propio/martes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s6/mar/visperas/preces": {
 "lineas": [
@@ -46976,18 +44038,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s6/mie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 7, 24-27"
-},
-{
-"t": "texto",
-"x": "Jesusek, beti irauten duenez, inoiz amaituko ez den apaizgoa du. Jesusek betiko salba ditzake beraren bidez Jainkoagana hurbiltzen direnak, bizirik baitago haien alde beti erregutzeko. Benetan, Jesus bezalako apaiz nagusia behar genuen guk: santua, errugabea eta kutsugabea, bekatariengandik bereizia eta zeruak baino gorago jasoa. Honek ez du, beste apaizek bezala, lehenengo bere bekatuengatik eta gero herriarenengatik egunero opariak eskaini beharrik, behin betiko egin baitzuen hori, bere burua opari eskaini zuenean."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5524"
+"ref": "propio/miercoles-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s6/mie/visperas/preces": {
 "lineas": [
@@ -47283,18 +44334,7 @@
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0501"
 },
 "tiempo/pascua/s6/vie/visperas/lectura": {
-"lineas": [
-{
-"t": "cita",
-"x": "Heb 5, 8-10"
-},
-{
-"t": "texto",
-"x": "Kristok, Semea izanik ere, oinazearen oinazez ikasi zuen obeditzen; horrela, bere betera iritsirik, betiko salbamenaren iturri bilakatu zen obeditzen dioten guztientzat, apaiz nagusi izendatu baitzuen Jainkoak, Melkisedek bezala."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5526"
+"ref": "propio/viernes-de-la-octava-de-pascua/visperas/lectura"
 },
 "tiempo/pascua/s6/vie/visperas/preces": {
 "lineas": [

@@ -26,7 +26,7 @@
     "x": "eta amaibako egunetan. Amen. Aleluia."
    }
   ],
-  "fuente": "https://bezperak-abendugabonak.blogspot.com/2026/09/jaunaren-bateoa-ii.html"
+  "fuente": "https://abendukogorespenak.blogspot.com/2026/12/iii-eguaztena.html"
  },
  "fijo/visperas/apertura": {
   "ref": "fijo/laudes/apertura"
@@ -127,7 +127,7 @@
     "x": "R/. Eskerrak Jainkoari."
    }
   ],
-  "fuente": "https://abendukogorespenak.blogspot.com/2024/12/abenduaren-24.html"
+  "fuente": "https://abendukogorespenak.blogspot.com/2024/12/bigarren-astea.html"
  },
  "fijo/laudes/conclusion-pascua": {
   "lineas": [
@@ -185,7 +185,7 @@
     "x": "Aintza Aitari eta Semeari,\neta Espiritu Santuari.\nLehen lez, orain eta beti,\neta amaibako egunetan. Amen."
    }
   ],
-  "fuente": "https://bezperak-abendugabonak.blogspot.com/2026/09/jaunaren-bateoa-ii.html"
+  "fuente": "https://bezperak-abendugabonak.blogspot.com/2026/08/i.html"
  },
  "fijo/visperas/conclusion": {
   "lineas": [
@@ -218,7 +218,20 @@
     "x": "R/. Eskerrak Jainkoari."
    }
   ],
-  "fuente": "https://bezperak-abendugabonak.blogspot.com/2026/11/gabonetako-2-domekea-ii.html"
+  "fuente": "https://bezperak-abendugabonak.blogspot.com/2026/08/i.html"
+ },
+ "fijo/visperas/conclusion-pascua": {
+  "lineas": [
+   {
+    "t": "v",
+    "x": "V/. Zoaze Jaunaren bakean. Alleluia, alleluia."
+   },
+   {
+    "t": "r",
+    "x": "R/. Eskerrak Jainkoari. Alleluia, alleluia."
+   }
+  ],
+  "fuente": "https://pazko-bezperak.blogspot.com/2026/11/pazko-zortziurreneko-barikua.html"
  },
  "fijo/padrenuestro": {
   "lineas": [
