@@ -322,6 +322,24 @@ def test_las_tres_noches_corregidas_no_dejan_partes_vacias_por_la_eleccion(texto
         assert faltas == [], (fecha, faltas)
 
 
+def test_conmemoracion_de_la_octava_de_navidad_tras_la_oracion_del_dia(textos_reales):
+    # OLEO 239, como «Liturgia euskaraz»: en el santo de la octava, tras la oración del día, la rúbrica,
+    # la antífona y la oración del santo; la feria no la lleva, ni las primeras Vísperas de otra fiesta.
+    def partes(dia, cel, hora):
+        return [p["parte"] for p in dia["celebraciones"][cel]["horas"][hora]]
+    becket = generar.generar_dia(date(2026, 12, 29), textos_reales, {})
+    assert becket["celebraciones"][1]["id"] == "santo-tomas-becket-obispo-y-martir"
+    for hora in ("laudes", "visperas"):
+        assert partes(becket, 1, hora)[-3:] == ["oracion", "conmemoracion", "conclusion"], hora
+        assert "conmemoracion" not in partes(becket, 0, hora), hora
+        p = next(p for p in becket["celebraciones"][1]["horas"][hora] if p["parte"] == "conmemoracion")
+        assert p["batua"] and "Tomas Becket" in " ".join(l["x"] for l in p["lineas"])
+    silvestre = generar.generar_dia(date(2026, 12, 31), textos_reales, {})
+    assert "conmemoracion" in partes(silvestre, 1, "laudes")
+    assert silvestre["celebraciones"][1]["visperas_de"]["cuales"] == "primeras"
+    assert "conmemoracion" not in partes(silvestre, 1, "visperas")
+
+
 # ── Salmos propios del tiempo ───────────────────────────────────────────────
 
 def salmo(dia, hora, parte, cel=0):

@@ -1,0 +1,116 @@
+{
+ "propio/san-silvestre-i-papa/laudes/conmemoracion": {
+  "lineas": [
+   {
+    "t": "rubrica",
+    "x": "Jaunaren Jaiotzaren zortziurrenean Gorespenetan santu baten oroitzapena egiten denean, honela egiten da (ik. OLEO 239): azken otoitzaren ondoren (honen amaiera utzita), santuaren antifona berezia eta santuaren otoitza, amaierarekin, eransten dira."
+   },
+   {
+    "t": "ant",
+    "x": "Ant."
+   },
+   {
+    "t": "texto",
+    "x": "Ez zarete zuek mintzatuko, zuen Aitaren Espiritua mintzatuko da zuen bidez."
+   },
+   {
+    "t": "titulo",
+    "x": "Otoitza"
+   },
+   {
+    "t": "v",
+    "x": "V."
+   },
+   {
+    "t": "texto",
+    "x": "Zatoz, Jauna, zeure herriari laguntzera; eta, Silvestre aita santuaren otoitzari esker, emaiozu indar, orainaldiko bizitza honetan Zu gidari izanik, betiereko bizira zoriontsu irits dadin. Zure Seme Jesu Kristo gure Jaunaren bitartez, Zurekin eta Espiritu Santuarekin batean Jainko eta errege bizi baita, gizaldi eta gizaldietan."
+   },
+   {
+    "t": "r",
+    "x": "R."
+   },
+   {
+    "t": "texto",
+    "x": "Amen."
+   }
+  ],
+  "batua": true,
+  "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9608, L6889, O8891"
+ },
+ "propio/santo-tomas-becket-obispo-y-martir/laudes/conmemoracion": {
+  "lineas": [
+   {
+    "t": "rubrica",
+    "x": "Jaunaren Jaiotzaren zortziurrenean Gorespenetan santu baten oroitzapena egiten denean, honela egiten da (ik. OLEO 239): azken otoitzaren ondoren (honen amaiera utzita), santuaren antifona berezia eta santuaren otoitza, amaierarekin, eransten dira."
+   },
+   {
+    "t": "ant",
+    "x": "Ant."
+   },
+   {
+    "t": "texto",
+    "x": "Mundu honetan bere bizia gutxiesten duenak betiko bizirako gordeko du."
+   },
+   {
+    "t": "titulo",
+    "x": "Otoitza"
+   },
+   {
+    "t": "v",
+    "x": "V."
+   },
+   {
+    "t": "texto",
+    "x": "Oi Jainko, bihotz handiko gizon egin zenuen Tomas Becket martiri santua, hark bere bizia zuzentasunaren alde emateraino; egizu, haren otoitzari esker, egon gaitezela prest geure biziari mundu honetan Kristorengatik uko egiteko, gero zeruan aurkitu ahal dezagun. Zure Seme Jesu Kristo gure Jaunaren bitartez, Zurekin eta Espiritu Santuarekin batean Jainko eta errege bizi baita, gizaldi eta gizaldietan."
+   },
+   {
+    "t": "r",
+    "x": "R."
+   },
+   {
+    "t": "texto",
+    "x": "Amen."
+   }
+  ],
+  "batua": true,
+  "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9608, L6888, O8881"
+ },
+ "propio/santo-tomas-becket-obispo-y-martir/visperas/conmemoracion": {
+  "lineas": [
+   {
+    "t": "rubrica",
+    "x": "Jaunaren Jaiotzaren zortziurrenean Bezperetan santu baten oroitzapena egiten denean, honela egiten da (ik. OLEO 239): azken otoitzaren ondoren (honen amaiera utzita), santuaren antifona berezia eta santuaren otoitza, amaierarekin, eransten dira."
+   },
+   {
+    "t": "ant",
+    "x": "Ant."
+   },
+   {
+    "t": "texto",
+    "x": "Santuek Jainkoaren erreinuan dute egoitza, eta han aurkitu dute betiereko atsedena."
+   },
+   {
+    "t": "titulo",
+    "x": "Otoitza"
+   },
+   {
+    "t": "v",
+    "x": "V."
+   },
+   {
+    "t": "texto",
+    "x": "Oi Jainko, bihotz handiko gizon egin zenuen Tomas Becket martiri santua, hark bere bizia zuzentasunaren alde emateraino; egizu, haren otoitzari esker, egon gaitezela prest geure biziari mundu honetan Kristorengatik uko egiteko, gero zeruan aurkitu ahal dezagun. Zure Seme Jesu Kristo gure Jaunaren bitartez, Zurekin eta Espiritu Santuarekin batean Jainko eta errege bizi baita, gizaldi eta gizaldietan."
+   },
+   {
+    "t": "r",
+    "x": "R."
+   },
+   {
+    "t": "texto",
+    "x": "Amen."
+   }
+  ],
+  "batua": true,
+  "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9609, V6888, O8881"
+ }
+}

@@ -517,7 +517,21 @@ def componer(info: dict, cel: dict, hora: str, textos: dict, faltan: dict, noche
             partes.append({"parte": nombre, **cab, "clave": clave,
                            **{k: pieza[k] for k in ("titulo", "lineas", "prueba", "fuente", "batua") if k in pieza}})
         anterior = pieza
+        if parte == "oracion" and hora in ("laudes", "visperas") and es_conmemoracion(info, cel):
+            # Conmemoración del santo en la octava de Navidad (OLEO 239), como «Liturgia euskaraz»: tras la
+            # oración del día, la rúbrica, la antífona y la oración del santo (en batua, de
+            # `referencia/conmemoracion.py`). No en las primeras Vísperas de otra celebración (`visperas1`).
+            c, p = resolver(textos, [f"propio/{cel['id']}/{hora}/conmemoracion"])
+            if p is not None:
+                partes.append({"parte": "conmemoracion", "clave": c,
+                               **{k: p[k] for k in ("titulo", "lineas", "fuente", "batua") if k in p}})
     return partes
+
+
+def es_conmemoracion(info: dict, cel: dict) -> bool:
+    """¿El santo del día solo se conmemora? En la octava de Navidad el motor llama a la feria como al santo
+    (`clave_dia` le pone «-feria») y el santo sale como celebración opcional."""
+    return cel["opcional"] and clave_dia(info["r"]).endswith("-feria")
 
 
 # ── El día ──────────────────────────────────────────────────────────────────

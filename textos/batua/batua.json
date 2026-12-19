@@ -20036,16 +20036,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8091"
 },
-"propio/san-silvestre-i-papa/laudes/fijo/conclusion": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Jaunaren Jaiotzaren zortziurrenean Gorespenetan santu baten oroitzapena egiten denean, honela egiten da (ik. OLEO 239): azken otoitzaren ondoren (honen amaiera utzita), santuaren antifona berezia eta santuaren otoitza, amaierarekin, eransten dira."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9608"
-},
 "propio/san-vicente-de-paul/laudes/ant_ev": {
 "lineas": [
 {
@@ -25110,26 +25100,6 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9651"
-},
-"propio/santo-tomas-becket-obispo-y-martir/laudes/fijo/conclusion": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Jaunaren Jaiotzaren zortziurrenean Gorespenetan santu baten oroitzapena egiten denean, honela egiten da (ik. OLEO 239): azken otoitzaren ondoren (honen amaiera utzita), santuaren antifona berezia eta santuaren otoitza, amaierarekin, eransten dira."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9608"
-},
-"propio/santo-tomas-becket-obispo-y-martir/visperas/fijo/conclusion": {
-"lineas": [
-{
-"t": "rubrica",
-"x": "Jaunaren Jaiotzaren zortziurrenean Bezperetan santu baten oroitzapena egiten denean, honela egiten da (ik. OLEO 239): azken otoitzaren ondoren (honen amaiera utzita), santuaren antifona berezia eta santuaren otoitza, amaierarekin, eransten dira."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9609"
 },
 "propio/santo-tomas-de-aquino/visperas/ant_ev": {
 "lineas": [
