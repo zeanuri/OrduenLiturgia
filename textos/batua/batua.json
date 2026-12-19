@@ -217,7 +217,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V9005"
 },
-"propio/bienaventurada-virgen-maria-madre-de-la-iglesia/laudes/himno": {
+"batua/propio/bienaventurada-virgen-maria-madre-de-la-iglesia/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -237,7 +237,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6480"
 },
-"propio/bienaventurada-virgen-maria-madre-de-la-iglesia/visperas/himno": {
+"batua/propio/bienaventurada-virgen-maria-madre-de-la-iglesia/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -459,7 +459,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9111_D"
 },
-"propio/conmemoracion-de-los-fieles-difuntos/laudes/himno": {
+"batua/propio/conmemoracion-de-los-fieles-difuntos/laudes/himno": {
 "lineas": [
 {
 "t": "rubrica",
@@ -690,6 +690,28 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9111_D"
 },
+"batua/propio/conmemoracion-de-los-fieles-difuntos/visperas/himno": {
+"lineas": [
+{
+"t": "rubrica",
+"x": "I [II]"
+},
+{
+"t": "estrofa",
+"x": "Gogoratuaz izan zirenak\nmunduan gure artean\nuste on eta otoitz apalez\ngaituzu zure aurrean.\n\nHaiek eta gu lana egiten\njardunak hemen lurrean,\nhartu gaitzazu ogia jaten\nzeruko mahai ederrean.\n\nZuk deiturikan elkartu ginen\nsinesmen bat bakarrean,\neta ibili zure elizan,\nArtzain Onaren larrean.\n\nHaiek eta gu lana egiten\njardunak hemen lurrean,\nhartu gaitzazu ogia jaten\nzeruko mahai ederrean.\n\nHaiek aurretik ta gu ondoren\ngoaz bidezidorrean,\ndenok senide eta elkarren\nlaguntzaren beharrean.\n\nHaiek eta gu lana egiten\njardunak hemen lurrean,\nhartu gaitzazu ogia jaten\nzeruko mahai ederrean."
+},
+{
+"t": "rubrica",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Bizia labur, hiltzea ziur:\ngauza dudarik gabea.\nZeruko Jauna, guri begira;\nZurekin har hil zaiguna:\nZuk eman goiko bakea.\n\nZure Semea duzu emana\nZugan dadin gizakia.\nHonentzat Harek eman odola\notoi, alfer ez dadila:\npitz dadin Kristo bezala.\n\nLurpean barna erein ondoan\naltxatzen zaigu hazia.\nGorputza berdin da ehortzia\npiztu eta goza dezan\nbetiereko bizia.\n\nEtzan mundurik, etzan mendirik,\norduko maite gintuzun.\nOtoitzak eta negarrak entzun,\nhil beharren lur hontatik:\ndenak Zugan bil gaitzazun.\n\nIzar guztiak ez dute bera\nzeruan gauaz dirdira.\nFededun hila egin dadila\nZuk nahi izan duzun hura\ngozatuz argi zabala."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0700"
+},
 "propio/dedicacion-de-la-basilica-de-letran/laudes/fijo/conclusion": {
 "lineas": [
 {
@@ -904,6 +926,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9111_C"
 },
+"batua/propio/dedicacion-de-la-basilica-de-letran/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zorionekoa zu, Jesusen Eliza,\nJainko misterioa mundu-bihotzean:\nJainkoa gure bila, besoak zabalik,\nitxaropen iturri bizitza latzean.\n\nZorionekoa zu, Jesusen Eliza,\nJaungoikoaren herri, guztien etxea:\npobre eta aberats, beltz eta zuriak\ndenek berea duten babes-aterpea.\n\nZorionekoa zu, Jesusen Eliza,\nzerbitzuzko agintez ongi eratua:\nerantzukia hartzen ta oinak garbitzen,\nMaisuaren eskolan apalki ohitua.\n\nZorionekoa zu, Jesusen eliza,\nsekularren ekintza zuregan duzuna:\ngizon, andre ta gazte, guztia edertzen:\nartea, gizartea, lana maitasuna."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0711"
+},
 "propio/dedicacion-de-la-basilica-de-letran/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -1117,6 +1149,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9111_C"
+},
+"batua/propio/dedicacion-de-la-basilica-de-letran/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zu, Eliza, Kristok bildu jendea,\nzu bataioz Kristoren artaldea.\nZu, denen etxea, Jaunaren Eliza,\nzuri aintza.\n\nBat gabiltza, denen adiskide,\nbat bihotza, dena goiko fede:\nKristo argi eta Kristo bide, zeru alde.\n\nZu, Eliza, Kristok bildu jendea,\nzu bataioz Kristoren artaldea.\nZu, denen etxea, Jaunaren Eliza, \nzuri aintza.\n\nBat gabiltza, Kristo aitzindari,\nbat bihotza, elkarrekin ari:\npitz dezagun Haren argi hori munduari.\n\nZu, Eliza, Kristok bildu jendea,\nzu bataioz Kristoren artaldea.\nZu, denen etxea, Jaunaren Eliza, \nzuri aintza.\n\nBat gabiltza, Kristo guk eguzki,\nbat bihotza, beldur gabe joaki.\nAi! munduak Jainkoa baleki nolaz aurki!\n\nZu, Eliza, Kristok bildu jendea,\nzu bataioz Kristoren artaldea.\nZu, denen etxea, Jaunaren Eliza, \nzuri aintza."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0711"
 },
 "propio/dedicacion-de-la-basilica-de-santa-maria-la-mayor/laudes/ant_ev": {
 "lineas": [
@@ -1418,7 +1460,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9581"
 },
-"propio/domingo-de-pentecostes/laudes/himno": {
+"batua/propio/domingo-de-pentecostes/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -1694,7 +1736,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9581"
 },
-"propio/domingo-de-pentecostes/visperas/himno": {
+"batua/propio/domingo-de-pentecostes/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -2128,7 +2170,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9581"
 },
-"propio/domingo-de-pentecostes/visperas1/himno": {
+"batua/propio/domingo-de-pentecostes/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -2361,7 +2403,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6361_B"
 },
-"propio/domingo-de-ramos-en-la-pasion-del-senor/laudes/himno": {
+"batua/propio/domingo-de-ramos-en-la-pasion-del-senor/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -2417,6 +2459,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6361_C"
 },
+"batua/propio/domingo-de-ramos-en-la-pasion-del-senor/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Gurutzea gure aintza!\n\nHeriotza biziak hil du,\nBera hilez gu salbatu.\nGizon zaharra zapaldu digu\nbizi berriz gu jainkotu.\n\nGurutzea gure maitasun,\nbera gure alaitasun!\nGurutzea gure askatasun,\nBera gure handitasun!\n\nGurutzea gure aintza!\n\nGurutzetik Jainkoak gaitu\nbere indarrez gu indartu.\nJaun ahaltsua gurekin dugu,\nnork behar gaitu beldurtu?\n\nGurutzea gure maitasun,\nbera gure alaitasun!\nGurutzea gure askatasun,\nBera gure handitasun!\n\nGurutzea gure aintza!\n\nGurutzea itsuen argi,\ngosetuen asegarri.\nGurutzea salbamen harri,\negarrituen egarri.\n\nGurutzea gure maitasun,\nbera gure alaitasun!\nGurutzea gure askatasun,\nBera gure handitasun!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0361"
+},
 "propio/domingo-de-ramos-en-la-pasion-del-senor/visperas1/ant_ev-A": {
 "lineas": [
 {
@@ -2470,6 +2522,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6361_C"
+},
+"batua/propio/domingo-de-ramos-en-la-pasion-del-senor/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Gurutzea gure aintza!\n\nHeriotza biziak hil du,\nBera hilez gu salbatu.\nGizon zaharra zapaldu digu\nbizi berriz gu jainkotu.\n\nGurutzea gure maitasun,\nbera gure alaitasun!\nGurutzea gure askatasun,\nBera gure handitasun!\n\nGurutzea gure aintza!\n\nGurutzetik Jainkoak gaitu\nbere indarrez gu indartu.\nJaun ahaltsua gurekin dugu,\nnork behar gaitu beldurtu?\n\nGurutzea gure maitasun,\nbera gure alaitasun!\nGurutzea gure askatasun,\nBera gure handitasun!\n\nGurutzea gure aintza!\n\nGurutzea itsuen argi,\ngosetuen asegarri.\nGurutzea salbamen harri,\negarrituen egarri.\n\nGurutzea gure maitasun,\nbera gure alaitasun!\nGurutzea gure askatasun,\nBera gure handitasun!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0361"
 },
 "propio/domingo-de-resurreccion/laudes/ant_ev-A": {
 "lineas": [
@@ -2707,7 +2769,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/domingo-de-resurreccion/laudes/himno": {
+"batua/propio/domingo-de-resurreccion/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -2997,7 +3059,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/domingo-de-resurreccion/visperas/himno": {
+"batua/propio/domingo-de-resurreccion/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -3168,6 +3230,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6223"
 },
+"batua/propio/el-bautismo-del-senor/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bat denon Jauna,\nbat sinesmena,\nbataio bakarra,\nta bat Jainko ta Aita.\n\nBakearen lokarriz\nEspiritu bat bizi behar dugunok\nabestuz aitortzen dugu:\n\nBat denon Jauna,\nbat sinesmena,\nbataio bakarra,\nta bat Jainko ta Aita.\n\nEspiritu batean\ngorputz bat garen guztiok,\nabestuz aitortzen dugu:\n \nBat denon Jauna,\nbat sinesmena,\nbataio bakarra,\nta bat Jainko ta Aita.\n\nKristorengan itxaropen bakarra\nbizi behar dugunok,\nabestuz aitortzen dugu:\n\nBat denon Jauna,\nbat sinesmena,\nbataio bakarra,\nta bat Jainko ta Aita."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0223"
+},
 "propio/el-bautismo-del-senor/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -3198,6 +3270,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6223"
 },
+"batua/propio/el-bautismo-del-senor/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Kristorekin guk fede bera,\nBataio bera, bera Jainkoa,\njaunen Jauna, guztien Aita.\n\n        Gorputz batean zati asko, bihotzez bat,\nEspiritua bat eman digu Jainkoak:\nHargatik gora diogu:\n\nErakusten du hau dela gure bidea,\negin dezagun batasun eta bakea:\nHargatik gora diogu:\n\nDeituak gaitu eta geroztik gabiltza\nzabaldu nahirik, Jesus, zure esperantza:\nHargatik gora diogu:\n\nDeituak gaitu bere maitasun beroan,\ngu Haren gorputz gaiten orain ta zeruan\nHargatik gora diogu:"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0223"
+},
 "propio/el-bautismo-del-senor/visperas1/ant_ev-A": {
 "lineas": [
 {
@@ -3227,6 +3309,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6223"
+},
+"batua/propio/el-bautismo-del-senor/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Kristorekin guk fede bera,\nBataio bera, bera Jainkoa,\njaunen Jauna, guztien Aita.\n\n        Gorputz batean zati asko, bihotzez bat,\nEspiritua bat eman digu Jainkoak:\nHargatik gora diogu:\n\nErakusten du hau dela gure bidea,\negin dezagun batasun eta bakea:\nHargatik gora diogu:\n\nDeituak gaitu eta geroztik gabiltza\nzabaldu nahirik, Jesus, zure esperantza:\nHargatik gora diogu:\n\nDeituak gaitu bere maitasun beroan,\ngu Haren gorputz gaiten orain ta zeruan\nHargatik gora diogu:"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0223"
 },
 "propio/el-dulce-nombre-de-maria/laudes/oracion": {
 "lineas": [
@@ -3271,6 +3363,36 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8041"
+},
+"batua/propio/epifania-del-senor/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Goiz-argia\nhilik zeudenen eguzkia:\nitsuengana etorria,\ngoza dezaten argi berri pizgarria.\nZatoz, Jesus Jauna,\ndiren guztien argia.\n\nHeldu da; hona\nJaunaren eguna.\nOngi-etorri,\nJaunak igorri\nSalbatzaileari.\n\nHarkaitz berri,\nibai bizien iturria:\nhor zaude bihotz-irekia,\nase dadien fededunen egarria.\nZatoz, Jesus Jauna,\nsekulako ur bizia. \n\nSuzko laino,\ngauez argitzen gaituzuna:\nKalbarioko minen barna,\nagertu duzu gu nolaz joan zeruraino.\nZatoz, Jesus Jauna,\nJainko Aitaren berdina."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0202"
+},
+"batua/propio/epifania-del-senor/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eguzki aldetikan\nheldu den berriak\nalaiarazi ditu\ngizaki ta herriak.\n\nMagoen intsentsua\nta urre gorria;\nizarraren argitan,\ngauza pozgarria.\n\nGure lurreko urre\nta ondasun guztiak,\ngarbi bitza, izar den,\nsinesmen biziak.\n\nMagoak bezain umil\ngaituzu jarriak,\ngida gaitzan gu ere\nBetleemgo argiak."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0202"
+},
+"batua/propio/epifania-del-senor/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eguzki aldetikan\nheldu den berriak\nalaiarazi ditu\ngizaki ta herriak.\n\nMagoen intsentsua\nta urre gorria;\nizarraren argitan,\ngauza pozgarria.\n\nGure lurreko urre\nta ondasun guztiak,\ngarbi bitza, izar den,\nsinesmen biziak.\n\nMagoak bezain umil\ngaituzu jarriak,\ngida gaitzan gu ere\nBetleemgo argiak."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0202"
 },
 "propio/inmaculado-corazon-de-la-virgen-maria/laudes/ant_ev": {
 "lineas": [
@@ -3510,7 +3632,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/jueves-de-la-octava-de-pascua/laudes/himno": {
+"batua/propio/jueves-de-la-octava-de-pascua/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -3804,7 +3926,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/jueves-de-la-octava-de-pascua/visperas/himno": {
+"batua/propio/jueves-de-la-octava-de-pascua/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -3956,7 +4078,7 @@
 "propio/jueves-de-la-octava-de-pascua/visperas/salmo3": {
 "ref": "salterio/s1/dom/visperas/salmo3"
 },
-"propio/jueves-santo-la-cena-del-senor/laudes/himno": {
+"batua/propio/jueves-santo-la-cena-del-senor/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -3973,6 +4095,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0304"
+},
+"batua/propio/jueves-santo-la-cena-del-senor/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zu, gurutze leial ta maitale,\nbizi-fruituen banatzaile.\nZu zaitugu gure begien poz,\nzugana gaude uste osoz.\n\nGurutze santu, zuri gure kantu,\ngoza munduko hainbat lantu.\n\nZure beso zabal ta maitalez,\njaso mundu hau, poztu bakez,\ngehiago ez dadin gurutzerik,\nez zapaldurik, ez pobrerik.\n\nGurutze santu, zuri gure kantu,\ngoza munduko hainbat kantu.\n\nZu zaitugu jainko-besarkada,\nJainkoaren maite-taupada,\nbehartsuen argi, esperantza,\nminez daudenen konfiantza.\ngehiago ez dadin gurutzerik,\nez zapaldurik, ez pobrerik.\n\nGurutze santu, zuri gure kantu,\ngoza munduko hainbat kantu."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0375"
 },
 "propio/jueves-santo-la-cena-del-senor/visperas/responsorio": {
 "lineas": [
@@ -4194,6 +4326,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
+"batua/propio/la-anunciacion-del-senor/laudes/himno": {
+"ref": "propio/la-anunciacion-del-senor/laudes/himno"
+},
 "propio/la-anunciacion-del-senor/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -4400,6 +4535,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
+"batua/propio/la-anunciacion-del-senor/visperas/himno": {
+"ref": "propio/la-anunciacion-del-senor/visperas/himno"
+},
 "propio/la-anunciacion-del-senor/visperas1/fijo/conclusion": {
 "lineas": [
 {
@@ -4605,6 +4743,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
+},
+"batua/propio/la-anunciacion-del-senor/visperas1/himno": {
+"ref": "propio/la-anunciacion-del-senor/visperas1/himno"
 },
 "propio/la-ascension-del-senor/laudes/ant_ev-A": {
 "lineas": [
@@ -4866,7 +5007,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9571"
 },
-"propio/la-ascension-del-senor/laudes/himno": {
+"batua/propio/la-ascension-del-senor/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -5166,7 +5307,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9571"
 },
-"propio/la-ascension-del-senor/visperas/himno": {
+"batua/propio/la-ascension-del-senor/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -5624,7 +5765,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9571"
 },
-"propio/la-ascension-del-senor/visperas1/himno": {
+"batua/propio/la-ascension-del-senor/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -6024,6 +6165,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9120"
 },
+"batua/propio/la-asuncion-de-la-virgen-maria/laudes/himno": {
+"ref": "propio/la-asuncion-de-la-virgen-maria/laudes/himno"
+},
 "propio/la-asuncion-de-la-virgen-maria/visperas/ant_ev-B": {
 "lineas": [
 {
@@ -6255,6 +6399,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9120"
+},
+"batua/propio/la-asuncion-de-la-virgen-maria/visperas/himno": {
+"ref": "propio/la-asuncion-de-la-virgen-maria/visperas/himno"
 },
 "propio/la-asuncion-de-la-virgen-maria/visperas1/ant_ev-B": {
 "lineas": [
@@ -6488,6 +6635,21 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9120"
 },
+"batua/propio/la-asuncion-de-la-virgen-maria/visperas1/himno": {
+"ref": "propio/la-asuncion-de-la-virgen-maria/visperas1/himno"
+},
+"batua/propio/la-catedra-de-san-pedro/laudes/himno": {
+"ref": "propio/la-catedra-de-san-pedro/laudes/himno"
+},
+"batua/propio/la-catedra-de-san-pedro/visperas/himno": {
+"ref": "propio/la-catedra-de-san-pedro/visperas/himno"
+},
+"batua/propio/la-conversion-de-san-pablo/laudes/himno": {
+"ref": "propio/la-conversion-de-san-pablo/laudes/himno"
+},
+"batua/propio/la-conversion-de-san-pablo/visperas/himno": {
+"ref": "propio/la-conversion-de-san-pablo/visperas/himno"
+},
 "propio/la-exaltacion-de-la-santa-cruz/laudes/ant_ev-C": {
 "lineas": [
 {
@@ -6497,6 +6659,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6806"
+},
+"batua/propio/la-exaltacion-de-la-santa-cruz/laudes/himno": {
+"ref": "propio/la-exaltacion-de-la-santa-cruz/laudes/himno"
 },
 "propio/la-exaltacion-de-la-santa-cruz/visperas/ant_ev-C": {
 "lineas": [
@@ -6508,6 +6673,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6806"
 },
+"batua/propio/la-exaltacion-de-la-santa-cruz/visperas/himno": {
+"ref": "propio/la-exaltacion-de-la-santa-cruz/visperas/himno"
+},
 "propio/la-exaltacion-de-la-santa-cruz/visperas1/ant_ev-C": {
 "lineas": [
 {
@@ -6518,6 +6686,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6806"
 },
+"batua/propio/la-exaltacion-de-la-santa-cruz/visperas1/himno": {
+"ref": "propio/la-exaltacion-de-la-santa-cruz/visperas1/himno"
+},
 "propio/la-inmaculada-concepcion/laudes/ant_ev-C": {
 "lineas": [
 {
@@ -6527,6 +6698,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6874"
+},
+"batua/propio/la-inmaculada-concepcion/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Aingeru batek Mariari\ndio: “Graziaz betea.\nJaungoikoaren Semeari\nemango diozu sortzea”.\n\nR. Goiz, arrats eta eguerditan\nAma, goresten zaitugu.\nAingeruaren hitzak berak\nguk ere esaten ditugu.\n\nJaungoikoaren nahi santua\nnigan dadila egina:\nizan nadin, bai, bere ama\nbaina geldituz Birjina. R.\n\nJainkoaren Seme maitea\ngizatasunez da janzten;\noi ontasun egiazkoa!\nJauna gurekin egoten. R."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0874"
 },
 "propio/la-inmaculada-concepcion/visperas/ant1": {
 "lineas": [
@@ -6578,8 +6759,23 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6874"
 },
-"propio/la-inmaculada-concepcion/visperas/himno": {
-"ref": "propio/la-inmaculada-concepcion/visperas1/himno"
+"batua/propio/la-inmaculada-concepcion/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Edertasun guztiaz\nzinelako sortu,\nlurbira ta zeruak\ngoratutzen zaitu;\njatorrizko erruak\nez zintuen lohitu,\nsortzez hain garbi eder\nbakarrik zara zu.\n\nZeru garbi urdina\nda zure irudia,\nizar eder-ederrez\nbiziro josia;\nhainbat edertasunez\nzaudela jantzia,\nsortze beretik Ama,\nosoro garbia.\n\nAgur, agur,\nagur Maria;\nagur, agur,\nguztiz garbia."
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Guztiz ederra zara Maria,\nJaunak egin zaitu garbia.\n\nZugan du gure herriak\nbere aintza, bere poza,\nbere edertasuna.\n\nElurra bezain txuriz jantzia,\neguzkia bezain argia.\n\nZugan du gure herriak\nbere aintza, bere poza,\nbere edertasuna."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0874"
 },
 "propio/la-inmaculada-concepcion/visperas/lectura": {
 "lineas": [
@@ -6674,6 +6870,24 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6686"
 },
+"batua/propio/la-inmaculada-concepcion/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Edertasun guztiaz\nzinelako sortu,\nlurbira ta zeruak\ngoratutzen zaitu;\njatorrizko erruak\nez zintuen lohitu,\nsortzez hain garbi eder\nbakarrik zara zu.\n\nZeru garbi urdina\nda zure irudia,\nizar eder-ederrez\nbiziro josia;\nhainbat edertasunez\nzaudela jantzia,\nsortze beretik Ama,\nosoro garbia.\n\nAgur, agur,\nagur Maria;\nagur, agur,\nguztiz garbia."
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Guztiz ederra zara Maria,\nJaunak egin zaitu garbia.\n\nZugan du gure herriak\nbere aintza, bere poza,\nbere edertasuna.\n\nElurra bezain txuriz jantzia,\neguzkia bezain argia.\n\nZugan du gure herriak\nbere aintza, bere poza,\nbere edertasuna."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0874"
+},
 "propio/la-presentacion-del-senor/laudes/ant_ev-C": {
 "lineas": [
 {
@@ -6683,6 +6897,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6418"
+},
+"batua/propio/la-presentacion-del-senor/laudes/himno": {
+"ref": "propio/la-presentacion-del-senor/laudes/himno"
 },
 "propio/la-presentacion-del-senor/laudes/salmo1": {
 "ref": "salterio/s1/dom/laudes/salmo1"
@@ -6703,6 +6920,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6418"
 },
+"batua/propio/la-presentacion-del-senor/visperas/himno": {
+"ref": "propio/la-presentacion-del-senor/visperas/himno"
+},
 "propio/la-presentacion-del-senor/visperas1/ant_ev-C": {
 "lineas": [
 {
@@ -6712,6 +6932,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6418"
+},
+"batua/propio/la-presentacion-del-senor/visperas1/himno": {
+"ref": "propio/la-presentacion-del-senor/visperas1/himno"
 },
 "propio/la-sagrada-familia-de-jesus-maria-y-jose/laudes/ant_ev-A": {
 "lineas": [
@@ -6767,6 +6990,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6261_A"
 },
+"batua/propio/la-sagrada-familia-de-jesus-maria-y-jose/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Gure mundu honetan\njarri du txabola,\ngure sendikoa du\nzainetan odola.\nHona! Ikus nola!\nGure artean zaigun\nJainkoa antola.\n\nGizaldietan geunden\nmirari honen zain,\ngure histori dena\nhartu du bere gain.\nEguberri alai!\nItxaropena non den\nbadakigu orain.\n\nGizonok salbu gara\nta zabal begiak,\njo gaitu bere dirdaiz\nBetleemgo argiak.\nEguberri jaiak!\nAlai ageri dira\ngiza-aurpegiak.\n\nGizaki eroriak\neta murriztuak,\nhona gaur bat-batean\ntxit aberastuak.\nGabon argitsuak!\nSenide berri honek\ngaitu berpiztuak."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0212"
+},
 "propio/la-sagrada-familia-de-jesus-maria-y-jose/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -6821,7 +7054,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6261_A"
 },
-"propio/la-sagrada-familia-de-jesus-maria-y-jose/visperas/himno": {
+"batua/propio/la-sagrada-familia-de-jesus-maria-y-jose/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -6867,7 +7100,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6261_B"
 },
-"propio/la-sagrada-familia-de-jesus-maria-y-jose/visperas1/himno": {
+"batua/propio/la-sagrada-familia-de-jesus-maria-y-jose/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -6887,6 +7120,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6676"
 },
+"batua/propio/la-transfiguracion-del-senor/laudes/himno": {
+"ref": "propio/la-transfiguracion-del-senor/laudes/himno"
+},
 "propio/la-transfiguracion-del-senor/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -6897,6 +7133,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6676"
 },
+"batua/propio/la-transfiguracion-del-senor/visperas/himno": {
+"ref": "propio/la-transfiguracion-del-senor/visperas/himno"
+},
 "propio/la-transfiguracion-del-senor/visperas1/ant_ev-A": {
 "lineas": [
 {
@@ -6906,6 +7145,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6676"
+},
+"batua/propio/la-transfiguracion-del-senor/visperas1/himno": {
+"ref": "propio/la-transfiguracion-del-senor/visperas1/himno"
 },
 "propio/la-visitacion-de-la-virgen-maria/laudes/fijo/conclusion": {
 "lineas": [
@@ -7113,7 +7355,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9121_C"
 },
-"propio/la-visitacion-de-la-virgen-maria/laudes/himno": {
+"batua/propio/la-visitacion-de-la-virgen-maria/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -7329,7 +7571,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9121_C"
 },
-"propio/la-visitacion-de-la-virgen-maria/visperas/himno": {
+"batua/propio/la-visitacion-de-la-virgen-maria/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -7589,7 +7831,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/lunes-de-la-octava-de-pascua/laudes/himno": {
+"batua/propio/lunes-de-la-octava-de-pascua/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -7883,7 +8125,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/lunes-de-la-octava-de-pascua/visperas/himno": {
+"batua/propio/lunes-de-la-octava-de-pascua/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -8233,7 +8475,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/martes-de-la-octava-de-pascua/laudes/himno": {
+"batua/propio/martes-de-la-octava-de-pascua/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -8527,7 +8769,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/martes-de-la-octava-de-pascua/visperas/himno": {
+"batua/propio/martes-de-la-octava-de-pascua/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -8718,6 +8960,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6800"
+},
+"batua/propio/martirio-de-san-juan-bautista/laudes/himno": {
+"castellano": true
 },
 "propio/martirio-de-san-juan-bautista/laudes/lectura": {
 "lineas": [
@@ -9008,7 +9253,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/miercoles-de-la-octava-de-pascua/laudes/himno": {
+"batua/propio/miercoles-de-la-octava-de-pascua/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -9302,7 +9547,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/miercoles-de-la-octava-de-pascua/visperas/himno": {
+"batua/propio/miercoles-de-la-octava-de-pascua/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -9668,6 +9913,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9120"
 },
+"batua/propio/natividad-de-la-virgen-maria/laudes/himno": {
+"ref": "propio/natividad-de-la-virgen-maria/laudes/himno"
+},
 "propio/natividad-de-la-virgen-maria/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -9890,6 +10138,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9120"
 },
+"batua/propio/natividad-de-la-virgen-maria/visperas/himno": {
+"ref": "propio/natividad-de-la-virgen-maria/visperas/himno"
+},
 "propio/natividad-de-san-juan-bautista/laudes/fijo/conclusion": {
 "lineas": [
 {
@@ -10095,6 +10346,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9494"
+},
+"batua/propio/natividad-de-san-juan-bautista/laudes/himno": {
+"ref": "propio/natividad-de-san-juan-bautista/laudes/himno"
 },
 "propio/natividad-de-san-juan-bautista/visperas/fijo/conclusion": {
 "lineas": [
@@ -10302,6 +10556,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9494"
 },
+"batua/propio/natividad-de-san-juan-bautista/visperas/himno": {
+"ref": "propio/natividad-de-san-juan-bautista/visperas/himno"
+},
 "propio/natividad-de-san-juan-bautista/visperas1/fijo/conclusion": {
 "lineas": [
 {
@@ -10508,6 +10765,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9494"
 },
+"batua/propio/natividad-de-san-juan-bautista/visperas1/himno": {
+"ref": "propio/natividad-de-san-juan-bautista/visperas1/himno"
+},
 "propio/natividad-del-senor/laudes/ant_ev-A": {
 "lineas": [
 {
@@ -10518,6 +10778,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6211"
 },
+"batua/propio/natividad-del-senor/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Gaur sortu zaigu argia,\nzerutik jaitsi bakea.\nHaurra jaio da gurean,\nJaungoikoaren Semea.\nKanta pozik, zeru-lurrak,\nharen salbamen betea.\n\nJaunak esan dit: «Nire Seme Zu;\nNeuk zaitut-eta gaur sortu».\nNagusi zara sortegunetik,\nsantu baitzara, dirdaitsu.\n\nArtzainak ziren lasterka joan\nestalpera Haurragana,\nhan zen Maria, ta han zen Jose,\nta Jesus askan etzana.\n\nAgertu zaigu goiz-eguzkia\ngizakiok argitzera.\nGoi-ilunpetan dauden herriak\ngoi-goiko argiz poztera."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0211"
+},
 "propio/natividad-del-senor/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -10527,6 +10797,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6211"
+},
+"batua/propio/natividad-del-senor/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Aspaldian, urrunean\nsortu zen Jainko-Semea,\ngaur sortzen da gure artean:\nzabalik eduki etxea,\nzabalik bihotz barnea.\n\nGaur sortzen da gure artean:\nzabalik eduki etxea,\nzabalik bihotz barnea.\n\nIlunpeetan, giltzapeetan\nhor zaudetenak, gaur jaiki!\nHorra, Jauna, bizi honetan\negin da gizon osoki;\nmunduak hori baleki! \n\nJainko-seme gara denok,\nJainkoa gizon hor baita.\nHartu ditu gure minak:\nbihotzez Hari josita,\nJainko gaitezen gu gerta."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0201"
 },
 "propio/natividad-del-senor/visperas1/ant_ev-A": {
 "lineas": [
@@ -10759,6 +11039,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9122"
+},
+"batua/propio/natividad-del-senor/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Atzar gaiten, atzar lotatik,\ngau hontan da Jesus sortzen:\namodioak garraiturik\nguregatik da etortzen.\n\nGu zerura nahiz altxatu,\nJesus jaisten da lurrera.\nHeldu da gu nahiz salbatu\ngorputz hilkorra hartzera.\n\nGora haren laudorioak\nbehar ditugu aipatu.\nGora gure bozkarioak\nbehar ditugu kantatu.\n\nIkusgarri mirestekoa,\noi hau da umiltasuna.\nZeru beraz goragokoa,\napalik zaigu emana.\n\nErregeen errege denak\nez du nahi distiratu;\nez du nahi palaziorik\nganbela bat du hautatu."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0211"
 },
 "propio/nuestra-senora-de-fatima/laudes/oracion": {
 "lineas": [
@@ -11054,6 +11344,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9124_C"
 },
+"batua/propio/nuestra-senora-de-los-dolores/laudes/himno": {
+"ref": "propio/nuestra-senora-de-los-dolores/laudes/himno"
+},
 "propio/nuestra-senora-de-los-dolores/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -11260,6 +11553,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9124_C"
 },
+"batua/propio/nuestra-senora-de-los-dolores/visperas/himno": {
+"ref": "propio/nuestra-senora-de-los-dolores/visperas/himno"
+},
 "propio/nuestra-senora-del-carmen/laudes/ant_ev": {
 "lineas": [
 {
@@ -11269,6 +11565,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6660"
+},
+"batua/propio/nuestra-senora-del-carmen/laudes/himno": {
+"castellano": true
 },
 "propio/nuestra-senora-del-carmen/laudes/oracion": {
 "lineas": [
@@ -11334,6 +11633,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6832"
 },
+"batua/propio/nuestra-senora-del-pilar/laudes/himno": {
+"ref": "propio/nuestra-senora-del-pilar/laudes/himno"
+},
 "propio/nuestra-senora-del-pilar/visperas/ant_ev-C": {
 "lineas": [
 {
@@ -11343,6 +11645,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6832"
+},
+"batua/propio/nuestra-senora-del-pilar/visperas/himno": {
+"ref": "propio/nuestra-senora-del-pilar/visperas/himno"
 },
 "propio/nuestra-senora-del-rosario/laudes/ant1": {
 "lineas": [
@@ -11384,7 +11689,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6826"
 },
-"propio/nuestra-senora-del-rosario/laudes/himno": {
+"batua/propio/nuestra-senora-del-rosario/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -11536,7 +11841,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6826"
 },
-"propio/nuestra-senora-del-rosario/visperas/himno": {
+"batua/propio/nuestra-senora-del-rosario/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -11616,6 +11921,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6641"
 },
+"batua/propio/nuestro-senor-jesucristo-rey-del-universo/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jesu Kristo, Zu zara, Zu, denen Jaun:\ngaur Zu nausi agertuz, nork iraun?\nFededunak, ez etsi, ez ilundu:\nberriz Jaunak etorri behar du.\nDenok zutik, gaur elkar eskutik har:\nKristo beti guk argi, guk indar.\n\nFededunak, ez etsi, ez ilundu:\nberriz Jaunak etorri behar du.\nDenok zutik, gaur elkar eskutik har:\nKristo beti guk argi, guk indar.\n\nEgun hartan hilko da eguzkia,\nilargian ere bai argia;\nnahasiko bat-batez goi-indarrak,\neroriko zerutik izarrak;\nitsasoa murrumaz entzutean,\nlurrekoak egongo ikaran.\n\nFededunak, ez etsi, ez ilundu:\nberriz Jaunak etorri behar du.\nDenok zutik, gaur elkar eskutik har:\nKristo beti guk argi, guk indar.\n\nHara non den gain hartan ezarria,\nsalbatuen ezagutgarria.\nKristo Jauna lurrak hor izango du,\nhodeietan guztien Jaun ahaltsu.\nHurbil baita Jaunaren erreinua,\ngora zuek orduan burua.\n\nFededunak, ez etsi, ez ilundu:\nberriz Jaunak etorri behar du.\nDenok zutik, gaur elkar eskutik har:\nKristo beti guk argi, guk indar."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0641"
+},
 "propio/nuestro-senor-jesucristo-rey-del-universo/visperas/ant1": {
 "lineas": [
 {
@@ -11676,7 +11991,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6641"
 },
-"propio/nuestro-senor-jesucristo-rey-del-universo/visperas/himno": {
+"batua/propio/nuestro-senor-jesucristo-rey-del-universo/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -11905,7 +12220,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6641"
 },
-"propio/nuestro-senor-jesucristo-rey-del-universo/visperas1/himno": {
+"batua/propio/nuestro-senor-jesucristo-rey-del-universo/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12121,7 +12436,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6642"
 },
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/himno": {
+"batua/propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12356,7 +12671,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6642"
 },
-"propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/visperas/himno": {
+"batua/propio/nuestro-senor-jesucristo-sumo-y-eterno-sacerdote/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12553,7 +12868,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6863"
 },
-"propio/presentacion-de-la-virgen-maria/laudes/himno": {
+"batua/propio/presentacion-de-la-virgen-maria/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12595,7 +12910,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6863"
 },
-"propio/presentacion-de-la-virgen-maria/visperas/himno": {
+"batua/propio/presentacion-de-la-virgen-maria/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12833,7 +13148,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/sabado-de-la-octava-de-pascua/laudes/himno": {
+"batua/propio/sabado-de-la-octava-de-pascua/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12881,7 +13196,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5517"
 },
-"propio/sabado-santo-vigilia-pascual/laudes/himno": {
+"batua/propio/sabado-santo-vigilia-pascual/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -12913,6 +13228,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5377"
 },
+"batua/propio/sabado-santo-vigilia-pascual/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zu zara gure poza\ngurutz salbatzailea.\n\nHor Jaunaren ikurrina,\ngurutzea dirdaidun.\nBizia denak hor hilez,\nbizia eman zigun.\n\nZu zara gure poza\ngurutz salbatzailea.\n\nZuhaitz gainetik Zu, Kristo,\nZu denen Erregea.\nZu bizi, poz, itxaropen,\nKristo salbatzailea!\n\nZu zara gure poza\ngurutz salbatzailea.\n\nErrege, zure odola\nmunduarentzat argi.\nZu, Jauna, basamortuan\ngure salbamen-harri.\n\nZu zara gure poza\ngurutz salbatzailea.\n\nLur berrirako bidean\nZu itxaropen-zuhaitz.\nEgarri dira herriak,\nZu ur bizien harkaitz.\n\nZu zara gure poza\ngurutz salbatzailea."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0303"
+},
 "propio/sabado-santo-vigilia-pascual/visperas/responsorio": {
 "lineas": [
 {
@@ -12926,6 +13251,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5377"
+},
+"batua/propio/sagrado-corazon-de-jesus/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jesus ondasun iturri,\nur bizi, gogoen argi,\ninongo pozgai guztien\ngainetik Zu maitagarri.\n\nOpa zaitut mila bidez,\n“noiz zatozkit, Jesus?” galdez.\nNoiz poztuko nauzu behingo,\nnoiz aseko zeure onez?\n\nEzin esan inork ahoz,\nidatziz ere ezin eman;\ngertatu zaionak daki\nJesus maitatzea zer dan.\n\nJauna, geldi zakizkigu,\ngogo hau argi bekigu;\nZuk iluntasuna uxatuz\nlurra pozarazten duzu.\n\nAingeruen taldeak Zu\nzeruan goresten zaitu;\nmundu hau alaituz, Aitaz,\ngu Zuk baketzen gaituzu.\n\nZakizkigu poz-atsegin\ngure sari zeruetan,\nzakizkigu argitasun,\nmende guztien mendetan. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0645"
 },
 "propio/sagrado-corazon-de-jesus/visperas/ant1": {
 "lineas": [
@@ -12967,7 +13302,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6645"
 },
-"propio/sagrado-corazon-de-jesus/visperas/himno": {
+"batua/propio/sagrado-corazon-de-jesus/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -13183,7 +13518,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6645"
 },
-"propio/sagrado-corazon-de-jesus/visperas1/himno": {
+"batua/propio/sagrado-corazon-de-jesus/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -13457,8 +13792,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6699"
 },
-"propio/san-agustin-obispo-y-doctor/laudes/himno": {
-"ref": "propio/san-ignacio-de-loyola/laudes/himno"
+"batua/propio/san-agustin-obispo-y-doctor/laudes/himno": {
+"castellano": true
 },
 "propio/san-agustin-obispo-y-doctor/laudes/oracion": {
 "lineas": [
@@ -13602,8 +13937,15 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6711"
 },
-"propio/san-ambrosio-obispo-y-doctor/laudes/himno": {
-"ref": "comunes/pastores/laudes/himno"
+"batua/propio/san-ambrosio-obispo-y-doctor/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Buru zara, Kristo artzainen Errege:\nherriak osoan, festa-giro argiz,\nzure apaizaren aintza dugu kantagai\neresietan.\n\nZure Espirituaz krisma ugarian\nbarne igurtzia emanez, Zuk duzu\negin Elizako gidari ta buru\nzeure herrian.\n\nArtzain zuen eta neurri artaldeak,\nitsuak argi ta lagun behartsuak,\naita zuten denek, eta denek hura\nberena zuten.\n\nHaren lana sariz ordaintzen duzuna,\nharen jarraitzaile egin gaitzazula;\neta gero eman haren ikasleoi\nzeure zerua."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0873"
 },
 "propio/san-ambrosio-obispo-y-doctor/laudes/oracion": {
 "lineas": [
@@ -13829,6 +14171,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9869"
 },
+"batua/propio/san-andres-apostol/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zuek, entzun zenutenok jarraitzeko deia\nKristok berak maitasunez zuei zuzendua,\nzabal ezazue gure bizitze ta arima,\nBerak bidaltzen baitigu maitasun mezua.\n\nZuek, ardo berriaren dastatzean pozik\notordu santu hartarako gonbitea jasoz,\nedalontzia amodioz gainezkatuz dator\ngozo, egarri denari asea eman asmoz.\n\nZuek, zori bikain baten partaide izanik\nhilei bizia ematen ikusi zenuten,\nbekatua ta heriotza ez bitez nagusi,\njasotako bizi hori ez dadila eten.\n\nZuek, loriaz beterik ikusirik Jauna,\nErrege ikusi zenuten ta ospez betea;\nzuen maitasunak ere iritsi dezala\nharen ondoan betiko aintzan bizitzea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0725"
+},
 "propio/san-andres-apostol/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -14031,6 +14383,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9869"
 },
+"batua/propio/san-andres-apostol/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0725"
+},
 "propio/san-antonio-abad/laudes/oracion": {
 "lineas": [
 {
@@ -14207,7 +14569,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6531"
 },
-"propio/san-atanasio-obispo-y-doctor/laudes/himno": {
+"batua/propio/san-atanasio-obispo-y-doctor/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -14263,7 +14625,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O4581"
 },
-"propio/san-atanasio-obispo-y-doctor/visperas/himno": {
+"batua/propio/san-atanasio-obispo-y-doctor/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -14521,6 +14883,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9694"
 },
+"batua/propio/san-bartolome-apostol/laudes/himno": {
+"ref": "propio/san-bartolome-apostol/laudes/himno"
+},
 "propio/san-bartolome-apostol/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -14723,6 +15088,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9694"
 },
+"batua/propio/san-bartolome-apostol/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0725"
+},
 "propio/san-beda-el-venerable/laudes/oracion": {
 "lineas": [
 {
@@ -14766,6 +15141,22 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O4721"
+},
+"batua/propio/san-benito-abad-patrono-de-europa/laudes/himno": {
+"ref": "propio/san-benito-abad-patrono-de-europa/laudes/himno"
+},
+"batua/propio/san-benito-abad-patrono-de-europa/visperas/himno": {
+"ref": "propio/san-benito-abad-patrono-de-europa/visperas/himno"
+},
+"batua/propio/san-bernabe-apostol/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zuek, entzun zenutenok jarraitzeko deia\nKristok berak maitasunez zuei zuzendua,\nzabal ezazue gure bizitze ta arima,\nBerak bidaltzen baitigu maitasun mezua.\n\nZuek, ardo berriaren dastatzean pozik\notordu santu hartarako gonbitea jasoz,\nedalontzia amodioz gainezkatuz dator\ngozo, egarri denari asea eman asmoz.\n\nZuek, zori bikain baten partaide izanik\nhilei bizia ematen ikusi zenuten,\nbekatua ta heriotza ez bitez nagusi,\njasotako bizi hori ez dadila eten.\n\nZuek, loriaz beterik ikusirik Jauna,\nErrege ikusi zenuten ta ospez betea;\nzuen maitasunak ere iritsi dezala\nharen ondoan betiko aintzan bizitzea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0487"
 },
 "propio/san-bernabe-apostol/visperas/fijo/conclusion": {
 "lineas": [
@@ -14969,6 +15360,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9487"
 },
+"batua/propio/san-bernabe-apostol/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0487"
+},
 "propio/san-bernardino-de-siena/laudes/oracion": {
 "lineas": [
 {
@@ -15023,6 +15424,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6690"
 },
+"batua/propio/san-bernardo-abad-y-doctor/laudes/himno": {
+"castellano": true
+},
 "propio/san-bernardo-abad-y-doctor/laudes/oracion": {
 "lineas": [
 {
@@ -15054,6 +15458,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6690"
+},
+"batua/propio/san-bernardo-abad-y-doctor/visperas/himno": {
+"castellano": true
 },
 "propio/san-bernardo-abad-y-doctor/visperas/oracion": {
 "lineas": [
@@ -15740,7 +16147,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6571"
 },
-"propio/san-estanislao-obispo-y-martir/laudes/himno": {
+"batua/propio/san-estanislao-obispo-y-martir/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -15796,7 +16203,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O4441"
 },
-"propio/san-estanislao-obispo-y-martir/visperas/himno": {
+"batua/propio/san-estanislao-obispo-y-martir/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -16006,6 +16413,26 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9102"
 },
+"batua/propio/san-esteban-protomartir/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Ospa dezagun gaur guztiok\nEsteban lehen-martiria\nodola isuriz eskaini\nbaitzuen bere bizia.\n\nGezur aitorleen aurrean\nkemen handiko fedean,\nJesus bera ikuskatuz\nAitaren eskuinaldean.\n\nMartiri zintzo, aipagarri,\nlagundu iguzu arren,\nmunduko borroka artean\nirabazle ateratzen.\n\nGraziaz bete gaitzala,\nBirjinagandiko Haurtxoak,\nHirutasun bakarrean\nbeti bizi den Jainkoak. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0885"
+},
+"batua/propio/san-esteban-protomartir/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jaunaren ordua da,\nez da berandua:\netorrera gertatu\nzaigu Abendua.\nKaltearen zauritan\nkontsolamendua:\nJainkoa munduan da,\nzeru da mundua.\n\nAhaltsuaren hitza\norain hitzik-eza,\naberatsak emazte\nhartu du pobreza.\nZer Jainko dugun Jauna\nhonetatik pentsa,\nmaitez besarkatzeko\ngizonon pobreza.\n\nDena egin zuena\nBirjinak egin du,\ndena zezakeenak\nezertxo ezin du.\nMunduko sailkapen ta\nneurriak astindu:\nJainkoa ta gizona\nzaizkigu berdindu.\n\nZer da handi, zer txiki?\nZer goi ta zer behea?\nZeru da ta mundu da\nBetleemgo estalpea.\nJainkoa ta gizona\nezkon-elkartea!\nHarriduraz isildu\nta goza bakea."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0213"
+},
 "propio/san-eusebio-de-vercelli/laudes/oracion": {
 "lineas": [
 {
@@ -16148,7 +16575,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6823"
 },
-"propio/san-francisco-de-asis/laudes/himno": {
+"batua/propio/san-francisco-de-asis/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -16190,7 +16617,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6823"
 },
-"propio/san-francisco-de-asis/visperas/himno": {
+"batua/propio/san-francisco-de-asis/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -16276,8 +16703,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6801"
 },
-"propio/san-gregorio-magno-papa-y-doctor/laudes/himno": {
-"ref": "propio/san-ignacio-de-loyola/laudes/himno"
+"batua/propio/san-gregorio-magno-papa-y-doctor/laudes/himno": {
+"castellano": true
 },
 "propio/san-gregorio-magno-papa-y-doctor/laudes/oracion": {
 "lineas": [
@@ -16311,8 +16738,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6801"
 },
-"propio/san-gregorio-magno-papa-y-doctor/visperas/himno": {
-"ref": "propio/san-ignacio-de-loyola/visperas/himno"
+"batua/propio/san-gregorio-magno-papa-y-doctor/visperas/himno": {
+"castellano": true
 },
 "propio/san-gregorio-magno-papa-y-doctor/visperas/oracion": {
 "lineas": [
@@ -16443,6 +16870,12 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8371"
+},
+"batua/propio/san-ignacio-de-loyola/laudes/himno": {
+"ref": "propio/san-ignacio-de-loyola/laudes/himno"
+},
+"batua/propio/san-ignacio-de-loyola/visperas/himno": {
+"ref": "propio/san-ignacio-de-loyola/visperas/himno"
 },
 "propio/san-ildefonso-obispo/visperas/oracion": {
 "ref": "propio/san-ildefonso-obispo/laudes/oracion"
@@ -16685,6 +17118,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9452"
 },
+"batua/propio/san-isidoro-obispo-y-doctor/laudes/himno": {
+"ref": "propio/san-isidoro-obispo-y-doctor/laudes/himno"
+},
 "propio/san-isidoro-obispo-y-doctor/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -16891,7 +17327,10 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9452"
 },
-"propio/san-isidro-labrador/visperas/himno": {
+"batua/propio/san-isidoro-obispo-y-doctor/visperas/himno": {
+"ref": "propio/san-isidoro-obispo-y-doctor/visperas/himno"
+},
+"batua/propio/san-isidro-labrador/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -17016,6 +17455,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O4231"
 },
+"batua/propio/san-jeronimo-presbitero-y-doctor/laudes/himno": {
+"castellano": true
+},
 "propio/san-jeronimo-presbitero-y-doctor/laudes/oracion": {
 "lineas": [
 {
@@ -17037,6 +17479,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8901"
+},
+"batua/propio/san-jeronimo-presbitero-y-doctor/visperas/himno": {
+"castellano": true
 },
 "propio/san-jeronimo-presbitero-y-doctor/visperas/oracion": {
 "lineas": [
@@ -17192,6 +17637,15 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6961"
 },
+"batua/propio/san-jose-esposo-de-la-virgen-maria/laudes/himno": {
+"ref": "propio/san-jose-esposo-de-la-virgen-maria/laudes/himno"
+},
+"batua/propio/san-jose-esposo-de-la-virgen-maria/visperas/himno": {
+"ref": "propio/san-jose-esposo-de-la-virgen-maria/visperas/himno"
+},
+"batua/propio/san-jose-esposo-de-la-virgen-maria/visperas1/himno": {
+"ref": "propio/san-jose-esposo-de-la-virgen-maria/visperas1/himno"
+},
 "propio/san-jose-obrero/laudes/ant_ev": {
 "lineas": [
 {
@@ -17202,7 +17656,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6457"
 },
-"propio/san-jose-obrero/laudes/himno": {
+"batua/propio/san-jose-obrero/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -17304,7 +17758,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6457"
 },
-"propio/san-jose-obrero/visperas/himno": {
+"batua/propio/san-jose-obrero/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -17396,7 +17850,27 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5438"
 },
-"propio/san-juan-bautista-de-la-salle/laudes/himno": {
+"batua/propio/san-juan-apostol-y-evangelista/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz,\nKristok bidali dituen apostolu dira\nHaren ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bezala Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue,\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez, Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0886"
+},
+"batua/propio/san-juan-apostol-y-evangelista/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Horra Jauna, benetako argia,\nhor itsuen eguzkia.\nHurbildu itsu den guztia,\nHark zabalduko dio ta begia.\nJauna da guztion argia!\n\nHorra Jauna, egiazko iturri,\nhorra ur bizien harri.\nNor dago, nor dator egarri?\nJaunagan ez da egarrituko berriz.\nJauna da betiko iturri!\n\nHorra Jauna, zinezko ontasuna,\nhorra behartsuen Jauna.\nHurbildu behartsu zarena,\nJauna da zure aberastasuna,\ngoseak asetzen dituna!\n\nGoratua Zu, Jaungoiko indartsu,\ngora Hirutasun ahaltsu.\nZuk errukitzen badakizu,\nZuk betirako bizia daukazu.\nGora Zu, Hirutasun santu!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0214"
+},
+"batua/propio/san-juan-bautista-de-la-salle/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -17452,7 +17926,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O4431"
 },
-"propio/san-juan-bautista-de-la-salle/visperas/himno": {
+"batua/propio/san-juan-bautista-de-la-salle/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -17511,6 +17985,9 @@
 "propio/san-juan-bosco/visperas/oracion": {
 "ref": "propio/san-juan-bosco/laudes/oracion"
 },
+"batua/propio/san-juan-crisostomo-obispo-y-doctor/laudes/himno": {
+"castellano": true
+},
 "propio/san-juan-crisostomo-obispo-y-doctor/laudes/oracion": {
 "lineas": [
 {
@@ -17532,6 +18009,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8051"
+},
+"batua/propio/san-juan-crisostomo-obispo-y-doctor/visperas/himno": {
+"castellano": true
 },
 "propio/san-juan-crisostomo-obispo-y-doctor/visperas/oracion": {
 "lineas": [
@@ -17621,7 +18101,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O4601"
 },
-"propio/san-juan-de-avila/visperas/himno": {
+"batua/propio/san-juan-de-avila/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -18113,6 +18593,12 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8531"
 },
+"batua/propio/san-lorenzo-diacono-y-martir/laudes/himno": {
+"ref": "propio/san-lorenzo-diacono-y-martir/laudes/himno"
+},
+"batua/propio/san-lorenzo-diacono-y-martir/visperas/himno": {
+"ref": "propio/san-lorenzo-diacono-y-martir/visperas/himno"
+},
 "propio/san-lucas-evangelista/laudes/ant1": {
 "lineas": [
 {
@@ -18153,8 +18639,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6838"
 },
-"propio/san-lucas-evangelista/laudes/himno": {
-"ref": "propio/san-bartolome-apostol/laudes/himno"
+"batua/propio/san-lucas-evangelista/laudes/himno": {
+"castellano": true
 },
 "propio/san-lucas-evangelista/laudes/lectura": {
 "lineas": [
@@ -18255,6 +18741,9 @@
 "propio/san-lucas-evangelista/laudes/salmo3": {
 "ref": "salterio/s1/dom/laudes/salmo3"
 },
+"batua/propio/san-lucas-evangelista/visperas/himno": {
+"ref": "propio/san-lucas-evangelista/visperas/himno"
+},
 "propio/san-luis-gonzaga/laudes/oracion": {
 "lineas": [
 {
@@ -18342,6 +18831,12 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6951"
+},
+"batua/propio/san-marcos-evangelista/laudes/himno": {
+"ref": "propio/san-marcos-evangelista/laudes/himno"
+},
+"batua/propio/san-marcos-evangelista/visperas/himno": {
+"ref": "propio/san-marcos-evangelista/visperas/himno"
 },
 "propio/san-martin-de-porres/laudes/ant_ev": {
 "lineas": [
@@ -18447,8 +18942,15 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6854"
 },
-"propio/san-martin-de-tours-obispo/laudes/himno": {
-"ref": "comunes/pastores/laudes/himno"
+"batua/propio/san-martin-de-tours-obispo/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Buru zara, Kristo artzainen Errege:\nherriak osoan, festa-giro argiz,\nzure apaizaren aintza dugu kantagai\neresietan.\n\nZure Espirituaz krisma ugarian\nbarne igurtzia emanez, Zuk duzu\negin Elizako gidari ta buru\nzeure herrian.\n\nArtzain zuen eta neurri artaldeak,\nitsuak argi ta lagun behartsuak,\naita zuten denek, eta denek hura\nberena zuten.\n\nHaren lana sariz ordaintzen duzuna,\nharen jarraitzaile egin gaitzazula;\neta gero eman haren ikasleoi\nzeure zerua."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0854"
 },
 "propio/san-martin-de-tours-obispo/laudes/lectura": {
 "lineas": [
@@ -18529,6 +19031,16 @@
 },
 "propio/san-martin-de-tours-obispo/laudes/salmo3": {
 "ref": "salterio/s1/dom/laudes/salmo3"
+},
+"batua/propio/san-martin-de-tours-obispo/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Kanta dezagun pozez, senideak:\nArtzain onak deitu gaitu izenez,\nzabaldu dizkigu bere bideak\nharen hitzaren argi zuzenez.\n\nEz dator urrunetik haren hitza:\nhautatu duen artzainaren ahoz;\nartzain horren eskuetan, bizitza\nKristok berak ematen digu gogoz.\n\nGose eta egarri gatoz, Jauna,\negia eske, argiaren bila;\nzure larrean dago osasuna,\neta zure iturrian, ur isila.\n\nBidal zure uztara langileak,\nartzainik gabe ez dadin artegia;\negunsentiz zabaltzean ateak,\nartzain bat zain, eskuetan argia. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0854"
 },
 "propio/san-martin-de-tours-obispo/visperas/salmo2": {
 "ref": "salterio/s3/dom/visperas/salmo2"
@@ -18779,6 +19291,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9812"
 },
+"batua/propio/san-mateo-apostol-y-evangelista/laudes/himno": {
+"ref": "propio/san-mateo-apostol-y-evangelista/laudes/himno"
+},
 "propio/san-mateo-apostol-y-evangelista/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -18980,6 +19495,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9812"
+},
+"batua/propio/san-mateo-apostol-y-evangelista/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0725"
 },
 "propio/san-matias-apostol/laudes/fijo/conclusion": {
 "lineas": [
@@ -19183,6 +19708,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9464"
 },
+"batua/propio/san-matias-apostol/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zuek, entzun zenutenok jarraitzeko deia\nKristok berak maitasunez zuei zuzendua,\nzabal ezazue gure bizitze ta arima,\nBerak bidaltzen baitigu maitasun mezua.\n\nZuek, ardo berriaren dastatzean pozik\notordu santu hartarako gonbitea jasoz,\nedalontzia amodioz gainezkatuz dator\ngozo, egarri denari asea eman asmoz.\n\nZuek, zori bikain baten partaide izanik\nhilei bizia ematen ikusi zenuten,\nbekatua ta heriotza ez bitez nagusi,\njasotako bizi hori ez dadila eten.\n\nZuek, loriaz beterik ikusirik Jauna,\nErrege ikusi zenuten ta ospez betea;\nzuen maitasunak ere iritsi dezala\nharen ondoan betiko aintzan bizitzea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0725"
+},
 "propio/san-matias-apostol/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -19384,6 +19919,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9464"
+},
+"batua/propio/san-matias-apostol/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0725"
 },
 "propio/san-maximiliano-kolbe-martir/laudes/ant_ev": {
 "lineas": [
@@ -20322,6 +20867,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9664"
 },
+"batua/propio/santa-brigida-religiosa-patrona-de-europa/laudes/himno": {
+"ref": "propio/santa-brigida-religiosa-patrona-de-europa/laudes/himno"
+},
 "propio/santa-brigida-religiosa-patrona-de-europa/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -20527,6 +21075,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9664"
+},
+"batua/propio/santa-brigida-religiosa-patrona-de-europa/visperas/himno": {
+"ref": "propio/santa-brigida-religiosa-patrona-de-europa/visperas/himno"
 },
 "propio/santa-catalina-de-siena-virgen-y-doctora-patrona-de-europa/laudes/ant1": {
 "lineas": [
@@ -20773,6 +21324,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9455"
+},
+"batua/propio/santa-catalina-de-siena-virgen-y-doctora-patrona-de-europa/laudes/himno": {
+"castellano": true
 },
 "propio/santa-catalina-de-siena-virgen-y-doctora-patrona-de-europa/laudes/lectura": {
 "ref": "comunes/virgenes/laudes/lectura"
@@ -21052,6 +21606,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9455"
 },
+"batua/propio/santa-catalina-de-siena-virgen-y-doctora-patrona-de-europa/visperas/himno": {
+"ref": "propio/santa-catalina-de-siena-virgen-y-doctora-patrona-de-europa/visperas/himno"
+},
 "propio/santa-cecilia-virgen-y-martir/visperas/ant_ev": {
 "lineas": [
 {
@@ -21220,6 +21777,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O8601"
 },
+"batua/propio/santa-ines-virgen-y-martir/laudes/himno": {
+"castellano": true
+},
 "propio/santa-ines-virgen-y-martir/visperas/ant1": {
 "lineas": [
 {
@@ -21260,8 +21820,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6409"
 },
-"propio/santa-ines-virgen-y-martir/visperas/himno": {
-"ref": "propio/santa-catalina-de-siena-virgen-y-doctora-patrona-de-europa/visperas/himno"
+"batua/propio/santa-ines-virgen-y-martir/visperas/himno": {
+"castellano": true
 },
 "propio/santa-ines-virgen-y-martir/visperas/lectura": {
 "ref": "propio/santos-pedro-y-pablo-apostoles/laudes/lectura"
@@ -21862,7 +22422,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad x9121_C"
 },
-"propio/santa-maria-en-sabado/laudes/himno": {
+"batua/propio/santa-maria-en-sabado/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -22203,6 +22763,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6219"
 },
+"batua/propio/santa-maria-madre-de-dios/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zeruaren beso zabalek\nlaztandu dute lurra,\nta lurraren errai beroek\nsortu digute Haurra.\n\n      Gaur Eguberri dugu\n      zorionaren iturri,\n      gaur gizakion lagun\n      Jainkoa zaigu etorri.\n\nGure lurreko alabetan\nhautatua du Ama,\ngure senide irudia\nbegietan darama.\n\nGure lurreko sehasketan\nalaitasun asperen,\ngure pobreen txaboletan\nager da itxaropen.\n\nHaize hotza da atarian\nbarneetan laiotza,\neguzki berri dakigula\nJesus, zure jaiotza."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0219"
+},
 "propio/santa-maria-madre-de-dios/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -22213,6 +22783,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6219"
 },
+"batua/propio/santa-maria-madre-de-dios/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Agur, Maria Betleemgo,\nJesus haurrarekin;\nAgur, graziaz betea, Jauna da zurekin.\n\n      Jauna ta Jesus da zure\n      sabeleko fruitu;\n      andre guztien artean\n      bedeinkatua zu.\n\n      Ama-Semeak han daude\n      hain apal, hain xume:\n      Ama, Andre Maria da,\n      Jaungoikoa ume.\n\n      Santa Maria Birjina\n      Jainkoaren Ama,\n      otoitz egin gure alde,\n      zaude guregana.\n\n      Zure beharrean gaude,\n      Ama, betiere;\n      heriotzako orduan\n      batik bat halere."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0219"
+},
 "propio/santa-maria-madre-de-dios/visperas1/ant_ev-A": {
 "lineas": [
 {
@@ -22222,6 +22802,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6219"
+},
+"batua/propio/santa-maria-madre-de-dios/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Agur, Maria Betleemgo,\nJesus haurrarekin;\nAgur, graziaz betea, Jauna da zurekin.\n\n      Jauna ta Jesus da zure\n      sabeleko fruitu;\n      andre guztien artean\n      bedeinkatua zu.\n\n      Ama-Semeak han daude\n      hain apal, hain xume:\n      Ama, Andre Maria da,\n      Jaungoikoa ume.\n\n      Santa Maria Birjina\n      Jainkoaren Ama,\n      otoitz egin gure alde,\n      zaude guregana.\n\n      Zure beharrean gaude,\n      Ama, betiere;\n      heriotzako orduan\n      batik bat halere."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0219"
 },
 "propio/santa-maria-magdalena/laudes/fijo/conclusion": {
 "lineas": [
@@ -22429,6 +23019,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9663"
 },
+"batua/propio/santa-maria-magdalena/laudes/himno": {
+"ref": "propio/santa-maria-magdalena/laudes/himno"
+},
 "propio/santa-maria-magdalena/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -22635,6 +23228,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9663"
 },
+"batua/propio/santa-maria-magdalena/visperas/himno": {
+"ref": "propio/santa-maria-magdalena/visperas/himno"
+},
 "propio/santa-maria-virgen-reina/laudes/ant_ev": {
 "lineas": [
 {
@@ -22645,8 +23241,14 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6692"
 },
+"batua/propio/santa-maria-virgen-reina/laudes/himno": {
+"castellano": true
+},
 "propio/santa-maria-virgen-reina/laudes/oracion": {
 "ref": "propio/santa-maria-virgen-reina/visperas/oracion"
+},
+"batua/propio/santa-maria-virgen-reina/visperas/himno": {
+"ref": "propio/santa-maria-virgen-reina/visperas/himno"
 },
 "propio/santa-marta-maria-y-lazaro/laudes/ant_ev": {
 "lineas": [
@@ -22658,7 +23260,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6668"
 },
-"propio/santa-marta-maria-y-lazaro/laudes/himno": {
+"batua/propio/santa-marta-maria-y-lazaro/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -22700,7 +23302,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6668"
 },
-"propio/santa-marta-maria-y-lazaro/visperas/himno": {
+"batua/propio/santa-marta-maria-y-lazaro/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -22884,6 +23486,12 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6931"
 },
+"batua/propio/santa-teresa-benedicta-de-la-cruz-edith-stein-patrona-de-europa/laudes/himno": {
+"ref": "propio/santa-teresa-benedicta-de-la-cruz-edith-stein-patrona-de-europa/laudes/himno"
+},
+"batua/propio/santa-teresa-benedicta-de-la-cruz-edith-stein-patrona-de-europa/visperas/himno": {
+"ref": "propio/santa-teresa-benedicta-de-la-cruz-edith-stein-patrona-de-europa/visperas/himno"
+},
 "propio/santa-teresa-de-jesus-jornet-e-ibars-virgen/laudes/ant_ev": {
 "lineas": [
 {
@@ -22938,6 +23546,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6971"
 },
+"batua/propio/santa-teresa-de-jesus/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zure naiz, sortzez zurea,\nzer nahi duzu egitea?\n\nMaiestate Gorengoa,\njakitate betikoa,\nnitzat ontasun bera,\nZu Jainko goren onbera;\nhona ezereztasuna,\nmaite-kantaz diotsuna:\nzer nahi duzu egitea?\n\nZurea naiz, Zuk hazia,\nzurea, Zuk erosia,\nZuk bainauzu onez jasan,\nZuk dei egin baitzenidan;\nzurea, Zuk itxaronik,\nlortu baitut ez galtzea:\nzer nahi duzu egitea?\n\nHona hemen nire bihotza,\nezartzen dizut eskura:\ngorputz, arima, bizitza,\nerraiak eta jaidura;\nzuri eskaini bainatzaizu,\nSenar leun eta eroslea,\nzer nahi duzu egitea?\n\nHeriotza edo bizitza,\nosasuna edo gaitza,\nohore edo desohore,\neman gerra edo bakea,\nahul naiz sendo egotea;\nguztiari bai diotsat,\nzer nahi duzu egitea?\n\nAberats, pobre izatea,\neman poza, nahigabea,\nalaitasun. nahiz tristura,\ninfernua nahiz zerua,\nbizi leun, euzki argia,\ndenera bainaiz jarria:\nzer nahi duzu egitea?\n\nPausa nadin nahi baduzu,\npausatu nahi dut maitez,\nlana agintzen badidazu,\nhil nahi nuke lan egitez.\nEsadazu: non, nola, noiz?\nEsadazu, bai, Maitea:\nzer nahi duzu egitea?\n\nAintza Aitari, aintza Semeari,\naintza Espiritu santuari\ngizaldi eta gizaldietan. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0834"
+},
 "propio/santa-teresa-de-jesus/visperas/ant3": {
 "lineas": [
 {
@@ -22947,6 +23565,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1834"
+},
+"batua/propio/santa-teresa-de-jesus/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Neugan bizi gabe biziz,\nhain nago goi-bizi minez,\nhiltzen bainaiz hil ezinez.\n\nNi neugandik at bizi naiz,\nmaite-sutan hil ondoren;\nJainko baitan bizi bainaiz,\nHark beretzat nahi izanik:\nneure bihotza emanik,\njarri zuen idazbidez:\nhiltzen bainaiz hil ezinez.\n\nJainkozko espetxe honek\n–nire maitezko egoitza–\nJauna ene gatibu egin du;\neta aske nire bihotza.\nJainkoa ene gatibu\nikusiz, hain nago garrez\nhiltzen bainaiz hil ezinez.\n\nAi!, hau bai bizi luzea!\neta erbeste zakarra,\narima preso daukaten\nkateak jasan beharra!\nNoiz irtengo egote hutsak,\nhain betetzen nau ni minez,\nhiltzen bainaiz hil ezinez.\n\nSendoa da maitasuna;\nbizia, ez izan astuna,\nzutaz jabetzeko soilik\nzu galtzea geratzen zait.\nBetor herio gozoa,\nbetorkit pauso arinez,\nhiltzen banaiz hil ezinez.\n\nGoi-goiko bizitza hura,\nbenetakoa duguna,\nbizi hau hiltzen den arte\nbizirik goza ezin dena.\nHerio, ez zakizkit muker;\nlehenik bizi nadila hilez,\nhiltzen banaiz hil ezinez.\n\nBizia, zer emango ote\nnigan bizi den Jaunari,\nzerori galtzea baizik,\nhartaz gozatzeko hobeki?\nHura maite baitut soilik,\nerdietsi nahi dut hilez\nhiltzen banaiz hil ezinez."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0834"
 },
 "propio/santa-teresa-de-jesus/visperas/salmo3": {
 "lineas": [
@@ -23246,6 +23874,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9666"
 },
+"batua/propio/santiago-apostol-patron-de-espana/laudes/himno": {
+"ref": "propio/santiago-apostol-patron-de-espana/laudes/himno"
+},
 "propio/santiago-apostol-patron-de-espana/visperas/ant_ev-B": {
 "lineas": [
 {
@@ -23457,6 +24088,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9666"
+},
+"batua/propio/santiago-apostol-patron-de-espana/visperas/himno": {
+"ref": "propio/santiago-apostol-patron-de-espana/visperas/himno"
 },
 "propio/santiago-apostol-patron-de-espana/visperas1/ant_ev-B": {
 "lineas": [
@@ -23670,6 +24304,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9666"
 },
+"batua/propio/santiago-apostol-patron-de-espana/visperas1/himno": {
+"ref": "propio/santiago-apostol-patron-de-espana/visperas1/himno"
+},
 "propio/santisima-trinidad/laudes/ant_ev-A": {
 "lineas": [
 {
@@ -23699,6 +24336,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6643"
+},
+"batua/propio/santisima-trinidad/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Gorengo Jaun, betiko argi eder,\nJainko bakar, Hirutan bat zarena:\nZuretzako gure kantu apala;\nerregu-oihuz gatoz Zuregana\n\nJainkoa dela Aita dugu sinesten,\nharen Seme Jesu Kristo aitortzen,\nEspiritu Santuak dituela\nmaitasunean bat bera egiten.\n\nZu zaitugu egia, errukia,\ngure xede, betiko zoriona;\nemaguzu, Zugan bizi gaitezen,\nfede, esperantza eta maitasuna.\n\nZu zaitugu sorburu ta jomuga,\ngauza denen egiazko jatorria,\nZu bakarrik pozaren arrazoia,\nfededunentzat itxaropen-harri.\n\nZu bakarrik guztien egilea,\nZu bakarrik direnen euskarria,\nZu bakarrik zeru-lurren argia\neta zure zain daudenen saria.\n\nGure deia Kristori ta Aitari,\nbien Gogo den Espirituari;\nHirutasun indartsu, betikoa,\nonez erantzun gure eskariari. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0643"
 },
 "propio/santisima-trinidad/visperas/ant1": {
 "lineas": [
@@ -23760,7 +24407,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6643"
 },
-"propio/santisima-trinidad/visperas/himno": {
+"batua/propio/santisima-trinidad/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -23988,7 +24635,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6643"
 },
-"propio/santisima-trinidad/visperas1/himno": {
+"batua/propio/santisima-trinidad/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -24175,6 +24822,24 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6644"
 },
+"batua/propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Ahuspez agur Zuri, Jesus Jauna,\ndenen Jaun, denen Ogi.\nEman gaur zerurako mina\ngaizkitik gaiten maitez jaiki.\nZurekin, zuri begira, gauan barna,\ngoazen bai argiz argi.\n\nZu Jainko gure Jauna bihotzean,\nhau bake, hau indarra!\nNoiz ta non zaren beldur izan,\ngaizki nola berriz lerra?\nGau ta egun zeru alde garamatzan,\npiz gugan goiko garra.\n\nZugana goaz ziur, gugan bizi Zu;\ngugan har, gugan maita.\nEz gaitzan gurutzeak izu,\nzinezko sinestea susta.\nNondik ez indar beltzak orain hezi,\nJainkoa gugan baita.\n\nBihotz bat dugun orain denek egin,\nZurekin, elkarrekin;\nmundura goiko Erreinua\ngure lanaz zabaldu dadin;\nhil eta gure lur hau zerutua,\nZuregan, ikus aitzin."
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Jesusek benetan dio: «Ni naiz Ogi bizia».\nEman, Jauna, Zu zaitugun biziaren Ogia.\n«Niregana datorrenak ezin izan goserik».\nEman, Jauna indartzeko zure ogi hortatik.\n\n«Nigan sinesten dutenek ezin izan egarri».\nBenetan Zu izan zaitez gure ase iturri.\n«Gizon denak salbatzeko zerutik naiz etorri».\nGure arimak Zu zaitu janari ta edari.\n\n«Beste ogitik jan arren hil egingo zarete».\nZuk janaritu gaitzazu, Zugan baitugu uste.\n«Ni jaten nauen gizona Niregan da biziko».\nZatoz Jesus, eman bizi inolaz ez hiltzeko.\n\n«Nire Gorputz ta Odolaz den oro janaritzen».\nJesus ona, lagun guri zurekin bat gaitezen.\n«Betirako piztuko dut azken Egun Handian».\nJesus indartu gaitzazu zerurako bidean."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0644"
+},
 "propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/visperas/ant1": {
 "lineas": [
 {
@@ -24235,7 +24900,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6644"
 },
-"propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/visperas/himno": {
+"batua/propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -24471,7 +25136,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6644"
 },
-"propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/visperas1/himno": {
+"batua/propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -24647,8 +25312,8 @@
 "propio/santisimo-cuerpo-y-sangre-de-cristo-corpus-christi/visperas1/salmo3": {
 "ref": "salterio/s1/jue/visperas/salmo3"
 },
-"propio/santo-domingo-de-guzman/laudes/himno": {
-"ref": "propio/san-ignacio-de-loyola/laudes/himno"
+"batua/propio/santo-domingo-de-guzman/laudes/himno": {
+"castellano": true
 },
 "propio/santo-domingo-de-guzman/laudes/oracion": {
 "lineas": [
@@ -24672,8 +25337,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O6791"
 },
-"propio/santo-domingo-de-guzman/visperas/himno": {
-"ref": "propio/san-ignacio-de-loyola/visperas/himno"
+"batua/propio/santo-domingo-de-guzman/visperas/himno": {
+"castellano": true
 },
 "propio/santo-domingo-de-guzman/visperas/oracion": {
 "lineas": [
@@ -24899,6 +25564,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9651"
 },
+"batua/propio/santo-tomas-apostol/laudes/himno": {
+"ref": "propio/santo-tomas-apostol/laudes/himno"
+},
 "propio/santo-tomas-apostol/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -25101,6 +25769,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9651"
 },
+"batua/propio/santo-tomas-apostol/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0725"
+},
 "propio/santo-tomas-de-aquino/visperas/ant_ev": {
 "lineas": [
 {
@@ -25201,7 +25879,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6821"
 },
-"propio/santos-angeles-custodios/laudes/himno": {
+"batua/propio/santos-angeles-custodios/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -25353,7 +26031,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6821"
 },
-"propio/santos-angeles-custodios/visperas/himno": {
+"batua/propio/santos-angeles-custodios/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -25576,6 +26254,12 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V1821"
+},
+"batua/propio/santos-arcangeles-miguel-gabriel-y-rafael/laudes/himno": {
+"ref": "propio/santos-arcangeles-miguel-gabriel-y-rafael/laudes/himno"
+},
+"batua/propio/santos-arcangeles-miguel-gabriel-y-rafael/visperas/himno": {
+"ref": "propio/santos-arcangeles-miguel-gabriel-y-rafael/visperas/himno"
 },
 "propio/santos-basilio-magno-y-gregorio-nacianceno/laudes/ant_ev": {
 "ref": "comunes/doctores/laudes/ant_ev"
@@ -26000,6 +26684,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9427"
 },
+"batua/propio/santos-cirilo-y-metodio-patronos-de-europa/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Buru zara, Kristo artzainen Errege:\nherriak osoan, festa-giro argiz,\nzure apaizaren aintza dugu kantagai\neresietan.\n\nZure Espirituaz krisma ugarian\nbarne igurtzia emanez, Zuk duzu\negin Elizako gidari ta buru\nzeure herrian.\n\nArtzain zuen eta neurri artaldeak,\nitsuak argi ta lagun behartsuak,\naita zuten denek, eta denek hura\nberena zuten.\n\nHaren lana sariz ordaintzen duzuna,\nharen jarraitzaile egin gaitzazula;\neta gero eman haren ikasleoi\nzeure zerua."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0740"
+},
 "propio/santos-cirilo-y-metodio-patronos-de-europa/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -26205,6 +26899,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9427"
+},
+"batua/propio/santos-cirilo-y-metodio-patronos-de-europa/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Kanta dezagun pozez, senideak:\nArtzain onak deitu gaitu izenez,\nzabaldu dizkigu bere bideak\nharen hitzaren argi zuzenez.\n\nEz dator urrunetik haren hitza:\nhautatu duen artzainaren ahoz;\nartzain horren eskuetan, bizitza\nKristok berak ematen digu gogoz.\n\nGose eta egarri gatoz, Jauna,\negia eske, argiaren bila;\nzure larrean dago osasuna,\neta zure iturrian, ur isila.\n\nBidal zure uztara langileak,\nartzainik gabe ez dadin artegia;\negunsentiz zabaltzean ateak,\nartzain bat zain, eskuetan argia. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0740"
 },
 "propio/santos-cornelio-y-cipriano-martires/laudes/ant_ev": {
 "lineas": [
@@ -26560,6 +27264,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9459"
 },
+"batua/propio/santos-felipe-y-santiago-apostoles/laudes/himno": {
+"ref": "propio/santos-felipe-y-santiago-apostoles/laudes/himno"
+},
 "propio/santos-felipe-y-santiago-apostoles/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -26762,6 +27469,29 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9459"
 },
+"batua/propio/santos-felipe-y-santiago-apostoles/visperas/himno": {
+"ref": "propio/santos-felipe-y-santiago-apostoles/visperas/himno"
+},
+"batua/propio/santos-inocentes-martires/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Martiri errugabeentzat\nabes dezagun kanta bat,\nlurra goibel jarri bazen,\nzerua poztu egin zen.\n\nErrege bihotz gogorrak\nhildako ume gaixoak,\nErrege maitagarriak\nzerurako ditu denak.\n\nErrugabeen heriotzak\nKristo aldarrikatzen du;\nhain gazte diren haurtxoak\nJaunak zeruratzen ditu.\n\nKristoren jaioterria\nzein zorionekoa den!\nErrugabeen oparia\nhantxe bertan eskaini zen.\n\nSoineko berriz jantzirik,\naulki-ondoan dirdaitsu,\nBildotsaren odolean\ndituztelako garbitu.\n\nAintza Jesus Jainkoari,\nMariagandik jaioari,\nAita, Espirituari,\nmende guztietan beti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0887"
+},
+"batua/propio/santos-inocentes-martires/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Gaur ikusiko duzue haren dirdaia,\nhona hemen zuen Jaungoikoa.\nGaur jaio da gure Salbatzailea\nKristo Jauna.\nJaunak dio: «Zu zara nire Seme,\negun zaitut Nik Zu erne,\njaiotegunetik zara Errege».\n\nGaur ikusiko duzue argia\nhona hemen zuen Jaungoikoa.\nGaur jaio da gure Salbatzailea\nKristo Jauna.\nArgitik argi, gizartean gizon,\nhaurra jaio zaigu, semea eman:\n«Bake-Seme» du izena.\n\nBakea lurrean gizakiei,\naintza Jainkoari.\nGaur jaio da gure Salbatzailea,\nKristo Jauna.\nUrak itsasoa betetzen duen bezala,\nbakeak hala hartuko du lurra.\nHau da Jaunak egin-eguna. \n\nBerri ona hots egiten dizuegu:\nhona hemen zuen Jaungoikoa.\nGaur jaio da gure Salbatzailea\nKristo Jauna.\nArgitik argi, gizartean gizon,\nhaurra jaio zaigu, semea eman:\n«Bake-Seme» du izena."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0215"
+},
 "propio/santos-joaquin-y-ana/laudes/ant_ev": {
 "lineas": [
 {
@@ -26772,8 +27502,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6667"
 },
-"propio/santos-joaquin-y-ana/laudes/himno": {
-"ref": "comunes/santos-varones/laudes/himno"
+"batua/propio/santos-joaquin-y-ana/laudes/himno": {
+"castellano": true
 },
 "propio/santos-joaquin-y-ana/laudes/lectura": {
 "lineas": [
@@ -26878,8 +27608,8 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6667"
 },
-"propio/santos-joaquin-y-ana/visperas/himno": {
-"ref": "propio/san-benito-abad-patrono-de-europa/visperas/himno"
+"batua/propio/santos-joaquin-y-ana/visperas/himno": {
+"castellano": true
 },
 "propio/santos-joaquin-y-ana/visperas/lectura": {
 "ref": "propio/natividad-de-la-virgen-maria/visperas/lectura"
@@ -27405,6 +28135,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9648"
 },
+"batua/propio/santos-pedro-y-pablo-apostoles/laudes/himno": {
+"ref": "propio/santos-pedro-y-pablo-apostoles/laudes/himno"
+},
 "propio/santos-pedro-y-pablo-apostoles/visperas/ant_ev-C": {
 "lineas": [
 {
@@ -27617,6 +28350,9 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9648"
 },
+"batua/propio/santos-pedro-y-pablo-apostoles/visperas/himno": {
+"ref": "propio/santos-pedro-y-pablo-apostoles/visperas/himno"
+},
 "propio/santos-pedro-y-pablo-apostoles/visperas1/ant_ev-C": {
 "lineas": [
 {
@@ -27828,6 +28564,9 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9648"
+},
+"batua/propio/santos-pedro-y-pablo-apostoles/visperas1/himno": {
+"ref": "propio/santos-pedro-y-pablo-apostoles/visperas1/himno"
 },
 "propio/santos-ponciano-e-hipolito-martires/laudes/oracion": {
 "lineas": [
@@ -28075,6 +28814,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9845"
 },
+"batua/propio/santos-simon-y-judas-apostoles/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zuek, entzun zenutenok jarraitzeko deia\nKristok berak maitasunez zuei zuzendua,\nzabal ezazue gure bizitze ta arima,\nBerak bidaltzen baitigu maitasun mezua.\n\nZuek, ardo berriaren dastatzean pozik\notordu santu hartarako gonbitea jasoz,\nedalontzia amodioz gainezkatuz dator\ngozo, egarri denari asea eman asmoz.\n\nZuek, zori bikain baten partaide izanik\nhilei bizia ematen ikusi zenuten,\nbekatua ta heriotza ez bitez nagusi,\njasotako bizi hori ez dadila eten.\n\nZuek, loriaz beterik ikusirik Jauna,\nErrege ikusi zenuten ta ospez betea;\nzuen maitasunak ere iritsi dezala\nharen ondoan betiko aintzan bizitzea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0845"
+},
 "propio/santos-simon-y-judas-apostoles/visperas/fijo/conclusion": {
 "lineas": [
 {
@@ -28276,6 +29025,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9845"
+},
+"batua/propio/santos-simon-y-judas-apostoles/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Bedeinkatuak gugana datozenen oinak,\nmunduak espero duen bakea iragarriz\nKristok bidali dituen apostolu dira\nharen ahotsaren ahots, Hitzaren aldarri.\n\nZutik bidegurutzeetan, bidean daude zain,\ngizaki erromesen ta herrien zaindari,\nJainkoaren suak lehiaz eramaten ditu\nkristo biziak bailiran Jaunaren bidari.\n\nIreki, herriek, haien deiari atea,\negia ta maitasuna dohainez dakarte;\nez beldurrik izan eta onar itzazue\nbarkamena ta bakea ezaugarri dute.\n\nEskerrak bihotzez Jauna, Hitzaren ogia\nmaitasunez datorkigu, egiaren ogi;\nBiziaren ogia ere, Jaunari eskerrak,\nmaitasunez heldu zaigu zatitu ta ezti. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0725"
 },
 "propio/santos-sixto-ii-y-companeros/laudes/oracion": {
 "lineas": [
@@ -28617,6 +29376,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9846"
 },
+"batua/propio/todos-los-santos/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Non dira eta nondik datoz,\nzuriz jantzirik ditugunok?\n\nJantzi ederrez, palma-adarrez datozenok\negonak dira oinaze-neke saminetan.\nSoin ta soineko xahutu dituzte ta apaindu\nJainko Bildotsak isuri-odol oparotan.\n\nGose zirenok ez dira inoiz gosetuko.\negarri izanok ez dute izango egarririk.\nUr biziz ditu Jainko Bildotsak asebete,\nKristogan hilik Kristogan daude, berpizturik.\n\nNegar-herritik iritsi dira poz-lekura,\nmartiritzatik atsedenera dira heldu.\nBere eskuz die Jaunak txukatzen malko oro,\nKristo ikusteak egiten ditu zoriontsu."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0846"
+},
 "propio/todos-los-santos/visperas/ant_ev-A": {
 "lineas": [
 {
@@ -28848,6 +29617,16 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9846"
+},
+"batua/propio/todos-los-santos/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Ni naiz bizia, Ni naiz argia,\nNi naiz biderik onena,\nzorioneko nire hitza entzun\nta ondoren datorrena.\n\nR. Bada bide bat, bide argia,\nilunperik ez duena.\nJesusi jarrai, bizi berrira,\nzuzenki iristen dena.\n\nHori da bide osasungarri,\nsantuek hartu zutena,\nilunpe denen gainetik orain\nargi bihurtu zaiena. R.\n\nBide zuzena, bide gardena,\nbide ona santuena.\nKristo du argi, egi ta babes\neta bizia azkena. R."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0846"
 },
 "propio/todos-los-santos/visperas1/ant_ev-A": {
 "lineas": [
@@ -29081,6 +29860,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9846"
 },
+"batua/propio/todos-los-santos/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Ni naiz bizia, Ni naiz argia,\nNi naiz biderik onena,\nzorioneko nire hitza entzun\nta ondoren datorrena.\n\nR. Bada bide bat, bide argia,\nilunperik ez duena.\nJesusi jarrai, bizi berrira,\nzuzenki iristen dena.\n\nHori da bide osasungarri,\nsantuek hartu zutena,\nilunpe denen gainetik orain\nargi bihurtu zaiena. R.\n\nBide zuzena, bide gardena,\nbide ona santuena.\nKristo du argi, egi ta babes\neta bizia azkena. R."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0846"
+},
 "propio/viernes-de-la-octava-de-pascua/laudes/fijo/conclusion": {
 "lineas": [
 {
@@ -29287,7 +30076,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/viernes-de-la-octava-de-pascua/laudes/himno": {
+"batua/propio/viernes-de-la-octava-de-pascua/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29581,7 +30370,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"propio/viernes-de-la-octava-de-pascua/visperas/himno": {
+"batua/propio/viernes-de-la-octava-de-pascua/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29725,7 +30514,7 @@
 "propio/viernes-de-la-octava-de-pascua/visperas/salmo3": {
 "ref": "salterio/s1/dom/visperas/salmo3"
 },
-"propio/viernes-santo-la-pasion-del-senor/laudes/himno": {
+"batua/propio/viernes-santo-la-pasion-del-senor/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29749,6 +30538,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L5376"
 },
+"batua/propio/viernes-santo-la-pasion-del-senor/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zu zara gure poza\ngurutz salbatzailea.\n\nHor Jaunaren ikurrina,\ngurutzea dirdaidun.\nBizia denak hor hilez,\nbizia eman zigun.\n\nZu zara gure poza\ngurutz salbatzailea.\n\nZuhaitz gainetik Zu, Kristo,\nZu denen Erregea.\nZu bizi, poz, itxaropen,\nKristo salbatzailea!\n\nZu zara gure poza\ngurutz salbatzailea.\n\nErrege, zure odola\nmunduarentzat argi.\nZu, Jauna, basamortuan\ngure salbamen-harri.\n\nZu zara gure poza\ngurutz salbatzailea.\n\nLur berrirako bidean\nZu itxaropen-zuhaitz.\nEgarri dira herriak,\nZu ur bizien harkaitz.\n\nZu zara gure poza\ngurutz salbatzailea."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0303"
+},
 "propio/viernes-santo-la-pasion-del-senor/visperas/responsorio": {
 "lineas": [
 {
@@ -29763,7 +30562,17 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V5376"
 },
-"salterio/s1/dom/visperas/himno": {
+"batua/salterio/s1/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Igandean du sortarazia\nJaun zerukoak argia.\nIgandean du maitez egina\nmunduko lehen eguna.\n\nDenek batean eskerrak eman\nzeruan eta lurrean.\n\nIgandean du Kristok hasia\npiztu beharren Bizia.\n«Zuekin bake! Zuekin nago,\nmundua mundu dirauño».\n\nDenek batean eskerrak eman\nzeruan eta lurrean.\n\nIgandean du bildu nahia\nJaunak fededun-herria.\nLanak utz: jaiki! Heldu da, hona,\nKristo Jaunaren eguna. \n\nDenek batean eskerrak eman\nzeruan eta lurrean.\n\nEgin gaituen Aitari aintza!\nKristo Jaunari bihotza!\nBien Gogoak gerabiltzala\nJainkoak nahi bezala.\n\nDenek batean eskerrak eman\nzeruan eta lurrean."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0011"
+},
+"batua/salterio/s1/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29773,7 +30582,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0011"
 },
-"salterio/s1/dom/visperas1/himno": {
+"batua/salterio/s1/dom/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29783,7 +30592,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0011"
 },
-"salterio/s1/jue/laudes/himno": {
+"batua/salterio/s1/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29793,7 +30602,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0015"
 },
-"salterio/s1/jue/visperas/himno": {
+"batua/salterio/s1/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29813,7 +30622,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6012"
 },
-"salterio/s1/lun/laudes/himno": {
+"batua/salterio/s1/lun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29823,7 +30632,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0012"
 },
-"salterio/s1/lun/visperas/himno": {
+"batua/salterio/s1/lun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29833,7 +30642,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0012"
 },
-"salterio/s1/mar/laudes/himno": {
+"batua/salterio/s1/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29843,7 +30652,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0013"
 },
-"salterio/s1/mar/visperas/himno": {
+"batua/salterio/s1/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29853,7 +30662,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0013"
 },
-"salterio/s1/mie/laudes/himno": {
+"batua/salterio/s1/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29863,7 +30672,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0014"
 },
-"salterio/s1/mie/visperas/himno": {
+"batua/salterio/s1/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29873,7 +30682,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0014"
 },
-"salterio/s1/sab/laudes/himno": {
+"batua/salterio/s1/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29905,7 +30714,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L8017"
 },
-"salterio/s1/vie/laudes/himno": {
+"batua/salterio/s1/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29915,7 +30724,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0016"
 },
-"salterio/s1/vie/visperas/himno": {
+"batua/salterio/s1/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29925,7 +30734,17 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0016"
 },
-"salterio/s2/dom/visperas/himno": {
+"batua/salterio/s2/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Igandea da Jaunaren\neguna bereziki,\nasteko jai eguna da,\npoz irekira jaiki;\nospa dezagun fedea\nelkar hartuz hertsiki,\ngoza gaitezen festaren\noskarbitan biziki.\n\nIgandearen airea\ndena dago argitan,\nJaun berpiztua eskaintzen\nzaigu dohain handitan:\nHitzean arnasa bizi,\nindar ogia baitan;\nederki gaitezke senti\njai xarmaren ongitan."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0021"
+},
+"batua/salterio/s2/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29935,7 +30754,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0021"
 },
-"salterio/s2/dom/visperas1/himno": {
+"batua/salterio/s2/dom/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29945,7 +30764,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0021"
 },
-"salterio/s2/jue/laudes/himno": {
+"batua/salterio/s2/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29955,7 +30774,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0025"
 },
-"salterio/s2/jue/visperas/himno": {
+"batua/salterio/s2/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29965,7 +30784,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0025"
 },
-"salterio/s2/lun/laudes/himno": {
+"batua/salterio/s2/lun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29975,7 +30794,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0022"
 },
-"salterio/s2/lun/visperas/himno": {
+"batua/salterio/s2/lun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29985,7 +30804,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0022"
 },
-"salterio/s2/mar/laudes/himno": {
+"batua/salterio/s2/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -29995,7 +30814,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0023"
 },
-"salterio/s2/mar/visperas/himno": {
+"batua/salterio/s2/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30005,7 +30824,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0023"
 },
-"salterio/s2/mie/laudes/himno": {
+"batua/salterio/s2/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30015,7 +30834,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0024"
 },
-"salterio/s2/mie/visperas/himno": {
+"batua/salterio/s2/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30025,7 +30844,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad v0024"
 },
-"salterio/s2/sab/laudes/himno": {
+"batua/salterio/s2/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30057,7 +30876,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L8027"
 },
-"salterio/s2/vie/laudes/himno": {
+"batua/salterio/s2/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30067,7 +30886,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0026"
 },
-"salterio/s2/vie/visperas/himno": {
+"batua/salterio/s2/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30077,7 +30896,17 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0026"
 },
-"salterio/s3/dom/visperas/himno": {
+"batua/salterio/s3/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Kristo, munduaren pozbide,\nAitaren argi eder:\nbedeinkatua, \nmunduari zure distira zabaltzen dion eguna.\n\nIzadiaren egunsentian,\nzure piztuerak \npozez bete zuen \nAitaren bihotza.\nIzadiaren egunsentian,\nikusi zuen onak zirela gauza guztiak\nzure aintza islatzen zutenez.\n\nZer du egunak festan?\nZure piztueraren berria.\nZer du poz-jariotan?\nPazkotako argia.\nDardaratan da lurra,\nzure bila doa ikasle gaztea.\nHutsi gelditu da hilobia.\n\nGoiz-giro garbitan\nzure argia da zabaltzen,\nalbiste baten graziaz.\nBizi gaitezela \nargi-semeen neurrian;\nbekatuz lausotu gabe\nzure antza distira."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0031"
+},
+"batua/salterio/s3/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30087,7 +30916,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0031"
 },
-"salterio/s3/dom/visperas1/himno": {
+"batua/salterio/s3/dom/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30097,7 +30926,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0031"
 },
-"salterio/s3/jue/laudes/himno": {
+"batua/salterio/s3/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30107,7 +30936,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0035"
 },
-"salterio/s3/jue/visperas/himno": {
+"batua/salterio/s3/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30127,7 +30956,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6012"
 },
-"salterio/s3/lun/laudes/himno": {
+"batua/salterio/s3/lun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30137,7 +30966,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0032"
 },
-"salterio/s3/lun/visperas/himno": {
+"batua/salterio/s3/lun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30150,7 +30979,7 @@
 "salterio/s3/mar/laudes/ant_ev": {
 "ref": "salterio/s1/mar/laudes/ant_ev"
 },
-"salterio/s3/mar/laudes/himno": {
+"batua/salterio/s3/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30160,7 +30989,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0033"
 },
-"salterio/s3/mar/visperas/himno": {
+"batua/salterio/s3/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30173,7 +31002,7 @@
 "salterio/s3/mie/laudes/ant_ev": {
 "ref": "salterio/s1/mie/laudes/ant_ev"
 },
-"salterio/s3/mie/laudes/himno": {
+"batua/salterio/s3/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30183,7 +31012,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0034"
 },
-"salterio/s3/mie/visperas/himno": {
+"batua/salterio/s3/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30193,7 +31022,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0034"
 },
-"salterio/s3/sab/laudes/himno": {
+"batua/salterio/s3/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30225,7 +31054,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L8037"
 },
-"salterio/s3/vie/laudes/himno": {
+"batua/salterio/s3/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30235,7 +31064,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0036"
 },
-"salterio/s3/vie/visperas/himno": {
+"batua/salterio/s3/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30245,7 +31074,17 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0036"
 },
-"salterio/s4/dom/visperas/himno": {
+"batua/salterio/s4/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Aita eta Seme \neta Espiritu Santuari esker,\ngaua dugu uzten\neta egun senti argitsu bat hasten;\nbizia bezainbat\nbiziarazle den argi berriari\nagur ta goraintzi diogu esaten.\n\nZure eskuak sua\ninguratu dio ludi ilunari,\ngauzen aurpegia\npozez bete duzu zeure agerraldiz;\nhemen duzu goiza\nzure ezpainetako mintzo bat bailitzan,\nhemen itsasoa zure ahoko hitz.\n\nBadator gizona\nloaren altzotik adimen argira\nbadoa lanera;\ngoizik dastatu du oinaze mingotsa;\nbaina iluntzean\nZuk eman-lur hura gertatuko zaio\nogiz aberatsa, izerdiz garratza.\n\nEta Zu, Jaungoiko,\npozik zaude haren neke eta lanez\ngiza eskuetan\nzeure esku ahaltsua baituzu luzatzen;\nta bete-betean\nhor ari zarete hura eta biok\nsorkuntza-lanetan eta gauzak zaintzen.\n\nBai ederra goiza,\niluna urratuz iristen baitzaigu\nZu ospe handitan\nzatozela dion berri pozgarria;\nharrigarri baitu\negunak aitortzen, argia lekuko\nhutsik dela, hutsik, Kristoren hobia."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0041"
+},
+"batua/salterio/s4/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30255,7 +31094,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0041"
 },
-"salterio/s4/dom/visperas1/himno": {
+"batua/salterio/s4/dom/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30265,7 +31104,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P0041"
 },
-"salterio/s4/jue/laudes/himno": {
+"batua/salterio/s4/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30275,7 +31114,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0045"
 },
-"salterio/s4/jue/visperas/himno": {
+"batua/salterio/s4/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30285,7 +31124,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0045"
 },
-"salterio/s4/lun/laudes/himno": {
+"batua/salterio/s4/lun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30295,7 +31134,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0042"
 },
-"salterio/s4/lun/visperas/himno": {
+"batua/salterio/s4/lun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30305,7 +31144,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0042"
 },
-"salterio/s4/mar/laudes/himno": {
+"batua/salterio/s4/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30315,7 +31154,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0043"
 },
-"salterio/s4/mar/visperas/himno": {
+"batua/salterio/s4/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30325,7 +31164,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0043"
 },
-"salterio/s4/mie/laudes/himno": {
+"batua/salterio/s4/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30335,7 +31174,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0044"
 },
-"salterio/s4/mie/visperas/himno": {
+"batua/salterio/s4/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30345,7 +31184,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0044"
 },
-"salterio/s4/sab/laudes/himno": {
+"batua/salterio/s4/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30377,7 +31216,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L8047"
 },
-"salterio/s4/vie/laudes/himno": {
+"batua/salterio/s4/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30387,7 +31226,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0046"
 },
-"salterio/s4/vie/visperas/himno": {
+"batua/salterio/s4/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30892,7 +31731,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9111"
 },
-"tiempo/adviento/comun-17-24/laudes/himno": {
+"batua/tiempo/adviento/comun-17-24/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30920,7 +31759,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6154"
 },
-"tiempo/adviento/comun-17-24/visperas/himno": {
+"batua/tiempo/adviento/comun-17-24/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -30968,7 +31807,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P4101"
 },
-"tiempo/adviento/comun-17-24/visperas1/himno": {
+"batua/tiempo/adviento/comun-17-24/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -31248,7 +32087,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9111"
 },
-"tiempo/adviento/comun/laudes/himno": {
+"batua/tiempo/adviento/comun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -31266,7 +32105,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0101"
 },
-"tiempo/adviento/comun/visperas/himno": {
+"batua/tiempo/adviento/comun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -31284,7 +32123,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0101"
 },
-"tiempo/adviento/comun/visperas1/himno": {
+"batua/tiempo/adviento/comun/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -31604,6 +32443,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O1141"
 },
+"batua/tiempo/adviento/s1/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Ederra zara Maria. \nJatorrizko errurikan ez da zugan.\n\nZu Jerusalemen argi. \nZu Israelen edergarri.\nZu gure herriaren ospe ta aintza. \nZu bekatarion babesa.\n\nOi Maria. Oi Maria.\nBirjina jakintsua. \nAma errukitsua.\n\nGuretzat otoitz egin.\nIguzu bitarteko \nJesu Kristo gure Jaunarekin."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0103"
+},
 "tiempo/adviento/s1/sab/oracion": {
 "ref": "tiempo/adviento/s2/sab/laudes/oracion"
 },
@@ -31920,6 +32769,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O1241"
 },
+"batua/tiempo/adviento/s2/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Ederra zara Maria. \nJatorrizko errurikan ez da zugan.\n\nZu Jerusalemen argi. \nZu Israelen edergarri.\nZu gure herriaren ospe ta aintza. \nZu bekatarion babesa.\n\nOi Maria. Oi Maria.\nBirjina jakintsua. \nAma errukitsua.\n\nGuretzat otoitz egin.\nIguzu bitarteko \nJesu Kristo gure Jaunarekin."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0103"
+},
 "tiempo/adviento/s2/sab/oracion": {
 "lineas": [
 {
@@ -32161,7 +33020,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6131_C"
 },
-"tiempo/adviento/s3/dom/visperas1/himno": {
+"batua/tiempo/adviento/s3/dom/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -32772,7 +33631,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3051"
 },
-"tiempo/cuaresma/ceniza/mie/laudes/himno": {
+"batua/tiempo/cuaresma/ceniza/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -32804,8 +33663,15 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3041"
 },
-"tiempo/cuaresma/ceniza/sab/laudes/himno": {
-"ref": "tiempo/cuaresma/s1/sab/laudes/himno"
+"batua/tiempo/cuaresma/ceniza/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eman, Maria, eskua\nzapi-moredun zarena;\nsartu ezpaten eztena\nbizitza baitzait estua.\nZure eskutik hartua\ndena ez zait hain iluna,\ndena ez zait hain zurruna.\nBarnean nahi nuke heldu\nzure ilun distiratsu,\nzure malko argiduna.\n\nNon da, ba, agur, Maria,\nesan zizun aingerua\npozetan gerturatua\nzeruko albistaria.\nOrain dena agonia,\ndena gertatzen da ezten,\nutzi ondora joaten\nzeinen bide aintzazkora,\nJauna doa bidez gora\nargirantz urrats egiten.\n\nAma, mirabe eztia,\ngabiltzanontzat gatibu \nbilakatu zatzaizkigu\nmin-erdian eredua.\nZuretzat gure mundua\nbide hontako nekeak,\nbai lortutako bakeak,\nbai sortutako zalantzak.\nZugan gure konfiantzak\nAma, dena da zurea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0303"
 },
 "tiempo/cuaresma/ceniza/sab/oracion": {
 "lineas": [
@@ -32877,14 +33743,75 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9002"
 },
-"tiempo/cuaresma/comun/laudes/himno": {
-"ref": "tiempo/cuaresma/s2/dom/laudes/himno"
+"batua/tiempo/cuaresma/comun/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Garizuman Eliza\ngaurko Israel berria,\nlur berri batetarantz\nbidean doan herria.\nKantuz ta bihotz-alai,\noin-arin, tente gerria:\nAi!, noiz sumatuko ote\nPazkoako aberria!\n\nEgiptotik irtenda\naskatasunezko malda:\nlehenaren ametsetan?\nHori tristea ez al da?\nJauna, etorri lagun,\nken bekatuaren galga.\nAi!, aurrera ezinean\ndabilen herri hau salba!\n\nUrrezko irudiak\nbidertzean tentalari,\nhelburu motzegien\nerrazkeriazko sari.\nLuzatu begirada\nlur hobeen ameslari,\nai!, Zu ikusi artean\nPazko-mugan dizdizari.\n\nBaraua ta limosna\nalfer-kargen aringarri;\nta biderako indar,\nJainko-hitza entzun sarri.\nGeurea ukatu ta\ngogoz lagundu elkarri.\nBai!, Garizuma hau bedi\nJaunarentzat goresgarri!"
 },
-"tiempo/cuaresma/comun/visperas/himno": {
-"ref": "tiempo/cuaresma/s1/dom/visperas/himno"
+{
+"t": "titulo",
+"x": "II [II]"
 },
-"tiempo/cuaresma/comun/visperas1/himno": {
-"ref": "tiempo/cuaresma/s1/dom/visperas/himno"
+{
+"t": "estrofa",
+"x": "Basamortuan zehar dabila\nJainko herria erromes,\nargi, bake ta maitetasuna\ndakarte zeruen galdez.\nAgindu-lurra Jainkoak dio\nemango kateen ordez,\npenak utzita goza dadien\nbizi berri baten pozez.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nIsrael berri gurutzearen\natzetik doa bidari;\nbide iluna argitutzeko\nhodeia dauka gidari.\nZerua du hark, Kristok agindu\nerreinu eta lur berri;\nHonek dizkio oinak sendotzen\nJainko-herri berriari.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nHerriak bere minaren minez\ndaude ezin-egonetan;\nbake, poz, argi, egia eta\nmaitetasun bilaketan.\nEntzun Zuk haien negar-antsia,\neutsi bideko nekeetan,\nlarri baitabiltz zure etxe-bila\nfedearen urratsetan.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0302"
+},
+"batua/tiempo/cuaresma/comun/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0302"
+},
+"batua/tiempo/cuaresma/comun/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0301"
 },
 "tiempo/cuaresma/comun/visperas1/lectura": {
 "lineas": [
@@ -32981,8 +33908,23 @@
 "tiempo/cuaresma/comun/visperas1/responsorio": {
 "ref": "tiempo/cuaresma/s1/dom/visperas/responsorio"
 },
-"tiempo/cuaresma/s1/dom/laudes/himno": {
-"ref": "tiempo/cuaresma/s2/dom/laudes/himno"
+"batua/tiempo/cuaresma/s1/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Garizuman Eliza\ngaurko Israel berria,\nlur berri batetarantz\nbidean doan herria.\nKantuz ta bihotz-alai,\noin-arin, tente gerria:\nAi!, noiz sumatuko ote\nPazkoako aberria!\n\nEgiptotik irtenda\naskatasunezko malda:\nlehenaren ametsetan?\nHori tristea ez al da?\nJauna, etorri lagun,\nken bekatuaren galga.\nAi!, aurrera ezinean\ndabilen herri hau salba!\n\nUrrezko irudiak\nbidertzean tentalari,\nhelburu motzegien\nerrazkeriazko sari.\nLuzatu begirada\nlur hobeen ameslari,\nai!, Zu ikusi artean\nPazko-mugan dizdizari.\n\nBaraua ta limosna\nalfer-kargen aringarri;\nta biderako indar,\nJainko-hitza entzun sarri.\nGeurea ukatu ta\ngogoz lagundu elkarri.\nBai!, Garizuma hau bedi\nJaunarentzat goresgarri!"
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Basamortuan zehar dabila\nJainko herria erromes,\nargi, bake ta maitetasuna\ndakarte zeruen galdez.\nAgindu-lurra Jainkoak dio\nemango kateen ordez,\npenak utzita goza dadien\nbizi berri baten pozez.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nIsrael berri gurutzearen\natzetik doa bidari;\nbide iluna argitutzeko\nhodeia dauka gidari.\nZerua du hark, Kristok agindu\nerreinu eta lur berri;\nHonek dizkio oinak sendotzen\nJainko-herri berriari.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nHerriak bere minaren minez\ndaude ezin-egonetan;\nbake, poz, argi, egia eta\nmaitetasun bilaketan.\nEntzun Zuk haien negar-antsia,\neutsi bideko nekeetan,\nlarri baitabiltz zure etxe-bila\nfedearen urratsetan.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0301"
 },
 "tiempo/cuaresma/s1/dom/oracion": {
 "lineas": [
@@ -33051,6 +33993,32 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6311_C"
+},
+"batua/tiempo/cuaresma/s1/dom/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0301"
 },
 "tiempo/cuaresma/s1/dom/visperas1/ant_ev-A": {
 "lineas": [
@@ -33194,6 +34162,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3141"
 },
+"batua/tiempo/cuaresma/s1/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eman, Maria, eskua\nzapi-moredun zarena;\nsartu ezpaten eztena\nbizitza baitzait estua.\nZure eskutik hartua\ndena ez zait hain iluna,\ndena ez zait hain zurruna.\nBarnean nahi nuke heldu\nzure ilun distiratsu,\nzure malko argiduna.\n\nNon da, ba, agur, Maria,\nesan zizun aingerua\npozetan gerturatua\nzeruko albistaria.\nOrain dena agonia,\ndena gertatzen da ezten,\nutzi ondora joaten\nzeinen bide aintzazkora,\nJauna doa bidez gora\nargirantz urrats egiten.\n\nAma, mirabe eztia,\ngabiltzanontzat gatibu \nbilakatu zatzaizkigu\nmin-erdian eredua.\nZuretzat gure mundua\nbide hontako nekeak,\nbai lortutako bakeak,\nbai sortutako zalantzak.\nZugan gure konfiantzak\nAma, dena da zurea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0303"
+},
 "tiempo/cuaresma/s1/sab/oracion": {
 "lineas": [
 {
@@ -33238,6 +34216,24 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3161"
 },
+"batua/tiempo/cuaresma/s2/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Garizuman Eliza\ngaurko Israel berria,\nlur berri batetarantz\nbidean doan herria.\nKantuz ta bihotz-alai,\noin-arin, tente gerria:\nAi!, noiz sumatuko ote\nPazkoako aberria!\n\nEgiptotik irtenda\naskatasunezko malda:\nlehenaren ametsetan?\nHori tristea ez al da?\nJauna, etorri lagun,\nken bekatuaren galga.\nAi!, aurrera ezinean\ndabilen herri hau salba!\n\nUrrezko irudiak\nbidertzean tentalari,\nhelburu motzegien\nerrazkeriazko sari.\nLuzatu begirada\nlur hobeen ameslari,\nai!, Zu ikusi artean\nPazko-mugan dizdizari.\n\nBaraua ta limosna\nalfer-kargen aringarri;\nta biderako indar,\nJainko-hitza entzun sarri.\nGeurea ukatu ta\ngogoz lagundu elkarri.\nBai!, Garizuma hau bedi\nJaunarentzat goresgarri!"
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Basamortuan zehar dabila\nJainko herria erromes,\nargi, bake ta maitetasuna\ndakarte zeruen galdez.\nAgindu-lurra Jainkoak dio\nemango kateen ordez,\npenak utzita goza dadien\nbizi berri baten pozez.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nIsrael berri gurutzearen\natzetik doa bidari;\nbide iluna argitutzeko\nhodeia dauka gidari.\nZerua du hark, Kristok agindu\nerreinu eta lur berri;\nHonek dizkio oinak sendotzen\nJainko-herri berriari.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nHerriak bere minaren minez\ndaude ezin-egonetan;\nbake, poz, argi, egia eta\nmaitetasun bilaketan.\nEntzun Zuk haien negar-antsia,\neutsi bideko nekeetan,\nlarri baitabiltz zure etxe-bila\nfedearen urratsetan.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0301"
+},
 "tiempo/cuaresma/s2/dom/oracion": {
 "lineas": [
 {
@@ -33259,6 +34255,32 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3211"
+},
+"batua/tiempo/cuaresma/s2/dom/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0301"
 },
 "tiempo/cuaresma/s2/dom/visperas1/ant_ev-A": {
 "lineas": [
@@ -33402,6 +34424,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3241"
 },
+"batua/tiempo/cuaresma/s2/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eman, Maria, eskua\nzapi-moredun zarena;\nsartu ezpaten eztena\nbizitza baitzait estua.\nZure eskutik hartua\ndena ez zait hain iluna,\ndena ez zait hain zurruna.\nBarnean nahi nuke heldu\nzure ilun distiratsu,\nzure malko argiduna.\n\nNon da, ba, agur, Maria,\nesan zizun aingerua\npozetan gerturatua\nzeruko albistaria.\nOrain dena agonia,\ndena gertatzen da ezten,\nutzi ondora joaten\nzeinen bide aintzazkora,\nJauna doa bidez gora\nargirantz urrats egiten.\n\nAma, mirabe eztia,\ngabiltzanontzat gatibu \nbilakatu zatzaizkigu\nmin-erdian eredua.\nZuretzat gure mundua\nbide hontako nekeak,\nbai lortutako bakeak,\nbai sortutako zalantzak.\nZugan gure konfiantzak\nAma, dena da zurea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0303"
+},
 "tiempo/cuaresma/s2/sab/oracion": {
 "lineas": [
 {
@@ -33446,6 +34478,24 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3261"
 },
+"batua/tiempo/cuaresma/s3/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Garizuman Eliza\ngaurko Israel berria,\nlur berri batetarantz\nbidean doan herria.\nKantuz ta bihotz-alai,\noin-arin, tente gerria:\nAi!, noiz sumatuko ote\nPazkoako aberria!\n\nEgiptotik irtenda\naskatasunezko malda:\nlehenaren ametsetan?\nHori tristea ez al da?\nJauna, etorri lagun,\nken bekatuaren galga.\nAi!, aurrera ezinean\ndabilen herri hau salba!\n\nUrrezko irudiak\nbidertzean tentalari,\nhelburu motzegien\nerrazkeriazko sari.\nLuzatu begirada\nlur hobeen ameslari,\nai!, Zu ikusi artean\nPazko-mugan dizdizari.\n\nBaraua ta limosna\nalfer-kargen aringarri;\nta biderako indar,\nJainko-hitza entzun sarri.\nGeurea ukatu ta\ngogoz lagundu elkarri.\nBai!, Garizuma hau bedi\nJaunarentzat goresgarri!"
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Basamortuan zehar dabila\nJainko herria erromes,\nargi, bake ta maitetasuna\ndakarte zeruen galdez.\nAgindu-lurra Jainkoak dio\nemango kateen ordez,\npenak utzita goza dadien\nbizi berri baten pozez.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nIsrael berri gurutzearen\natzetik doa bidari;\nbide iluna argitutzeko\nhodeia dauka gidari.\nZerua du hark, Kristok agindu\nerreinu eta lur berri;\nHonek dizkio oinak sendotzen\nJainko-herri berriari.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nHerriak bere minaren minez\ndaude ezin-egonetan;\nbake, poz, argi, egia eta\nmaitetasun bilaketan.\nEntzun Zuk haien negar-antsia,\neutsi bideko nekeetan,\nlarri baitabiltz zure etxe-bila\nfedearen urratsetan.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0301"
+},
 "tiempo/cuaresma/s3/dom/oracion": {
 "lineas": [
 {
@@ -33477,6 +34527,32 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6331_B"
+},
+"batua/tiempo/cuaresma/s3/dom/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0301"
 },
 "tiempo/cuaresma/s3/jue/oracion": {
 "lineas": [
@@ -33566,6 +34642,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3341"
 },
+"batua/tiempo/cuaresma/s3/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eman, Maria, eskua\nzapi-moredun zarena;\nsartu ezpaten eztena\nbizitza baitzait estua.\nZure eskutik hartua\ndena ez zait hain iluna,\ndena ez zait hain zurruna.\nBarnean nahi nuke heldu\nzure ilun distiratsu,\nzure malko argiduna.\n\nNon da, ba, agur, Maria,\nesan zizun aingerua\npozetan gerturatua\nzeruko albistaria.\nOrain dena agonia,\ndena gertatzen da ezten,\nutzi ondora joaten\nzeinen bide aintzazkora,\nJauna doa bidez gora\nargirantz urrats egiten.\n\nAma, mirabe eztia,\ngabiltzanontzat gatibu \nbilakatu zatzaizkigu\nmin-erdian eredua.\nZuretzat gure mundua\nbide hontako nekeak,\nbai lortutako bakeak,\nbai sortutako zalantzak.\nZugan gure konfiantzak\nAma, dena da zurea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0303"
+},
 "tiempo/cuaresma/s3/sab/oracion": {
 "lineas": [
 {
@@ -33610,6 +34696,24 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3361"
 },
+"batua/tiempo/cuaresma/s4/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Garizuman Eliza\ngaurko Israel berria,\nlur berri batetarantz\nbidean doan herria.\nKantuz ta bihotz-alai,\noin-arin, tente gerria:\nAi!, noiz sumatuko ote\nPazkoako aberria!\n\nEgiptotik irtenda\naskatasunezko malda:\nlehenaren ametsetan?\nHori tristea ez al da?\nJauna, etorri lagun,\nken bekatuaren galga.\nAi!, aurrera ezinean\ndabilen herri hau salba!\n\nUrrezko irudiak\nbidertzean tentalari,\nhelburu motzegien\nerrazkeriazko sari.\nLuzatu begirada\nlur hobeen ameslari,\nai!, Zu ikusi artean\nPazko-mugan dizdizari.\n\nBaraua ta limosna\nalfer-kargen aringarri;\nta biderako indar,\nJainko-hitza entzun sarri.\nGeurea ukatu ta\ngogoz lagundu elkarri.\nBai!, Garizuma hau bedi\nJaunarentzat goresgarri!"
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Basamortuan zehar dabila\nJainko herria erromes,\nargi, bake ta maitetasuna\ndakarte zeruen galdez.\nAgindu-lurra Jainkoak dio\nemango kateen ordez,\npenak utzita goza dadien\nbizi berri baten pozez.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nIsrael berri gurutzearen\natzetik doa bidari;\nbide iluna argitutzeko\nhodeia dauka gidari.\nZerua du hark, Kristok agindu\nerreinu eta lur berri;\nHonek dizkio oinak sendotzen\nJainko-herri berriari.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nHerriak bere minaren minez\ndaude ezin-egonetan;\nbake, poz, argi, egia eta\nmaitetasun bilaketan.\nEntzun Zuk haien negar-antsia,\neutsi bideko nekeetan,\nlarri baitabiltz zure etxe-bila\nfedearen urratsetan.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0301"
+},
 "tiempo/cuaresma/s4/dom/oracion": {
 "lineas": [
 {
@@ -33631,6 +34735,32 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3411"
+},
+"batua/tiempo/cuaresma/s4/dom/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0301"
 },
 "tiempo/cuaresma/s4/jue/oracion": {
 "lineas": [
@@ -33720,6 +34850,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3441"
 },
+"batua/tiempo/cuaresma/s4/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eman, Maria, eskua\nzapi-moredun zarena;\nsartu ezpaten eztena\nbizitza baitzait estua.\nZure eskutik hartua\ndena ez zait hain iluna,\ndena ez zait hain zurruna.\nBarnean nahi nuke heldu\nzure ilun distiratsu,\nzure malko argiduna.\n\nNon da, ba, agur, Maria,\nesan zizun aingerua\npozetan gerturatua\nzeruko albistaria.\nOrain dena agonia,\ndena gertatzen da ezten,\nutzi ondora joaten\nzeinen bide aintzazkora,\nJauna doa bidez gora\nargirantz urrats egiten.\n\nAma, mirabe eztia,\ngabiltzanontzat gatibu \nbilakatu zatzaizkigu\nmin-erdian eredua.\nZuretzat gure mundua\nbide hontako nekeak,\nbai lortutako bakeak,\nbai sortutako zalantzak.\nZugan gure konfiantzak\nAma, dena da zurea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0303"
+},
 "tiempo/cuaresma/s4/sab/oracion": {
 "lineas": [
 {
@@ -33764,6 +34904,24 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3461"
 },
+"batua/tiempo/cuaresma/s5/dom/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Garizuman Eliza\ngaurko Israel berria,\nlur berri batetarantz\nbidean doan herria.\nKantuz ta bihotz-alai,\noin-arin, tente gerria:\nAi!, noiz sumatuko ote\nPazkoako aberria!\n\nEgiptotik irtenda\naskatasunezko malda:\nlehenaren ametsetan?\nHori tristea ez al da?\nJauna, etorri lagun,\nken bekatuaren galga.\nAi!, aurrera ezinean\ndabilen herri hau salba!\n\nUrrezko irudiak\nbidertzean tentalari,\nhelburu motzegien\nerrazkeriazko sari.\nLuzatu begirada\nlur hobeen ameslari,\nai!, Zu ikusi artean\nPazko-mugan dizdizari.\n\nBaraua ta limosna\nalfer-kargen aringarri;\nta biderako indar,\nJainko-hitza entzun sarri.\nGeurea ukatu ta\ngogoz lagundu elkarri.\nBai!, Garizuma hau bedi\nJaunarentzat goresgarri!"
+},
+{
+"t": "titulo",
+"x": "II [II]"
+},
+{
+"t": "estrofa",
+"x": "Basamortuan zehar dabila\nJainko herria erromes,\nargi, bake ta maitetasuna\ndakarte zeruen galdez.\nAgindu-lurra Jainkoak dio\nemango kateen ordez,\npenak utzita goza dadien\nbizi berri baten pozez.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nIsrael berri gurutzearen\natzetik doa bidari;\nbide iluna argitutzeko\nhodeia dauka gidari.\nZerua du hark, Kristok agindu\nerreinu eta lur berri;\nHonek dizkio oinak sendotzen\nJainko-herri berriari.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari.\n\nHerriak bere minaren minez\ndaude ezin-egonetan;\nbake, poz, argi, egia eta\nmaitetasun bilaketan.\nEntzun Zuk haien negar-antsia,\neutsi bideko nekeetan,\nlarri baitabiltz zure etxe-bila\nfedearen urratsetan.\n\nZure pozetan goaz,\nJerusalem berri!\nFedeak zu baitan du\nbere zimen-harri.\nMaitasunak zu zaitu\nbere berogarri:\npiztu itxaropena\nzeure herriari."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0301"
+},
 "tiempo/cuaresma/s5/dom/oracion": {
 "lineas": [
 {
@@ -33785,6 +34943,32 @@
 ],
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3511"
+},
+"batua/tiempo/cuaresma/s5/dom/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure dei-hotsa\nheldu da herrira\nta zure fededunak\nmartxan jarri dira\nilunpe gaiztotatik argira!\n\nPenitentzi ta damuz\nGarizuman gora,\nibil-pauso apalez\nbadakigu nora:\nargiz pozten gaituen Pazkora!\n\nBarauz arintzen zaigu\naurrera-nahia,\nindarren sendabide\nHitzaren mahaia.\nLatza den arren, martxa alaia!\n\nMate duzun eskaitza\nelkarren ardura,\ngure maitasun-lanak\nZu zaitu helmuga:\nzure onginahiaren kantu da!\n\nGure Jaun errukior\nta bihotz handiko,\nkantu beatar hau\nhartzazu begiko:\ngorespen, aintza Zuri betiko!"
+},
+{
+"t": "titulo",
+"x": "II [III]"
+},
+{
+"t": "estrofa",
+"x": "Garizumako basamortuan\nZu ta gu aurrez-aurre,\nbekatariak garela, Jauna,\nesan beharrean gaude.\nMaitez hautatu gintuzun, Jauna,\nzorioneko sortaurre:\nhautapen horri sasi-liluraz\nguk egin diogu aurre.\n\nJauna, ez zaude maitasun hura\nbetiko ahazteko,\nbasamortura bildu gaituzu\nberriz maitatzen hasteko.\nZure errukiak duen indarrez\nhartu gaitzazu menpeko,\nta gaztetako maitasun hura\nberriro jantzi soineko.\n\nZuk bihotzera hitz egin, Jauna\nzure maitasun gordea,\nonera itzul iezaiozu\nmaitasunari kordea.\nGaiztoak izan gatzaizkizu, bai,\ngaur damuz gaude, ordea:\ngazte-maitasun on hura bihur\nzintzoago ta hobea.\n\nBasamortuko bakardadean\nZuri gaude begira,\nzure ahoko hitzak benetan\nbizidun hitzak baitira.\nLimosnaz, barauz, uko eginez\nzure emaztea ari da:\npazko-ur garbiz barkazioa\nisuri zure herrira."
+},
+{
+"t": "titulo",
+"x": "III [III]"
+},
+{
+"t": "estrofa",
+"x": "Noiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nBihar omen zatoz, eta\nez zara inoiz iristen;\nhor omen zaude Zu, eta\nguk ez zaitugu ikusten;\nmaitasuna omen zara;\ngu, berriz, dena gorroto;\nbatasuna zarela Zu;\nta gu banaturik gaude.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure ogitik emanez\ngoserik den anaiari;\nelkarrengandik baztertuz\ngorroto-bide guztiak;\nona baizik ez eginez\ngure bide guztietan.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nEtsian bizi zaitezte,\nhala esaten digute\npozten duzula gizona\neta bizkortzen diote;\nbaina hemen azpi-janak\ndu bere lana egiten,\nbaina hemen gorrotoa\nda gu-baitan jaun ta jabe.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\nbihotz batez elkarturik,\nzaratarik egin gabe;\npuskatuz zapalduen\nmorrontzak eta kateak;\nerromesei zabalduaz\ngure etxeko ateak.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!\n\nNoiz etorriko zara Zu, Jauna,\nnoiz etorriko?\nIzango ote da askatasunik\ngizonontzako?\n\nZure mintzoen zentzua\nzeharo aldatu dute,\nmin estuaren oihua\nito beharrez dabiltza;\nberen neurriko jainko bat\negina zure Zurekin;\nsaiatu-faltan ez dira\nzure zerua erosten.\n\nLudi hau ez da\nzure erreinua,\nez da, ez, Jauna!\n\nBizitzaren eremuan\nbihotzez sartzen bagara:\ngure haragi bihurtuz\nzure Ebanjelioa;\nesanez, iratzartzea\nbeharrezkoa dugula;\nzintzoek badakustela\njadanik zure erreinua.\n\nOrduan, bai, lur hau,\nzure erreinu,\norduan, Jauna!"
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0301"
 },
 "tiempo/cuaresma/s5/jue/oracion": {
 "lineas": [
@@ -34099,6 +35283,16 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O3541"
 },
+"batua/tiempo/cuaresma/s5/sab/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eman, Maria, eskua\nzapi-moredun zarena;\nsartu ezpaten eztena\nbizitza baitzait estua.\nZure eskutik hartua\ndena ez zait hain iluna,\ndena ez zait hain zurruna.\nBarnean nahi nuke heldu\nzure ilun distiratsu,\nzure malko argiduna.\n\nNon da, ba, agur, Maria,\nesan zizun aingerua\npozetan gerturatua\nzeruko albistaria.\nOrain dena agonia,\ndena gertatzen da ezten,\nutzi ondora joaten\nzeinen bide aintzazkora,\nJauna doa bidez gora\nargirantz urrats egiten.\n\nAma, mirabe eztia,\ngabiltzanontzat gatibu \nbilakatu zatzaizkigu\nmin-erdian eredua.\nZuretzat gure mundua\nbide hontako nekeak,\nbai lortutako bakeak,\nbai sortutako zalantzak.\nZugan gure konfiantzak\nAma, dena da zurea. Amen."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0303"
+},
 "tiempo/cuaresma/s5/sab/oracion": {
 "lineas": [
 {
@@ -34354,6 +35548,16 @@
 "tiempo/navidad/01-11/oracion": {
 "ref": "tiempo/navidad/01-10/laudes/oracion"
 },
+"batua/tiempo/navidad/12-29/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zeru-lurren Errege\nBetleemen jaio zaigu.\nHaurtxoa gurtzen daude\nartzain eta aingeru.\nGoazen denok gurtzera,\ndegiogun erregu:\ndenentzat zoriona\nta bakea nahi dugu.\n\nGizakion ametsa,\nlehen, orain eta beti,\negiazko bakea\nondasunen gainetik.\nZatozte, bake bila,\nBetleemera etorri,\nzabaltzeko munduan\nguztiei bake hori."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0216"
+},
 "tiempo/navidad/12-29/oracion": {
 "lineas": [
 {
@@ -34376,8 +35580,38 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O2161"
 },
+"batua/tiempo/navidad/12-29/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Jauna, zure aldera\ndoakit bihotza,\nzure eguzkitara\nbarruko laiotza.\nHain nago arrotza,\nZure beroz gozatu\nnire negar hotza.\n\nJakinik guregandik\nzein gertu zaitugun.\nNolatan nabil sarri\nzuregandik urrun?\nDena da hain zurrun.\nDena amets baino ez,\nezinaren lurrun.\n\nNire mundu larrian\nizarra piztu da.\nBilatzaileon bila\nJainkoa heldu da!\nBarrua poztu da!\nJaunaren Maitasuna\nniregan hustu da.\n\nMaitasunaren hitza\nesan zaidanean,\nbidea ireki zait\nnire ezinean.\nBanoa bidean\nzure izar txikien\nargi ilunean."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0216"
+},
+"batua/tiempo/navidad/12-30/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zeruaren beso zabalek\nlaztandu dute lurra,\nta lurraren errai beroek\nsortu digute Haurra.\n\n      Gaur Eguberri dugu\n      zorionaren iturri,\n      gaur gizakion lagun\n      Jainkoa zaigu etorri.\n\nGure lurreko alabetan\nhautatua du Ama,\ngure senide irudia\nbegietan darama.\n\nGure lurreko sehasketan\nalaitasun asperen,\ngure pobreen txaboletan\nager da itxaropen.\n\nHaize hotza da atarian\nbarneetan laiotza,\neguzki berri dakigula\nJesus, zure jaiotza."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0217"
+},
 "tiempo/navidad/12-30/oracion": {
 "ref": "propio/san-esteban-protomartir/visperas/oracion"
+},
+"batua/tiempo/navidad/12-30/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Oi Eguberri gaua,\nbozkariozko gaua,\nalegeratzen duzu\nbihotzean kristaua.\n\nMundu guztia duzu\nzorionez betetzen.\nZeren zuk baitiozu\nMesias dela sortzen.\n\nOi Eguberri gaua,\nbozkariozko gaua,\nalegeratzen duzu\nbihotzean kristaua.\n\nGauza guztiak dira\norain alegeratzen.\nOrobat egitera\ngaituzte erakartzen.\n\nOi Eguberri gaua,\nbozkariozko gaua,\nalegeratzen duzu\nbihotzean kristaua."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0217"
 },
 "tiempo/navidad/12-31/oracion": {
 "lineas": [
@@ -34623,11 +35857,25 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9121"
 },
-"tiempo/navidad/comun-epifania/laudes/himno": {
-"ref": "propio/epifania-del-senor/laudes/himno"
+"batua/tiempo/navidad/comun-epifania/laudes/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Goiz-argia\nhilik zeudenen eguzkia:\nitsuengana etorria,\ngoza dezaten argi berri pizgarria.\nZatoz, Jesus Jauna,\ndiren guztien argia.\n\nHeldu da; hona\nJaunaren eguna.\nOngi-etorri,\nJaunak igorri\nSalbatzaileari.\n\nHarkaitz berri,\nibai bizien iturria:\nhor zaude bihotz-irekia,\nase dadien fededunen egarria.\nZatoz, Jesus Jauna,\nsekulako ur bizia. \n\nSuzko laino,\ngauez argitzen gaituzuna:\nKalbarioko minen barna,\nagertu duzu gu nolaz joan zeruraino.\nZatoz, Jesus Jauna,\nJainko Aitaren berdina."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0202"
 },
-"tiempo/navidad/comun-epifania/visperas/himno": {
-"ref": "propio/epifania-del-senor/visperas/himno"
+"batua/tiempo/navidad/comun-epifania/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Eguzki aldetikan\nheldu den berriak\nalaiarazi ditu\ngizaki ta herriak.\n\nMagoen intsentsua\nta urre gorria;\nizarraren argitan,\ngauza pozgarria.\n\nGure lurreko urre\nta ondasun guztiak,\ngarbi bitza, izar den,\nsinesmen biziak.\n\nMagoak bezain umil\ngaituzu jarriak,\ngida gaitzan gu ere\nBetleemgo argiak."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0202"
 },
 "tiempo/navidad/comun/conclusion": {
 "lineas": [
@@ -34890,7 +36138,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6221"
 },
-"tiempo/navidad/comun/laudes/himno": {
+"batua/tiempo/navidad/comun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -34939,8 +36187,15 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6221"
 },
-"tiempo/navidad/comun/visperas/himno": {
-"ref": "propio/natividad-del-senor/visperas/himno"
+"batua/tiempo/navidad/comun/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Aspaldian, urrunean\nsortu zen Jainko-Semea,\ngaur sortzen da gure artean:\nzabalik eduki etxea,\nzabalik bihotz barnea.\n\nGaur sortzen da gure artean:\nzabalik eduki etxea,\nzabalik bihotz barnea.\n\nIlunpeetan, giltzapeetan\nhor zaudetenak, gaur jaiki!\nHorra, Jauna, bizi honetan\negin da gizon osoki;\nmunduak hori baleki! \n\nJainko-seme gara denok,\nJainkoa gizon hor baita.\nHartu ditu gure minak:\nbihotzez Hari josita,\nJainko gaitezen gu gerta."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0201"
 },
 "tiempo/navidad/comun/visperas1/ant1": {
 "lineas": [
@@ -34982,8 +36237,15 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad P6221"
 },
-"tiempo/navidad/comun/visperas1/himno": {
-"ref": "propio/natividad-del-senor/visperas/himno"
+"batua/tiempo/navidad/comun/visperas1/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Aspaldian, urrunean\nsortu zen Jainko-Semea,\ngaur sortzen da gure artean:\nzabalik eduki etxea,\nzabalik bihotz barnea.\n\nGaur sortzen da gure artean:\nzabalik eduki etxea,\nzabalik bihotz barnea.\n\nIlunpeetan, giltzapeetan\nhor zaudetenak, gaur jaiki!\nHorra, Jauna, bizi honetan\negin da gizon osoki;\nmunduak hori baleki! \n\nJainko-seme gara denok,\nJainkoa gizon hor baita.\nHartu ditu gure minak:\nbihotzez Hari josita,\nJainko gaitezen gu gerta."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0201"
 },
 "tiempo/navidad/comun/visperas1/lectura": {
 "lineas": [
@@ -36341,7 +37603,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9572"
 },
-"tiempo/pascua/comun-ascension/laudes/himno": {
+"batua/tiempo/pascua/comun-ascension/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -36351,7 +37613,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0505"
 },
-"tiempo/pascua/comun-ascension/visperas/himno": {
+"batua/tiempo/pascua/comun-ascension/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -36567,7 +37829,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9522"
 },
-"tiempo/pascua/comun/laudes/himno": {
+"batua/tiempo/pascua/comun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -36601,7 +37863,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L0503"
 },
-"tiempo/pascua/comun/visperas/himno": {
+"batua/tiempo/pascua/comun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -36635,7 +37897,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0502"
 },
-"tiempo/pascua/comun/visperas1/himno": {
+"batua/tiempo/pascua/comun/visperas1/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -37021,7 +38283,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9511"
 },
-"tiempo/pascua/s2/dom/laudes/himno": {
+"batua/tiempo/pascua/s2/dom/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -37131,7 +38393,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6521"
 },
-"tiempo/pascua/s2/dom/visperas/himno": {
+"batua/tiempo/pascua/s2/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -37346,7 +38608,7 @@
 "tiempo/pascua/s2/dom/visperas1/salmo3": {
 "ref": "salterio/s1/dom/visperas/salmo3"
 },
-"tiempo/pascua/s2/jue/laudes/himno": {
+"batua/tiempo/pascua/s2/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -37442,7 +38704,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6525"
 },
-"tiempo/pascua/s2/jue/visperas/himno": {
+"batua/tiempo/pascua/s2/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -37848,7 +39110,7 @@
 "tiempo/pascua/s2/lun/visperas/salmo3": {
 "ref": "salterio/s1/lun/visperas/salmo3"
 },
-"tiempo/pascua/s2/mar/laudes/himno": {
+"batua/tiempo/pascua/s2/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -37944,7 +39206,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6523"
 },
-"tiempo/pascua/s2/mar/visperas/himno": {
+"batua/tiempo/pascua/s2/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -38354,7 +39616,7 @@
 "tiempo/pascua/s2/mie/visperas/salmo3": {
 "ref": "salterio/s1/mie/visperas/salmo3"
 },
-"tiempo/pascua/s2/sab/laudes/himno": {
+"batua/tiempo/pascua/s2/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -38410,7 +39672,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O5271"
 },
-"tiempo/pascua/s2/vie/laudes/himno": {
+"batua/tiempo/pascua/s2/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -38506,7 +39768,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6526"
 },
-"tiempo/pascua/s2/vie/visperas/himno": {
+"batua/tiempo/pascua/s2/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -38695,7 +39957,7 @@
 "tiempo/pascua/s2/vie/visperas/salmo3": {
 "ref": "salterio/s1/vie/visperas/salmo3"
 },
-"tiempo/pascua/s3/dom/laudes/himno": {
+"batua/tiempo/pascua/s3/dom/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -38835,7 +40097,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6531_C"
 },
-"tiempo/pascua/s3/dom/visperas/himno": {
+"batua/tiempo/pascua/s3/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -39176,7 +40438,7 @@
 "tiempo/pascua/s3/dom/visperas1/salmo3": {
 "ref": "salterio/s1/dom/visperas1/salmo3"
 },
-"tiempo/pascua/s3/jue/laudes/himno": {
+"batua/tiempo/pascua/s3/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -39272,7 +40534,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6535"
 },
-"tiempo/pascua/s3/jue/visperas/himno": {
+"batua/tiempo/pascua/s3/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -39461,7 +40723,7 @@
 "tiempo/pascua/s3/jue/visperas/salmo3": {
 "ref": "salterio/s3/jue/visperas/salmo3"
 },
-"tiempo/pascua/s3/lun/laudes/himno": {
+"batua/tiempo/pascua/s3/lun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -39557,7 +40819,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6532"
 },
-"tiempo/pascua/s3/lun/visperas/himno": {
+"batua/tiempo/pascua/s3/lun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -39738,7 +41000,7 @@
 "tiempo/pascua/s3/lun/visperas/salmo3": {
 "ref": "salterio/s1/lun/visperas/salmo3"
 },
-"tiempo/pascua/s3/mar/laudes/himno": {
+"batua/tiempo/pascua/s3/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -39834,7 +41096,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6533"
 },
-"tiempo/pascua/s3/mar/visperas/himno": {
+"batua/tiempo/pascua/s3/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40023,7 +41285,7 @@
 "tiempo/pascua/s3/mar/visperas/salmo3": {
 "ref": "salterio/s1/mar/visperas/salmo3"
 },
-"tiempo/pascua/s3/mie/laudes/himno": {
+"batua/tiempo/pascua/s3/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40119,7 +41381,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6534"
 },
-"tiempo/pascua/s3/mie/visperas/himno": {
+"batua/tiempo/pascua/s3/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40300,7 +41562,7 @@
 "tiempo/pascua/s3/mie/visperas/salmo3": {
 "ref": "salterio/s1/mie/visperas/salmo3"
 },
-"tiempo/pascua/s3/sab/laudes/himno": {
+"batua/tiempo/pascua/s3/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40356,7 +41618,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O5371"
 },
-"tiempo/pascua/s3/vie/laudes/himno": {
+"batua/tiempo/pascua/s3/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40452,7 +41714,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6536"
 },
-"tiempo/pascua/s3/vie/visperas/himno": {
+"batua/tiempo/pascua/s3/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40679,7 +41941,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad L6541_C"
 },
-"tiempo/pascua/s4/dom/laudes/himno": {
+"batua/tiempo/pascua/s4/dom/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -40819,7 +42081,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6541_C"
 },
-"tiempo/pascua/s4/dom/visperas/himno": {
+"batua/tiempo/pascua/s4/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41090,7 +42352,7 @@
 "tiempo/pascua/s4/dom/visperas1/salmo3": {
 "ref": "salterio/s1/dom/visperas1/salmo3"
 },
-"tiempo/pascua/s4/jue/laudes/himno": {
+"batua/tiempo/pascua/s4/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41186,7 +42448,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6545"
 },
-"tiempo/pascua/s4/jue/visperas/himno": {
+"batua/tiempo/pascua/s4/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41375,7 +42637,7 @@
 "tiempo/pascua/s4/jue/visperas/salmo3": {
 "ref": "salterio/s1/jue/visperas/salmo3"
 },
-"tiempo/pascua/s4/lun/laudes/himno": {
+"batua/tiempo/pascua/s4/lun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41471,7 +42733,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6542"
 },
-"tiempo/pascua/s4/lun/visperas/himno": {
+"batua/tiempo/pascua/s4/lun/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41660,7 +42922,7 @@
 "tiempo/pascua/s4/lun/visperas/salmo3": {
 "ref": "salterio/s1/lun/visperas/salmo3"
 },
-"tiempo/pascua/s4/mar/laudes/himno": {
+"batua/tiempo/pascua/s4/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41756,7 +43018,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6543"
 },
-"tiempo/pascua/s4/mar/visperas/himno": {
+"batua/tiempo/pascua/s4/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -41949,7 +43211,7 @@
 "tiempo/pascua/s4/mar/visperas/salmo3": {
 "ref": "salterio/s1/mar/visperas/salmo3"
 },
-"tiempo/pascua/s4/mie/laudes/himno": {
+"batua/tiempo/pascua/s4/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -42045,7 +43307,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6544"
 },
-"tiempo/pascua/s4/mie/visperas/himno": {
+"batua/tiempo/pascua/s4/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -42234,7 +43496,7 @@
 "tiempo/pascua/s4/mie/visperas/salmo3": {
 "ref": "salterio/s1/mie/visperas/salmo3"
 },
-"tiempo/pascua/s4/sab/laudes/himno": {
+"batua/tiempo/pascua/s4/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -42290,7 +43552,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O5471"
 },
-"tiempo/pascua/s4/vie/laudes/himno": {
+"batua/tiempo/pascua/s4/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -42386,7 +43648,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6546"
 },
-"tiempo/pascua/s4/vie/visperas/himno": {
+"batua/tiempo/pascua/s4/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -42575,7 +43837,7 @@
 "tiempo/pascua/s4/vie/visperas/salmo3": {
 "ref": "salterio/s1/vie/visperas/salmo3"
 },
-"tiempo/pascua/s5/dom/laudes/himno": {
+"batua/tiempo/pascua/s5/dom/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -42715,7 +43977,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6551_C"
 },
-"tiempo/pascua/s5/dom/visperas/himno": {
+"batua/tiempo/pascua/s5/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -43482,7 +44744,7 @@
 "tiempo/pascua/s5/lun/visperas/salmo3": {
 "ref": "salterio/s1/lun/visperas/salmo3"
 },
-"tiempo/pascua/s5/mar/laudes/himno": {
+"batua/tiempo/pascua/s5/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -43578,7 +44840,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6553"
 },
-"tiempo/pascua/s5/mar/visperas/himno": {
+"batua/tiempo/pascua/s5/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -43767,7 +45029,7 @@
 "tiempo/pascua/s5/mar/visperas/salmo3": {
 "ref": "salterio/s1/mar/visperas/salmo3"
 },
-"tiempo/pascua/s5/mie/laudes/himno": {
+"batua/tiempo/pascua/s5/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -43856,7 +45118,7 @@
 "tiempo/pascua/s5/mie/visperas/ant_ev": {
 "ref": "propio/santos-felipe-y-santiago-apostoles/visperas/ant_ev"
 },
-"tiempo/pascua/s5/mie/visperas/himno": {
+"batua/tiempo/pascua/s5/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44056,7 +45318,7 @@
 "tiempo/pascua/s5/mie/visperas/salmo3": {
 "ref": "salterio/s1/mie/visperas/salmo3"
 },
-"tiempo/pascua/s5/sab/laudes/himno": {
+"batua/tiempo/pascua/s5/sab/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44112,7 +45374,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O5571"
 },
-"tiempo/pascua/s5/vie/laudes/himno": {
+"batua/tiempo/pascua/s5/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44208,7 +45470,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6556"
 },
-"tiempo/pascua/s5/vie/visperas/himno": {
+"batua/tiempo/pascua/s5/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44389,7 +45651,7 @@
 "tiempo/pascua/s5/vie/visperas/salmo3": {
 "ref": "salterio/s1/vie/visperas/salmo3"
 },
-"tiempo/pascua/s6/dom/laudes/himno": {
+"batua/tiempo/pascua/s6/dom/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44529,7 +45791,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6561_C"
 },
-"tiempo/pascua/s6/dom/visperas/himno": {
+"batua/tiempo/pascua/s6/dom/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44792,7 +46054,7 @@
 "tiempo/pascua/s6/dom/visperas1/salmo3": {
 "ref": "salterio/s1/dom/visperas1/salmo3"
 },
-"tiempo/pascua/s6/jue/laudes/himno": {
+"batua/tiempo/pascua/s6/jue/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -44888,7 +46150,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6565"
 },
-"tiempo/pascua/s6/jue/visperas/himno": {
+"batua/tiempo/pascua/s6/jue/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -45294,7 +46556,7 @@
 "tiempo/pascua/s6/lun/visperas/salmo3": {
 "ref": "salterio/s1/lun/visperas/salmo3"
 },
-"tiempo/pascua/s6/mar/laudes/himno": {
+"batua/tiempo/pascua/s6/mar/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -45390,7 +46652,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6563"
 },
-"tiempo/pascua/s6/mar/visperas/himno": {
+"batua/tiempo/pascua/s6/mar/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -45583,7 +46845,7 @@
 "tiempo/pascua/s6/mar/visperas/salmo3": {
 "ref": "salterio/s1/mar/visperas/salmo3"
 },
-"tiempo/pascua/s6/mie/laudes/himno": {
+"batua/tiempo/pascua/s6/mie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -45679,7 +46941,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6564"
 },
-"tiempo/pascua/s6/mie/visperas/himno": {
+"batua/tiempo/pascua/s6/mie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -45890,7 +47152,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad O5671"
 },
-"tiempo/pascua/s6/vie/laudes/himno": {
+"batua/tiempo/pascua/s6/vie/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -45986,7 +47248,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V6566"
 },
-"tiempo/pascua/s6/vie/visperas/himno": {
+"batua/tiempo/pascua/s6/vie/visperas/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -47328,7 +48590,7 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9002"
 },
-"tiempo/semana-santa/comun/laudes/himno": {
+"batua/tiempo/semana-santa/comun/laudes/himno": {
 "lineas": [
 {
 "t": "estrofa",
@@ -47349,8 +48611,15 @@
 "tiempo/semana-santa/comun/laudes/preces": {
 "ref": "tiempo/cuaresma/ceniza/vie/laudes/preces"
 },
-"tiempo/semana-santa/comun/visperas/himno": {
-"ref": "propio/sabado-santo-vigilia-pascual/visperas/himno"
+"batua/tiempo/semana-santa/comun/visperas/himno": {
+"lineas": [
+{
+"t": "estrofa",
+"x": "Zu zara gure poza\ngurutz salbatzailea.\n\nHor Jaunaren ikurrina,\ngurutzea dirdaidun.\nBizia denak hor hilez,\nbizia eman zigun.\n\nZu zara gure poza\ngurutz salbatzailea.\n\nZuhaitz gainetik Zu, Kristo,\nZu denen Erregea.\nZu bizi, poz, itxaropen,\nKristo salbatzailea!\n\nZu zara gure poza\ngurutz salbatzailea.\n\nErrege, zure odola\nmunduarentzat argi.\nZu, Jauna, basamortuan\ngure salbamen-harri.\n\nZu zara gure poza\ngurutz salbatzailea.\n\nLur berrirako bidean\nZu itxaropen-zuhaitz.\nEgarri dira herriak,\nZu ur bizien harkaitz.\n\nZu zara gure poza\ngurutz salbatzailea."
+}
+],
+"batua": true,
+"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V0303"
 },
 "tiempo/semana-santa/comun/visperas/preces": {
 "ref": "tiempo/cuaresma/ceniza/vie/visperas/preces"

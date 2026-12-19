@@ -23,7 +23,7 @@ Cualquier número de ficheros `.json` en cualquier subcarpeta. Cada fichero es u
 
 - `titulo` (opcional) y `lineas` (lista ordenada).
 - `fuente` (opcional): de dónde sale el texto (en `textos/bizkaiera/`, la URL de la entrada del blog del autor). El generador la copia a la salida.
-- `batua` (opcional, `true`): texto en batua de «Liturgia euskaraz» donde aún no hay bizkaiera (`textos/batua/batua.json`). La app lo pinta con la nota «Bizkaierazko bertsioaren zain» encima. Una clave que ya está en bizkaiera no entra en batua: el bizkaiera manda.
+- `batua` (opcional, `true`): texto en batua de «Liturgia euskaraz» donde aún no hay bizkaiera (`textos/batua/batua.json`). La app lo pinta con la nota «Bizkaierazko bertsioaren zain» encima. Una clave que ya está en bizkaiera no entra en batua: el bizkaiera manda. Salvo los himnos (abajo, § 2): van con la clave `batua/<clave>` y la parte del día no lleva `batua`, así que tampoco la nota.
 - `ref`: la pieza remite a otra clave. Sirve para escribir cada salmo una sola vez (`salmos/101`) y citarlo desde cada día.
 
 ### Tipos de línea (`t`)
@@ -69,6 +69,7 @@ La `oracion` puede escribirse sin hora (`<base>/oracion`) cuando es la misma tod
 | `propio/<nombre>` | Celebración con nombre: santos, fiestas del Señor, Triduo, octava de Pascua. `<nombre>` es el nombre del calendario en castellano, en minúsculas, sin tildes y con guiones | `propio/san-leon-magno-papa-y-doctor/oracion` |
 | `comunes/<común>` | Comunes: `dedicacion`, `santa-maria`, `apostoles`, `martires-uno`, `martires-varios`, `doctores`, `pastores`, `virgenes`, `religiosos`, `santos-varones`, `santas-mujeres` | `comunes/pastores/laudes/himno` |
 | `salmos/<n>` | Salmos y cánticos, para citarlos con `ref` | `salmos/101` |
+| `batua/<clave>` | Himno de «Liturgia euskaraz» en esa clave (solo `…/himno`, de `referencia/batua.py`). Puede ser `{"ref": "<clave>"}` (la referencia lo tiene en castellano: el del blog en esa clave) o `{"castellano": true}` (himno propio de un santo solo en castellano: el del común del blog). Ver § 2, Himnos | `batua/salterio/s4/mar/laudes/himno` |
 
 `comun` dentro de un tiempo es lo que vale para todo ese tiempo (por ejemplo, el himno de Adviento).
 
@@ -98,6 +99,7 @@ Cada parte busca su texto en una lista de claves, de la más propia a la más ge
 | Memoria | propio → tiempo → salterio | propio → tiempo → salterio | propio → tiempo → salterio; si la feria solo está en batua y el común en bizkaiera, el común |
 | Fiesta y solemnidad | propio → comunes → domingo de la semana I (Laudes) | igual que los salmos | propio → comunes (sin caer al salterio) |
 
+- **Himnos** (usuario, 19-dic-2026: «todos los himnos van en batua porque están pensados para ritmo y musicalidad»; los de los blogs también están en batua): el de «Liturgia euskaraz», por la misma cadena de claves con `batua/` delante (`textos/batua/batua.json`, de `referencia/batua.py`), aunque el blog tenga otro. El del blog solo donde la referencia no tiene el himno en euskera: si lo tiene en castellano en esa clave, el del blog en esa clave (`batua/<clave>` remite a él); si es el propio de un santo que el blog no tiene, el del común en el blog antes que el de la feria (`{"castellano": true}`). Sin la nota «Bizkaierazko bertsioaren zain», tampoco en Completas.
 - **Memoria:** como «Liturgia euskaraz», lo propio del santo (con su salmodia, si la tiene: San Martín) y lo demás de la feria; lo que el santo toma del común ya está en su `propio/`.
 - **Memoria libre:** el día trae dos celebraciones, la feria y la memoria marcada como opcional. Si el calendario da varios santos alternativos («San Beda / San Gregorio VII / Santa M. Magdalena de Pazzi»: se elige uno), cada santo es su propia celebración opcional, con su `id` (`propio/san-beda-el-venerable/…`), su nombre y sus textos. Solo se parte por « / »: «Santos Juan Fisher y Tomás Moro» es una sola.
 - **Santa María en sábado** (`propio/santa-maria-en-sabado/…`, nombre de «Liturgia euskaraz»): memoria libre que el motor de calendario no da y el generador añade, al final de la lista y sin alternar con los santos, los sábados del Tiempo Ordinario sin memoria obligatoria, fiesta ni solemnidad (26 en la ventana de hoy a 365 días; el 24-oct-2026, junto a Claret). Como la ofrece la referencia, solo propios en el Invitatorio (antífona) y en Laudes (himno, lectura breve y responsorio con sus tres opciones, antífona del Benedictus, preces del común, oración; en batua, sin bizkaiera propio); la salmodia es la del salterio del sábado y Vísperas y Completas, las de la feria (primeras del domingo). La cabecera del día la añade a `memoria` con « / ».
@@ -130,7 +132,7 @@ Sin comprobar todavía con el libro: el reparto exacto de lo propio en las feria
     "horas": {
       "invitatorio": [ … ],
       "laudes": [
-        {"parte": "himno", "clave": "salterio/s4/mar/laudes/himno", "titulo": "…", "lineas": [ … ]},
+        {"parte": "himno", "clave": "batua/salterio/s4/mar/laudes/himno", "titulo": "…", "lineas": [ … ]},
         {"parte": "preces", "falta": ["propio/…/laudes/preces", "…", "salterio/s4/mar/laudes/preces"]}
       ],
       "visperas": [ … ]

@@ -483,7 +483,21 @@ def componer(info: dict, cel: dict, hora: str, textos: dict, faltan: dict, noche
             claves = candidatas_completas(noche, parte)
         else:
             claves = candidatas(info, cel, hora, parte)
+            if parte == "himno":
+                # El himno, siempre el de «Liturgia euskaraz» (`batua/<clave>`, de `referencia/batua.py`) por
+                # la misma cadena; el del blog solo si la referencia no tiene himno en euskera (usuario, 19-dic-2026).
+                claves = [f"batua/{c}" for c in claves] + claves
         clave, pieza = resolver(textos, claves)
+        if clave and clave.startswith("batua/") and "ref" in textos[clave]:
+            clave = textos[clave]["ref"]          # la referencia lo tiene en castellano: es el del blog
+        elif pieza is not None and pieza.get("castellano"):
+            # El santo tiene himno propio solo en castellano y el blog no lo tiene: el del común en el blog
+            # (si lo hay) antes que el de la feria.
+            comun = [f"comunes/{c}/{'visperas' if hora == 'visperas1' else hora}/himno" for c in comunes_de(cel["nombre"])]
+            claves = claves[claves.index(clave) + 1:] + comun
+            claves = [c for c in claves if c in comun] + [c for c in claves if c not in comun]
+            claves = [c for c in claves if not (textos.get(c) or {}).get("castellano")]
+            clave, pieza = resolver(textos, claves)
         h = "visperas" if hora == "visperas1" else hora
         propia = f"propio/{cel['id']}/{h}/{parte}"
         if (hora != "completas" and cel["tipo"] == "memoria" and propia in SIN_EUSKERA
@@ -492,7 +506,7 @@ def componer(info: dict, cel: dict, hora: str, textos: dict, faltan: dict, noche
             # castellano: `sin_euskera.json`, de `referencia/batua.py`): no se sustituye por la de la feria ni
             # la del común, que serían otra oración bajo el nombre del santo. Sale vacía, con la nota.
             clave, pieza, claves = None, None, [propia]
-        elif hora != "completas" and cel["tipo"] == "memoria" and not parte.startswith(("fijo/", "salmo")) and (
+        elif hora != "completas" and cel["tipo"] == "memoria" and not parte.startswith(("fijo/", "salmo", "himno")) and (
                 pieza is None or pieza.get("batua") and not clave.startswith("propio/")):
             # El bizkaiera manda: si la feria solo está en batua y el común está en bizkaiera, el común.
             # Lo propio del santo, aunque sea batua, se queda (como en las fiestas).
@@ -514,8 +528,10 @@ def componer(info: dict, cel: dict, hora: str, textos: dict, faltan: dict, noche
             faltan.setdefault(claves[-1], set()).add(claves[0])
             partes.append({"parte": nombre, **cab, "falta": claves})
         else:
-            partes.append({"parte": nombre, **cab, "clave": clave,
-                           **{k: pieza[k] for k in ("titulo", "lineas", "prueba", "fuente", "batua") if k in pieza}})
+            # Los himnos van en batua por decisión (usuario, 19-dic-2026): sin la marca `batua`, la app no pone
+            # encima «Bizkaierazko bertsioaren zain»; la `fuente` sigue diciendo de dónde salen.
+            copiar = ("titulo", "lineas", "prueba", "fuente") + (() if nombre == "himno" else ("batua",))
+            partes.append({"parte": nombre, **cab, "clave": clave, **{k: pieza[k] for k in copiar if k in pieza}})
         anterior = pieza
         if parte == "oracion" and hora in ("laudes", "visperas") and es_conmemoracion(info, cel):
             # Conmemoración del santo en la octava de Navidad (OLEO 239), como «Liturgia euskaraz»: tras la

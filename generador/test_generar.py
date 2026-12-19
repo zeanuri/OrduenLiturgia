@@ -340,6 +340,22 @@ def test_conmemoracion_de_la_octava_de_navidad_tras_la_oracion_del_dia(textos_re
     assert "conmemoracion" not in partes(silvestre, 1, "visperas")
 
 
+def test_el_himno_es_el_de_liturgia_euskaraz_y_sin_la_nota(textos_reales):
+    # Usuario, 19-dic-2026: los himnos van en batua, los de «Liturgia euskaraz», aunque el blog tenga otro;
+    # el del blog solo donde la referencia no lo tiene en euskera. Sin «Bizkaierazko bertsioaren zain».
+    def himno(fecha, hora, cel=0):
+        dia = generar.generar_dia(date.fromisoformat(fecha), textos_reales, {})
+        return next(p for p in dia["celebraciones"][cel]["horas"][hora] if p["parte"] == "himno")
+    # 1.er domingo de Adviento: el blog ponía «Zatoz, Jauna! Gaur zai duzu mundua»; la referencia, el suyo.
+    h = himno("2026-11-29", "laudes")
+    assert h["clave"].startswith("batua/") and "unidad L0" in h["fuente"] and "batua" not in h
+    assert not h["lineas"][0]["x"].startswith("Zatoz, Jauna! Gaur zai")
+    # Anunciación: la referencia lo da en castellano, sale el del blog.
+    assert not himno("2027-04-05", "laudes")["clave"].startswith("batua/")
+    # Completas: batua de siempre, ahora también sin la nota.
+    assert "batua" not in himno("2026-11-29", "completas")
+
+
 # ── Salmos propios del tiempo ───────────────────────────────────────────────
 
 def salmo(dia, hora, parte, cel=0):
@@ -760,7 +776,8 @@ def test_santa_maria_en_sabado_es_una_celebracion_opcional_con_su_laudes(textos_
     assert sm["nombre_eu"] == "Maria Birjina Dohatsuaren oroipena larunbatean" and sm["rango_eu"] == "nahierazko oroipena"
     # Laudes: el himno, la lectura breve, el responsorio, la antífona del Benedictus y la oración, los suyos.
     for nombre in ("himno", "lectura", "responsorio", "ant_ev", "oracion"):
-        assert parte(dia, "laudes", nombre, -1)["clave"] == f"propio/{SM}/laudes/{nombre}", nombre
+        pre = "batua/" if nombre == "himno" else ""      # el himno, el de «Liturgia euskaraz» (`batua/…`)
+        assert parte(dia, "laudes", nombre, -1)["clave"] == f"{pre}propio/{SM}/laudes/{nombre}", nombre
     assert parte(dia, "invitatorio", "ant", -1)["clave"] == f"propio/{SM}/invitatorio/ant"
     # La salmodia es la de la feria (salterio del sábado), y las Vísperas y las Completas son las del día.
     for nombre in ("ant1", "salmo1", "salmo2", "salmo3"):
@@ -782,7 +799,7 @@ def test_santa_maria_en_sabado_sale_junto_a_los_santos_de_memoria_libre(textos_r
     # Claret no se lleva las piezas de Santa María en sábado (el emparejamiento de la referencia las confundía).
     claret = dia["celebraciones"][1]
     assert not any(SM in p.get("clave", "") for h in ("invitatorio", "laudes") for p in claret["horas"][h])
-    assert parte(dia, "laudes", "himno", 2)["clave"] == f"propio/{SM}/laudes/himno"
+    assert parte(dia, "laudes", "himno", 2)["clave"] == f"batua/propio/{SM}/laudes/himno"
 
 
 def test_santa_maria_en_sabado_solo_en_sabados_de_tiempo_ordinario_sin_memoria_obligatoria_fiesta_ni_solemnidad():
