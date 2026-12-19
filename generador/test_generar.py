@@ -356,6 +356,26 @@ def test_el_himno_es_el_de_liturgia_euskaraz_y_sin_la_nota(textos_reales):
     assert "batua" not in himno("2026-11-29", "completas")
 
 
+def test_completas_en_bizkaiera_de_konpletak_y_el_himno_en_batua(textos_reales):
+    # Blog `konpletak` de Mikel Azpeitia (dic-2026): las Completas en bizkaiera mandan sobre el batua; el himno
+    # sigue siendo el de «Liturgia euskaraz» (usuario, 19-dic-2026) y lo que el blog no trae (Pascua), en batua.
+    def completas(fecha):
+        dia = generar.generar_dia(date.fromisoformat(fecha), textos_reales, {})
+        return {p["parte"]: p for p in dia["celebraciones"][0]["horas"]["completas"]}
+    lunes = completas("2026-12-21")
+    for parte in ("examen", "ant1", "salmo1", "lectura", "responsorio", "ant_ev", "nunc-dimittis", "oracion",
+                  "conclusion", "maria"):
+        assert "konpletak.blogspot" in lunes[parte]["fuente"] and "batua" not in lunes[parte], parte
+    assert lunes["salmo1"]["lineas"][0]["x"].startswith("86.")
+    assert "Liturgia euskaraz" in lunes["himno"]["fuente"] and "batua" not in lunes["himno"]
+    sabado = completas("2026-12-26")                               # primeras Completas del domingo: dos salmos
+    assert sabado["salmo2"]["lineas"][0]["x"].startswith("134.") and "batua" not in sabado["salmo2"]
+    nochebuena = completas("2026-12-24")                           # solemnidad: su oración, en bizkaiera
+    assert nochebuena["oracion"]["clave"] == "completas/solemnidad/oracion" and "batua" not in nochebuena["oracion"]
+    pascua = completas("2027-04-13")                               # la antífona pascual: aún solo en batua
+    assert pascua["ant1"]["clave"].startswith("completas/pascua/") and pascua["ant1"].get("batua")
+
+
 # ── Salmos propios del tiempo ───────────────────────────────────────────────
 
 def salmo(dia, hora, parte, cel=0):

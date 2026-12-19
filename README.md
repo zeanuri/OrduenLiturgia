@@ -2,11 +2,11 @@
 
 Liturgia de las Horas en euskera bizkaino para Android: **Invitatorio, Laudes, Vísperas y Completas**, con su calendario.
 
-**Estado: en desarrollo.** Laudes y Vísperas llevan los textos en bizkaiera de **Mikel Azpeitia**, que los tradujo y los publica en sus blogs de Gorespenak y Bezperak, con su permiso (`textos/bizkaiera/`; cada pieza lleva en `fuente` la entrada del blog de donde sale). Lo que todavía no tiene versión en bizkaiera sale en batua, el de la app «Liturgia euskaraz» (`textos/batua/`), con la nota «Bizkaierazko bertsioaren zain» encima: hoy, parte de los himnos y lo propio de algunos días. El Padre nuestro va en bizkaiera («Gure Aita, zeruetan zarana…», `textos/bizkaiera/fijos.json`). Los nombres de las celebraciones son también los de «Liturgia euskaraz» (`generador/nombres_eu.json`). Sin texto todavía: la antífona y el salmo del Invitatorio.
+**Estado: en desarrollo.** Laudes, Vísperas y Completas llevan los textos en bizkaiera de **Mikel Azpeitia**, que los tradujo y los publica en sus blogs de Gorespenak, Bezperak y Konpletak, con su permiso (`textos/bizkaiera/`; cada pieza lleva en `fuente` la entrada del blog de donde sale). Lo que todavía no tiene versión en bizkaiera sale en batua, el de la app «Liturgia euskaraz» (`textos/batua/`), con la nota «Bizkaierazko bertsioaren zain» encima: hoy, lo propio de algunos días y lo de Pascua en Completas. Los himnos van siempre en batua, los de «Liturgia euskaraz», sin la nota. El Padre nuestro va en bizkaiera («Gure Aita, zeruetan zarana…», `textos/bizkaiera/fijos.json`). Los nombres de las celebraciones son también los de «Liturgia euskaraz» (`generador/nombres_eu.json`). Sin texto todavía: la antífona y el salmo del Invitatorio.
 
 ## Créditos
 
-- **Textos en bizkaiera:** Mikel Azpeitia, traductor, en sus blogs de Gorespenak y Bezperak.
+- **Textos en bizkaiera:** Mikel Azpeitia, traductor, en sus blogs de Gorespenak, Bezperak y Konpletak.
 - **Textos en batua y nombres de las celebraciones:** «Liturgia euskaraz», de Publicaciones de la Conferencia Episcopal Española.
 - **Calendario litúrgico:** el motor de [lecturasdeldia.org](https://lecturasdeldia.org/eu/).
 

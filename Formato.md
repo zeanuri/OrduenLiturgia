@@ -75,7 +75,7 @@ La `oracion` puede escribirse sin hora (`<base>/oracion`) cuando es la misma tod
 
 ### Completas
 
-Siete formularios (`f1`…`f7`) en `textos/batua/completas.json` (de «Liturgia euskaraz»; sin bizkaiera, salvo la apertura, que es la de Vísperas). Orden de la hora: `fijo/apertura` · `fijo/completas/examen` · `himno` · `ant1` `salmo1` [`ant2` `salmo2`] · `lectura` · `responsorio` · `ant_ev` · `fijo/completas/nunc-dimittis` · `oracion` · `fijo/completas/conclusion` · `fijo/completas/maria`.
+Siete formularios (`f1`…`f7`). **En bizkaiera** desde el 19-dic-2026, del blog `konpletak` de Mikel Azpeitia (`textos/bizkaiera/completas.json`, por `extraccion/konpletak.py`): salmodia, lectura y oración de cada formulario, la oración de las solemnidades, y lo común a todas las noches (examen, responsorio, antífona y Nunc dimittis, conclusión, antífonas de la Virgen). **En batua** (`textos/batua/completas.json`, de «Liturgia euskaraz», solo las claves que el bizkaiera no tiene): el himno (como todos los himnos) y lo propio de Pascua, la octava y el Triduo. La apertura es la de Vísperas. Orden de la hora: `fijo/apertura` · `fijo/completas/examen` · `himno` · `ant1` `salmo1` [`ant2` `salmo2`] · `lectura` · `responsorio` · `ant_ev` · `fijo/completas/nunc-dimittis` · `oracion` · `fijo/completas/conclusion` · `fijo/completas/maria`.
 
 | Parte | Claves (la primera que existe) |
 |---|---|
