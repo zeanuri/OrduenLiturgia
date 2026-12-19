@@ -217,16 +217,6 @@
 "batua": true,
 "fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad V9005"
 },
-"fijo/padrenuestro": {
-"lineas": [
-{
-"t": "estrofa",
-"x": "Gure Aita, zeruetan zarena:\nsantu izan bedi zure izena,\netor bedi zure erreinua,\negin bedi zure nahia\nzeruan bezala lurrean ere.\nEmaguzu gaur egun honetako ogia;\nbarkatu gure zorrak,\nguk ere geure zordunei\nbarkatzen diegunez gero,\nez gaitzazu utzi tentaldian erortzen\nbaina atera gaitzazu gaitzetik."
-}
-],
-"batua": true,
-"fuente": "Liturgia euskaraz (Publicaciones de la Conferencia Episcopal Española), unidad X9004"
-},
 "propio/bienaventurada-virgen-maria-madre-de-la-iglesia/laudes/himno": {
 "lineas": [
 {
